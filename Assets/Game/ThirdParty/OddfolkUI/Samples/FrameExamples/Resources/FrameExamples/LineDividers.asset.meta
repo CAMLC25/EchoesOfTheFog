@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b90e71623b05ae8478931d4bc38e5a2c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423478
+  packageName: "Oddfolk UI \u2014 Illustrated Menus for Unity UI Toolkit"
+  packageVersion: 1.1.0
+  assetPath: Assets/OddfolkUI/Samples/FrameExamples/Resources/FrameExamples/LineDividers.asset
+  uploadId: 1092022

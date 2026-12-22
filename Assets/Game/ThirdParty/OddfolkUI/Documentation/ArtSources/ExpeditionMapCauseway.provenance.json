@@ -1,0 +1,63 @@
+{
+  "asset": "ExpeditionMapCauseway",
+  "date": "2026-10-14",
+  "generator": "built-in ImageGen",
+  "status": "production illustration; native overlay integration not verified",
+  "contentSource": "[original local path omitted]/OddfolkExpeditionContent.cs, Causeway pack",
+  "lore": {
+    "world": "The hollow causeway",
+    "locations": [
+      "Watcher’s rest",
+      "Echo terrace",
+      "Hidden crossing"
+    ],
+    "rules": "Old magic; echo shards on terrace below eastern arch; lost crossing awaits reveal. Violet relic and gate key belong to gameplay. No new actions or named places."
+  },
+  "referencePaths": [
+    "[original local path omitted]/ExpeditionMapWoods.preview.jpg",
+    "[original local path omitted]/ExpeditionCauseway-f9f3004c512e1d7f.jpg"
+  ],
+  "backdropSource": "[original local path omitted]/ExpeditionCauseway.png",
+  "prompt": "Use case: style-transfer. Asset type: one production opaque illustrated TERRAIN MAP PLATE for the existing world 'The hollow causeway'. Input1, Woods map, establishes the exact rich hand-painted gouache quality, high oblique bird's-eye atlas view, 3:2 landscape and three-anchor layout ONLY; replace its forest/cabin content with the Causeway world. Input2 is the real Causeway backdrop: use its ancient weathered gray-violet stone arches, stairways and broken stone crossing over a mist-filled ravine, sparse dark cypress silhouettes, orange flowers/leaves and restrained old violet magic. Do not copy its foreground character, sky, moon, horizon or distant castle. Create only full-bleed opaque1536x1024 landscape terrain artwork, no border or UI. Exactly THREE meaningful existing locations: Watcher's rest in the lower-left, a small sheltered ancient stone resting place/archway on a calm broad stone ledge; Echo terrace near the middle, a worn open terrace beneath the remnants of an eastern stone arch, with a few small subtle violet echo wisps or tiny echo-shard glints among old stones, not giant crystals; Hidden crossing at upper-right, an old broken bridge-head whose vanished continuation is still mostly mist and at most very faint ghostly stone hints, NOT an already restored glowing complete bridge. Anchor positions measured from TOP-LEFT: leave open readable stone ground at (18%width,62%height) for Watcher's rest, with its shelter arch directly behind/above; open central terrace ground at (55%,37%), with broken arch standing behind it; the FOOT/approach of the hidden-crossing bridge-head at (83%,22%). Keep all three exact points uncluttered for later native node overlays. Explicitly extend the lower-left resting ledge down through y=66% so the18%,62%point is clear, not void or foreground vegetation. Connect the three places by ONE understated weathered stone footway along ledges and short steps, not map dots or graphical lines. The ravine, broken stonework and violet mist remain painterly natural terrain. Broad recognizable forms at approximately650x400px, more quiet around native anchor areas. Existing lore only: a crossing archivist's rest, echo terrace beneath an old eastern arch, and a hidden crossing waiting to be revealed; no new gameplay places/actions, statues of new characters, camps, villages, treasure, combat or portals. No characters, text, lettering, labels, numbers, pins, circles, selection halos, UI panels, icons, locks, arrows, legend or compass. No photorealism or polished3D look. Quiet old-magic stone atlas in the same handmade painted family as Woods/Garden.",
+  "attempts": [
+    {
+      "number": 1,
+      "result": "selected",
+      "generatedOriginal": "[original local path omitted]/exec-a76fad9f-ac89-4bd9-a333-2f6d3ed8f964.png"
+    }
+  ],
+  "outputs": {
+    "path": "[original local path omitted]/ExpeditionMapCauseway.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGB",
+    "sha256": "cca12d3e720ca32b1b75cbc6889fdf544b852e163fa693ce5a7afbe5f863875e",
+    "bytes": 3129152,
+    "preview": "ExpeditionMapCauseway.preview.jpg",
+    "previewSettings": "prepare-context-image.py quality90, 4:4:4, no upscaling"
+  },
+  "inspection": {
+    "sourceAndResult": "JPEG sources and result inspected separately, one per tool",
+    "opaque": true,
+    "textOrUI": false,
+    "anchorsTopLeft": {
+      "Home": [
+        0.18,
+        0.62
+      ],
+      "Resource": [
+        0.55,
+        0.37
+      ],
+      "Goal": [
+        0.83,
+        0.22
+      ]
+    },
+    "anchorNotes": "Home target on open watcher's resting ledge. Resource target at open echo terrace foreground. Goal target at front edge of upper-right bridge-head; continuation remains missing/misty with distant broken stone pillars. Tiny diamond carving/echo glow is world decoration, not UI.",
+    "scope": "Selected PNG copied byte-for-byte; no Unity/source/gallery/scenes edits."
+  },
+  "deliveryPrivacyNote": "Absolute workstation paths are shortened to their original filenames. Original records are retained in the full delivery Review/Baseline/ArtSources. This does not verify rights or reconstruct missing provenance."
+}

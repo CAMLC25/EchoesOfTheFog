@@ -76,7 +76,7 @@ namespace EchoesOfTheFog.Editor
             report.AppendLine("Scene renderers: " + UnityEngine.Object.FindObjectsByType<Renderer>(FindObjectsSortMode.None).Length);
 
             int brokenTrees = 0;
-            foreach (string guid in AssetDatabase.FindAssets("t:Prefab", new[] { "Assets/Flooded_Grounds/Prefabs/Nature/Trees" }))
+            foreach (string guid in AssetDatabase.FindAssets("t:Prefab", new[] { "Assets/Game/ThirdParty/Flooded_Grounds/Prefabs/Nature/Trees" }))
             {
                 string path = AssetDatabase.GUIDToAssetPath(guid);
                 var tree = AssetDatabase.LoadAssetAtPath<GameObject>(path);
@@ -124,9 +124,9 @@ namespace EchoesOfTheFog.Editor
             instance.transform.SetParent(root.transform);
             instance.transform.position = new Vector3(6, 0, 0);
 
-            Sample("Assets/Flooded_Grounds/Prefabs/Nature/Rocks/Rock_A.prefab", new Vector3(5, 0, 7), root.transform);
-            Sample("Assets/Flooded_Grounds/Prefabs/Buildings/Bridge/BLD_Bridge_A.prefab", new Vector3(0, 0, 12), root.transform);
-            var water = AssetDatabase.LoadAssetAtPath<Material>("Assets/Flooded_Grounds/Content/Materials/BGR_Water.mat");
+            Sample("Assets/Game/ThirdParty/Flooded_Grounds/Prefabs/Nature/Rocks/Rock_A.prefab", new Vector3(5, 0, 7), root.transform);
+            Sample("Assets/Game/ThirdParty/Flooded_Grounds/Prefabs/Buildings/Bridge/BLD_Bridge_A.prefab", new Vector3(0, 0, 12), root.transform);
+            var water = AssetDatabase.LoadAssetAtPath<Material>("Assets/Game/ThirdParty/Flooded_Grounds/Content/Materials/BGR_Water.mat");
             if (water == null || water.shader == null) throw new InvalidOperationException("Water sample material/shader is missing.");
             Primitive("Water_Material_Sample", PrimitiveType.Cube, root.transform, new Vector3(-4, 0.5f, -7), new Vector3(5, 0.1f, 5), water);
 

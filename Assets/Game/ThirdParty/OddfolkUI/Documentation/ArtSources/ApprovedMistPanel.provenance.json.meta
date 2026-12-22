@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b7bd5423038640a2972ec9a4b8eed07d
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423478
+  packageName: "Oddfolk UI \u2014 Illustrated Menus for Unity UI Toolkit"
+  packageVersion: 1.1.0
+  assetPath: Assets/OddfolkUI/Documentation/ArtSources/ApprovedMistPanel.provenance.json
+  uploadId: 1092022

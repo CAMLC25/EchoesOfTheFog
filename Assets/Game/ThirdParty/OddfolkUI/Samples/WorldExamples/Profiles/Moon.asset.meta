@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 3b5c0e0107eee384d991dd1a4d20b526
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423478
+  packageName: "Oddfolk UI \u2014 Illustrated Menus for Unity UI Toolkit"
+  packageVersion: 1.1.0
+  assetPath: Assets/OddfolkUI/Samples/WorldExamples/Profiles/Moon.asset
+  uploadId: 1092022

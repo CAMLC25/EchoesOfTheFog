@@ -31,6 +31,7 @@ namespace EchoesOfTheFog.Tests
         {
             keyboard = InputSystem.AddDevice<Keyboard>(); InputSystem.AddDevice<Mouse>();
             arena = new GameObject("Supply test arena");
+            arena.AddComponent<AudioListener>();
             var floor = GameObject.CreatePrimitive(PrimitiveType.Cube); floor.transform.SetParent(arena.transform);
             floor.transform.position = new Vector3(600, -.5f, 0); floor.transform.localScale = new Vector3(20, 1, 20);
             actor = Object.Instantiate(AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Game/Prefabs/Player/PlayerCapsule.prefab"));
@@ -47,6 +48,24 @@ namespace EchoesOfTheFog.Tests
         }
         private IEnumerator F()
         { Press(keyboard.fKey); yield return null; Release(keyboard.fKey); yield return null; }
+
+        [UnityTest]
+        public IEnumerator ReloadExplainsFullMagazineHolsteredWeaponAndMissingReserve()
+        {
+            yield return CreateArena();
+            string notice = null;
+            supplies.Feedback += message => notice = message;
+            Assert.That(rifle.TryStartReload(), Is.False);
+            Assert.That(notice, Is.EqualTo("Băng đạn đã đầy."));
+            actor.GetComponent<PlayerEquipment>().ToggleWeapon();
+            Assert.That(rifle.TryStartReload(), Is.False);
+            Assert.That(notice, Is.EqualTo("Rút súng trước khi nạp đạn."));
+            actor.GetComponent<PlayerEquipment>().ToggleWeapon();
+            rifle.RestoreCheckpointAmmo(10, 0);
+            Assert.That(rifle.TryStartReload(), Is.False);
+            Assert.That(notice, Is.EqualTo("Bạn đã hết đạn dự trữ."));
+        }
+
         [Test]
         public void ReserveCapacityHandlesPartialPickupAndIntegerLimit()
         {
@@ -78,6 +97,17 @@ namespace EchoesOfTheFog.Tests
         public IEnumerator MedkitsStoreAtFullHealthHealOncePerPressAndNeverRevive()
         {
             yield return CreateArena(); var pickup = Spawn(SupplyKind.Medkit);
+            var animator = actor.GetComponentInChildren<Animator>();
+            var equipment = actor.GetComponent<PlayerEquipment>();
+            Assert.That(equipment.TryEquipWeapon() || equipment.WeaponDrawn, Is.True);
+            string notice = null;
+            supplies.Feedback += message => notice = message;
+            Assert.That(supplies.TryUseMedkit(), Is.False);
+            Assert.That(notice, Is.EqualTo("Máu của bạn đã đầy."));
+            health.TakeDamage(1);
+            Assert.That(supplies.TryUseMedkit(), Is.False);
+            Assert.That(notice, Is.EqualTo("Bạn không còn hộp cứu thương."));
+            health.Heal(1);
             yield return new WaitForSeconds(.15f); yield return F();
             Assert.That(supplies.Medkits, Is.EqualTo(1)); Assert.That(pickup.gameObject.activeSelf, Is.False);
             pickup.Interact(actor); Assert.That(supplies.Medkits, Is.EqualTo(1));
@@ -85,13 +115,27 @@ namespace EchoesOfTheFog.Tests
             Assert.That(supplies.AddMedkits(9), Is.EqualTo(2)); Assert.That(supplies.AddMedkits(1), Is.Zero);
             var extra = Spawn(SupplyKind.Medkit); Assert.That(extra.CanInteract(actor), Is.False); Assert.That(extra.Remaining, Is.EqualTo(1));
             health.TakeDamage(90); Press(keyboard.eKey); yield return new WaitForSeconds(.2f);
-            Assert.That(health.CurrentHealth, Is.EqualTo(50)); Assert.That(supplies.Medkits, Is.EqualTo(2)); Release(keyboard.eKey); yield return null;
+            Assert.That(health.CurrentHealth, Is.EqualTo(10)); Assert.That(supplies.Medkits, Is.EqualTo(2));
+            Assert.That(supplies.HealingRemaining, Is.InRange(2.6f, 3f));
+            Assert.That(animator.GetCurrentAnimatorStateInfo(0).IsName("Bandaging"), Is.True);
+            Assert.That(animator.GetCurrentAnimatorClipInfo(0).Single().clip.humanMotion, Is.True);
+            Assert.That(equipment.WeaponDrawn, Is.True);
+            Assert.That(equipment.WeaponVisual.activeSelf, Is.False);
+            Assert.That(rifle.TryFire(), Is.False);
+            Assert.That(supplies.TryUseMedkit(), Is.False);
+            Release(keyboard.eKey); yield return new WaitForSeconds(3);
             input.SetCursorCaptured(false); Press(keyboard.eKey); yield return null; Release(keyboard.eKey); yield return null;
             Assert.That(health.CurrentHealth, Is.EqualTo(50)); input.SetCursorCaptured(true);
-            Assert.That(supplies.TryUseMedkit(), Is.True); Assert.That(health.CurrentHealth, Is.EqualTo(90));
-            Assert.That(supplies.TryUseMedkit(), Is.True); Assert.That(health.CurrentHealth, Is.EqualTo(100)); Assert.That(supplies.Medkits, Is.Zero);
-            supplies.AddMedkits(1); health.TakeDamage(100); Assert.That(supplies.TryUseMedkit(), Is.False);
-            Assert.That(supplies.Medkits, Is.EqualTo(1)); Assert.That(health.IsDead, Is.True);
+            Assert.That(animator.GetBool("Bandaging"), Is.False);
+            Assert.That(equipment.WeaponVisual.activeSelf, Is.True);
+            Assert.That(notice, Is.EqualTo("Đã hồi 40 máu"));
+            Assert.That(supplies.TryUseMedkit(), Is.True); yield return new WaitForSeconds(3.1f);
+            Assert.That(health.CurrentHealth, Is.EqualTo(90));
+            Assert.That(supplies.TryUseMedkit(), Is.True); health.TakeDamage(100); yield return null;
+            Assert.That(supplies.TryUseMedkit(), Is.False);
+            Assert.That(supplies.HealingRemaining, Is.Zero); Assert.That(health.IsDead, Is.True);
+            yield return new WaitForSeconds(.3f);
+            Assert.That(animator.GetCurrentAnimatorStateInfo(0).IsName("Dead"), Is.True);
         }
         [UnityTest]
         public IEnumerator PickupsRespectCoverAndReleasedControls()
@@ -104,13 +148,13 @@ namespace EchoesOfTheFog.Tests
             input.SetCursorCaptured(true); yield return new WaitForSeconds(.15f); yield return F(); Assert.That(supplies.Medkits, Is.EqualTo(1));
         }
         [UnityTest]
-        public IEnumerator ForestContainsBothSupplyStationsAndReadableInventory()
+        public IEnumerator ForestSuppliesShareTheGateTableAndInventoryIsReadable()
         {
             keyboard = InputSystem.AddDevice<Keyboard>(); InputSystem.AddDevice<Mouse>();
             yield return EditorSceneManager.LoadSceneAsyncInPlayMode(GameScenes.Forest, new LoadSceneParameters(LoadSceneMode.Single));
             yield return new WaitForSeconds(.2f);
             var pickups = Object.FindObjectsByType<SupplyPickup>(FindObjectsSortMode.None);
-            Assert.That(pickups.Count(p => p.Kind == SupplyKind.Ammo), Is.EqualTo(2)); Assert.That(pickups.Count(p => p.Kind == SupplyKind.Medkit), Is.EqualTo(2));
+            Assert.That(pickups.Count(p => p.Kind == SupplyKind.Ammo), Is.EqualTo(1)); Assert.That(pickups.Count(p => p.Kind == SupplyKind.Medkit), Is.EqualTo(1));
             var hud = Object.FindFirstObjectByType<PlayerSuppliesHUD>(); Assert.That(hud.supplies.Medkits, Is.Zero);
             Assert.That(hud.inventoryLabel.text, Does.Contain("0 / 3"));
             var medkit = pickups.OrderBy(p => p.transform.position.z).First(p => p.Kind == SupplyKind.Medkit);
@@ -118,6 +162,9 @@ namespace EchoesOfTheFog.Tests
             body.position = medkit.transform.position + new Vector3(0, -.65f, -1); body.linearVelocity = Vector3.zero; Physics.SyncTransforms();
             player.GetComponent<PlayerInputReader>().SetCursorCaptured(true);
             var ammoPickup = pickups.OrderBy(p => p.transform.position.z).First(p => p.Kind == SupplyKind.Ammo);
+            var table = GameObject.Find("Gate supply table");
+            Assert.That(table, Is.Not.Null);
+            Assert.That(pickups.All(p => Vector3.Distance(table.transform.position, p.transform.position) < 2f), Is.True);
             Assert.That(ammoPickup.CanInteract(player), Is.False, "Ammo requires first picking up the weapon.");
             yield return new WaitForSeconds(.15f); yield return F();
             Assert.That(hud.supplies.Medkits, Is.EqualTo(1), "Actual station must be reachable with F despite its table collider.");

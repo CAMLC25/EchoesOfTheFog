@@ -26,6 +26,32 @@ namespace EchoesOfTheFog.Tests
         private ForestGameFlow flow;
         private PlayerInputReader input;
         private Health health;
+        private int savedProgress;
+        private string savedEntry;
+
+        [SetUp]
+        public void SaveCampaignPreferences() => SaveCampaignPreferences(out savedProgress, out savedEntry);
+
+        internal static void SaveCampaignPreferences(out int progress, out string entry)
+        {
+            progress = PlayerPrefs.GetInt("Echoes.Campaign.Completed", -1);
+            entry = PlayerPrefs.GetString("Echoes.Campaign.VillageEntry", "");
+            CampaignProgress.TestSavePath = Path.Combine(Application.temporaryCachePath, System.Guid.NewGuid().ToString("N") + ".json");
+            CampaignProgress.Reset();
+        }
+
+        internal static void RestoreCampaignPreferences(int progress, string entry)
+        {
+            const string progressKey = "Echoes.Campaign.Completed";
+            const string entryKey = "Echoes.Campaign.VillageEntry";
+            CampaignProgress.Reset();
+            CampaignProgress.TestSavePath = null;
+            if (progress == -1) PlayerPrefs.DeleteKey(progressKey);
+            else PlayerPrefs.SetInt(progressKey, progress);
+            if (entry.Length == 0) PlayerPrefs.DeleteKey(entryKey);
+            else PlayerPrefs.SetString(entryKey, entry);
+            PlayerPrefs.Save();
+        }
         private IEnumerator Open()
         {
             keyboard = InputSystem.AddDevice<Keyboard>(); mouse = InputSystem.AddDevice<Mouse>();
@@ -40,6 +66,9 @@ namespace EchoesOfTheFog.Tests
         public IEnumerator EscapeFreezesGameplayAndResumeRestoresTimeWithoutAccidentalShot()
         {
             yield return Open(); input.GetComponent<PlayerEquipment>().TryEquipWeapon();
+            float spawnDeadline = Time.realtimeSinceStartup + 6;
+            while (Object.FindFirstObjectByType<RunnerBrain>() == null && Time.realtimeSinceStartup < spawnDeadline)
+                yield return null;
             input.GetComponent<PlayerSupplies>().AddMedkits(1); health.TakeDamage(20);
             Time.timeScale = .65f; yield return Escape();
             Assert.That(flow.State, Is.EqualTo(ForestPlayState.Paused)); Assert.That(Time.timeScale, Is.Zero);
@@ -68,6 +97,12 @@ namespace EchoesOfTheFog.Tests
         {
             yield return Open(); input.GetComponent<PlayerEquipment>().TryEquipWeapon(); input.GetComponent<PlayerSupplies>().AddMedkits(2);
             yield return Escape(); health.TakeDamage(100); yield return null;
+            Assert.That(flow.State, Is.EqualTo(ForestPlayState.Dying));
+            Assert.That(flow.transform.Find("Game Over").gameObject.activeSelf, Is.False);
+            var animator = health.GetComponentInChildren<Animator>();
+            float deadline = Time.realtimeSinceStartup + 8;
+            while (flow.State == ForestPlayState.Dying && Time.realtimeSinceStartup < deadline) yield return null;
+            Assert.That(animator.GetCurrentAnimatorStateInfo(0).normalizedTime, Is.GreaterThanOrEqualTo(1f));
             Assert.That(flow.State, Is.EqualTo(ForestPlayState.GameOver)); Assert.That(Time.timeScale, Is.Zero);
             Assert.That(flow.transform.Find("Pause").gameObject.activeSelf, Is.False);
             Assert.That(flow.transform.Find("Game Over").gameObject.activeSelf, Is.True);
@@ -75,19 +110,31 @@ namespace EchoesOfTheFog.Tests
             yield return Escape(); Assert.That(flow.State, Is.EqualTo(ForestPlayState.GameOver)); Assert.That(input.CanControl, Is.False);
             yield return Capture("GameOver");
             Press(keyboard.enterKey); yield return null; Release(keyboard.enterKey);
-            yield return new WaitForSecondsRealtime(.65f);
+            yield return WaitForLoadingScreen();
             var restarted = Object.FindFirstObjectByType<ForestGameFlow>(); var player = Object.FindFirstObjectByType<PlayerInputReader>();
             Assert.That(restarted.State, Is.EqualTo(ForestPlayState.Playing)); Assert.That(Time.timeScale, Is.EqualTo(1));
             Assert.That(player.GetComponent<Health>().CurrentHealth, Is.EqualTo(100)); Assert.That(player.GetComponent<PlayerEquipment>().HasWeapon, Is.False);
             Assert.That(player.GetComponent<PlayerSupplies>().Medkits, Is.Zero); Assert.That(player.CanControl, Is.True);
-            Assert.That(Object.FindObjectsByType<RunnerBrain>(FindObjectsSortMode.None).Length, Is.EqualTo(5));
+            Assert.That(Object.FindObjectsByType<RunnerBrain>(FindObjectsSortMode.None).Length, Is.EqualTo(0));
         }
         [UnityTest]
         public IEnumerator PauseCanReturnToMenuWithoutLeavingTimeFrozen()
         {
             yield return Open(); yield return Escape();
             flow.transform.Find("Pause/Card/PauseMenuButton").GetComponent<Button>().onClick.Invoke();
-            yield return new WaitForSecondsRealtime(.5f);
+            var confirmation = flow.transform.Find("Leave confirmation");
+            Assert.That(confirmation.gameObject.activeSelf, Is.True);
+            Assert.That(Time.timeScale, Is.Zero);
+            yield return Escape();
+            Assert.That(confirmation.gameObject.activeSelf, Is.False);
+            Assert.That(flow.State, Is.EqualTo(ForestPlayState.Paused));
+            flow.transform.Find("Pause/Card/PauseRestartButton").GetComponent<Button>().onClick.Invoke();
+            Assert.That(confirmation.Find("Card/Title").GetComponent<TMP_Text>().text, Does.Contain("CHƠI LẠI"));
+            confirmation.Find("Card/CancelLeaveButton").GetComponent<Button>().onClick.Invoke();
+            flow.transform.Find("Pause/Card/PauseMenuButton").GetComponent<Button>().onClick.Invoke();
+            yield return Capture("Pause_LeaveConfirmation");
+            confirmation.Find("Card/ConfirmLeaveButton").GetComponent<Button>().onClick.Invoke();
+            yield return WaitForLoadingScreen();
             Assert.That(SceneManager.GetActiveScene().path, Is.EqualTo(GameScenes.MainMenu)); Assert.That(Time.timeScale, Is.EqualTo(1));
             Assert.That(Object.FindFirstObjectByType<MainMenuController>(), Is.Not.Null); Assert.That(Cursor.lockState, Is.EqualTo(CursorLockMode.None));
         }
@@ -95,16 +142,32 @@ namespace EchoesOfTheFog.Tests
         public IEnumerator DeathCanReturnToMenuAndCompletedLevelCannotBeResumedWithEscape()
         {
             yield return Open(); var mission = Object.FindFirstObjectByType<ForestMission>(); input.GetComponent<PlayerEquipment>().TryEquipWeapon();
-            Assert.That(mission.ReachVillage(input.GetComponent<PlayerEquipment>()), Is.True); yield return null;
+            yield return ForestOpeningTests.FinishSporeHunt(mission);
+            Assert.That(mission.ReachVillage(input.GetComponent<PlayerEquipment>()), Is.True);
+            yield return null;
             Assert.That(flow.State, Is.EqualTo(ForestPlayState.Completed)); yield return Escape();
             Assert.That(flow.State, Is.EqualTo(ForestPlayState.Completed)); Assert.That(Time.timeScale, Is.Zero);
-            flow.Restart(); yield return new WaitForSecondsRealtime(.6f);
+            flow.Restart(); yield return WaitForLoadingScreen();
             flow = Object.FindFirstObjectByType<ForestGameFlow>(); input = Object.FindFirstObjectByType<PlayerInputReader>();
             input.GetComponent<Health>().TakeDamage(100); yield return null;
+            float deadline = Time.realtimeSinceStartup + 8;
+            while (flow.State == ForestPlayState.Dying && Time.realtimeSinceStartup < deadline) yield return null;
+            Assert.That(flow.State, Is.EqualTo(ForestPlayState.GameOver));
             flow.transform.Find("Game Over/Card/DeathMenuButton").GetComponent<Button>().onClick.Invoke();
-            yield return new WaitForSecondsRealtime(.5f);
+            yield return WaitForLoadingScreen();
             Assert.That(SceneManager.GetActiveScene().path, Is.EqualTo(GameScenes.MainMenu)); Assert.That(Time.timeScale, Is.EqualTo(1));
         }
+        internal static IEnumerator WaitForLoadingScreen()
+        {
+            var screen = GameObject.Find("Loading screen");
+            Assert.That(screen, Is.Not.Null);
+            float deadline = Time.realtimeSinceStartup + 8f;
+            while (screen != null && Time.realtimeSinceStartup < deadline)
+                yield return null;
+            Assert.That(screen == null, Is.True);
+            yield return null;
+        }
+
         private IEnumerator Capture(string name)
         {
             var canvas = flow.GetComponent<Canvas>(); var scaler = canvas.GetComponent<CanvasScaler>(); var camera = Camera.main;
@@ -128,6 +191,7 @@ namespace EchoesOfTheFog.Tests
         [UnityTearDown]
         public IEnumerator Cleanup()
         {
+            RestoreCampaignPreferences(savedProgress, savedEntry);
             Time.timeScale = 1; Cursor.lockState = CursorLockMode.None; Cursor.visible = true;
             var scene = SceneManager.GetActiveScene(); SceneManager.SetActiveScene(SceneManager.CreateScene("AfterGameFlow")); yield return SceneManager.UnloadSceneAsync(scene);
             Time.timeScale = 1;

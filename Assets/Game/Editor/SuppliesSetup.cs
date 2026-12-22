@@ -27,7 +27,7 @@ namespace EchoesOfTheFog.Editor
             ProjectBackups.PreserveAsset(PlayerPath, "BeforeSupplies");
             ProjectBackups.PreserveAsset(GameScenes.Forest, "BeforeSupplies");
             ProjectBackups.PreserveAsset(GameScenes.MainMenu, "BeforeSupplies");
-            const string inputPath = "Assets/InputSystem_Actions.inputactions";
+            const string inputPath = "Assets/Game/Data/InputSystem_Actions.inputactions";
             // Edit a detached copy; the Editor's project-wide action asset may be enabled.
             var actions = InputActionAsset.FromJson(File.ReadAllText(inputPath));
             var map = actions.FindActionMap("Player", true);
@@ -120,7 +120,7 @@ namespace EchoesOfTheFog.Editor
             int mask = ~LayerMask.GetMask("Player", "Enemy", "Interactable"); Physics.SyncTransforms();
             if (!Physics.Raycast(new Vector3(x, 10, z), Vector3.down, out var hit, 25, mask, QueryTriggerInteraction.Ignore)) throw new InvalidOperationException("No supply station ground");
             var group = new GameObject("Supply station " + z).transform; group.SetParent(parent);
-            var table = (GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Flooded_Grounds/Prefabs/Props/Prop_LargeTable_A.prefab"), group);
+            var table = (GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Game/ThirdParty/Flooded_Grounds/Prefabs/Props/Prop_LargeTable_A.prefab"), group);
             table.transform.localScale = Vector3.one; var bounds = Bounds(table); table.transform.localScale *= .7f / bounds.size.y;
             bounds = Bounds(table); table.transform.position += hit.point - new Vector3(bounds.center.x, bounds.min.y, bounds.center.z); bounds = Bounds(table);
             if (bounds.size.x < .95f || bounds.size.z < .6f) throw new InvalidOperationException("Supply tabletop is too small: " + bounds.size);

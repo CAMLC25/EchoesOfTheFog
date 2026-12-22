@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8aa10ebb7ad75aac9b31a3b94bd5b4bc
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423478
+  packageName: "Oddfolk UI \u2014 Illustrated Menus for Unity UI Toolkit"
+  packageVersion: 1.1.0
+  assetPath: Assets/OddfolkUI/Audio/Oddfolk Gentle UI.asset
+  uploadId: 1092022

@@ -1,0 +1,58 @@
+{
+  "date": "2026-10-14",
+  "maps": [
+    {
+      "path": "[original local path omitted]/ExpeditionMapWoods.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256": "21e6f9c9c8059b654d85e5791aa91a43461bbdaebe1f6256e8779b21c3d0ddb6",
+      "bytes": 3061085
+    },
+    {
+      "path": "[original local path omitted]/ExpeditionMapGarden.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256": "9cdd6270aa3eae92a83a381a0357e69e565088c34a9b967826f0109a7748d970",
+      "bytes": 3724982
+    },
+    {
+      "path": "[original local path omitted]/ExpeditionMapCauseway.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256": "cca12d3e720ca32b1b75cbc6889fdf544b852e163fa693ce5a7afbe5f863875e",
+      "bytes": 3129152
+    }
+  ],
+  "coordinates": "Normalized from top-left",
+  "anchors": {
+    "Home": [
+      0.18,
+      0.62
+    ],
+    "Resource": [
+      0.55,
+      0.37
+    ],
+    "Goal": [
+      0.83,
+      0.22
+    ]
+  },
+  "nativeIntegration": "NOT_RUN by art worker; root/Expedition owner handles native overlay and import",
+  "generationAttempts": {
+    "Woods": 2,
+    "Garden": 2,
+    "Causeway": 1
+  },
+  "notes": "All maps are opaque RGB1536x1024 landscape, individual JPEG previews inspected; no existing exact terrain plate was found; no Unity/source/galleryR04 changes.",
+  "deliveryPrivacyNote": "Absolute workstation paths are shortened to their original filenames. Original records are retained in the full delivery Review/Baseline/ArtSources. This does not verify rights or reconstruct missing provenance."
+}

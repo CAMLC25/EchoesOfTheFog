@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 11bcc67e82de54208584ea3330f01c93
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {fileID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423478
+  packageName: "Oddfolk UI \u2014 Illustrated Menus for Unity UI Toolkit"
+  packageVersion: 1.1.0
+  assetPath: Assets/OddfolkUI/Samples/AgentScreens/Runtime/OddfolkSampleReader.cs
+  uploadId: 1092022

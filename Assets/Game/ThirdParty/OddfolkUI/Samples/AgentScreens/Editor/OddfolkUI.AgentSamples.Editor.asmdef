@@ -1,0 +1,1 @@
+{"name":"OddfolkUI.AgentSamples.Editor","rootNamespace":"OddfolkUI.Samples.Editor","references":["OddfolkUI.Runtime","OddfolkUI.AgentSamples"],"includePlatforms":["Editor"],"autoReferenced":true}

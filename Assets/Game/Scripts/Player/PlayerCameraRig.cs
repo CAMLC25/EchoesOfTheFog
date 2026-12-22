@@ -23,7 +23,7 @@ namespace EchoesOfTheFog.Player
 
         public float Yaw { get; private set; }
         public float Pitch => pitch;
-        public bool IsAiming => input != null && input.AimHeld && (equipment == null || equipment.HasWeapon);
+        public bool IsAiming => input != null && input.AimHeld && (equipment == null || equipment.WeaponDrawn);
 
         private void Awake()
         {

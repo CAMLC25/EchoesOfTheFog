@@ -1,0 +1,1940 @@
+{
+  "entries": [
+    {
+      "key": "objectiveTitle",
+      "values": [
+        "Light the trail beacon",
+        "Зажгите лесной маяк",
+        "Enciende la baliza del sendero",
+        "Acenda o sinal da trilha",
+        "Allumez la balise du sentier",
+        "Entzünde das Wegfeuer"
+      ]
+    },
+    {
+      "key": "objectiveGathering",
+      "values": [
+        "Gathering",
+        "Сбор семян",
+        "Recolección",
+        "Coleta",
+        "Récolte",
+        "Sammeln"
+      ]
+    },
+    {
+      "key": "objectiveReady",
+      "values": [
+        "Ready to offer",
+        "Можно поднести",
+        "Ofrenda lista",
+        "Pronto para oferecer",
+        "Offrande prête",
+        "Bereit zur Opfergabe"
+      ]
+    },
+    {
+      "key": "objectiveComplete",
+      "values": [
+        "Beacon lit",
+        "Маяк зажжён",
+        "Baliza encendida",
+        "Sinal aceso",
+        "Balise allumée",
+        "Wegfeuer entzündet"
+      ]
+    },
+    {
+      "key": "objectiveGatherCopy",
+      "values": [
+        "Gather glow seeds for a single offering.",
+        "Соберите семена для одного подношения.",
+        "Reúne semillas luminosas para una ofrenda.",
+        "Reúna sementes luminosas para uma oferenda.",
+        "Récoltez des graines lumineuses pour une offrande.",
+        "Sammle Leuchtsamen für eine Opfergabe."
+      ]
+    },
+    {
+      "key": "objectiveReadyCopy",
+      "values": [
+        "Six glow seeds are ready for an offering.",
+        "Шесть семян готовы к подношению.",
+        "Hay seis semillas luminosas listas para una ofrenda.",
+        "Seis sementes luminosas estão prontas para uma oferenda.",
+        "Six graines lumineuses sont prêtes à être offertes.",
+        "Sechs Leuchtsamen sind für eine Opfergabe bereit."
+      ]
+    },
+    {
+      "key": "objectiveCompleteCopy",
+      "values": [
+        "Six seeds offered. The beacon holds your light.",
+        "Шесть семян поднесены. Маяк хранит ваш свет.",
+        "Has ofrecido seis semillas. La baliza conserva tu luz.",
+        "Seis sementes oferecidas. O sinal guarda sua luz.",
+        "Six graines offertes. La balise garde votre lumière.",
+        "Sechs Samen wurden dargebracht. Das Wegfeuer bewahrt dein Licht."
+      ]
+    },
+    {
+      "key": "objectiveNext",
+      "values": [
+        "Select the seed pouch when ready.",
+        "Когда будете готовы, выберите мешочек.",
+        "Selecciona la bolsa de semillas cuando estés listo.",
+        "Selecione a bolsa de sementes quando estiver pronto.",
+        "Sélectionnez la bourse de graines quand vous serez prêt.",
+        "Wähle den Samenbeutel, wenn du bereit bist."
+      ]
+    },
+    {
+      "key": "steadyLight",
+      "values": [
+        "Steady light",
+        "Свет устойчив",
+        "Luz estable",
+        "Luz estável",
+        "Lumière stable",
+        "Stabiles Licht"
+      ]
+    },
+    {
+      "key": "lowLightState",
+      "values": [
+        "Low light",
+        "Мало света",
+        "Poca luz",
+        "Pouca luz",
+        "Lumière faible",
+        "Wenig Licht"
+      ]
+    },
+    {
+      "key": "emptyLightState",
+      "values": [
+        "Empty",
+        "Фонарь погас",
+        "Vacío",
+        "Vazio",
+        "Vide",
+        "Leer"
+      ]
+    },
+    {
+      "key": "fullLightState",
+      "values": [
+        "Fully charged",
+        "Полный заряд",
+        "Carga completa",
+        "Carga completa",
+        "Charge complète",
+        "Voll aufgeladen"
+      ]
+    },
+    {
+      "key": "lanternDescription",
+      "values": [
+        "Spend light to gather a glow seed.",
+        "Потратьте свет, чтобы собрать семя.",
+        "Gasta luz para recoger una semilla luminosa.",
+        "Gaste luz para coletar uma semente luminosa.",
+        "Dépensez de la lumière pour récolter une graine lumineuse.",
+        "Verbrauche Licht, um einen Leuchtsamen zu sammeln."
+      ]
+    },
+    {
+      "key": "keyDescription",
+      "values": [
+        "A worn brass key with an ornate bow.",
+        "Старый латунный ключ с узорной головкой.",
+        "Una llave de latón gastada con cabeza ornamentada.",
+        "Uma chave de latão gasta com cabeça ornamentada.",
+        "Une clé en laiton usée, à la tête ouvragée.",
+        "Ein abgenutzter Messingschlüssel mit verziertem Griff."
+      ]
+    },
+    {
+      "key": "pouchDescription",
+      "values": [
+        "Offer six glow seeds to the trail beacon.",
+        "Поднесите шесть семян лесному маяку.",
+        "Ofrece seis semillas luminosas a la baliza del sendero.",
+        "Ofereça seis sementes luminosas ao sinal da trilha.",
+        "Offrez six graines lumineuses à la balise du sentier.",
+        "Bringe dem Wegfeuer sechs Leuchtsamen dar."
+      ]
+    },
+    {
+      "key": "keyInspected",
+      "values": [
+        "A small brass key, worn smooth. Its ornate bow catches the light.",
+        "Маленький латунный ключ, гладкий от времени. Узорная головка отражает свет.",
+        "Una pequeña llave de latón, pulida por el uso. Su cabeza ornamentada refleja la luz.",
+        "Uma pequena chave de latão, alisada pelo uso. Sua cabeça ornamentada reflete a luz.",
+        "Une petite clé en laiton, polie par l'usure. Sa tête ouvragée accroche la lumière.",
+        "Ein kleiner Messingschlüssel, vom Gebrauch glatt geworden. Sein verzierter Griff fängt das Licht ein."
+      ]
+    },
+    {
+      "key": "beaconRestored",
+      "values": [
+        "6 seeds offered. Trail beacon lit.",
+        "Поднесено 6 семян. Лесной маяк зажжён.",
+        "6 semillas ofrecidas. Baliza del sendero encendida.",
+        "6 sementes oferecidas. Sinal da trilha aceso.",
+        "6 graines offertes. Balise du sentier allumée.",
+        "6 Samen dargebracht. Wegfeuer entzündet."
+      ]
+    },
+    {
+      "key": "gatherCost",
+      "values": [
+        "10 lantern charge per seed",
+        "10 единиц заряда за семя",
+        "10 de carga de linterna por semilla",
+        "10 de carga da lanterna por semente",
+        "10 de charge de lanterne par graine",
+        "10 Ladungspunkte pro Samen"
+      ]
+    },
+    {
+      "key": "offeringComplete",
+      "values": [
+        "This offering is complete.",
+        "Это подношение завершено.",
+        "Esta ofrenda está completa.",
+        "Esta oferenda está concluída.",
+        "Cette offrande est terminée.",
+        "Diese Opfergabe ist abgeschlossen."
+      ]
+    },
+    {
+      "key": "pouchFull",
+      "values": [
+        "Seed pouch is full.",
+        "Мешочек семян полон.",
+        "La bolsa de semillas está llena.",
+        "A bolsa de sementes está cheia.",
+        "La bourse de graines est pleine.",
+        "Der Samenbeutel ist voll."
+      ]
+    },
+    {
+      "key": "seedPouch",
+      "values": [
+        "Seed pouch",
+        "Мешочек семян",
+        "Bolsa de semillas",
+        "Bolsa de sementes",
+        "Bourse de graines",
+        "Samenbeutel"
+      ]
+    },
+    {
+      "key": "offeringReady",
+      "values": [
+        "6 seeds · one offering",
+        "6 семян · одно подношение",
+        "6 semillas · una ofrenda",
+        "6 sementes · uma oferenda",
+        "6 graines · une offrande",
+        "6 Samen · eine Opfergabe"
+      ]
+    },
+    {
+      "key": "keyReadOnly",
+      "values": [
+        "Inspecting does not consume the key.",
+        "Осмотр не расходует ключ.",
+        "Inspeccionar no consume la llave.",
+        "Inspecionar não consome a chave.",
+        "L'inspection ne consomme pas la clé.",
+        "Beim Untersuchen wird der Schlüssel nicht verbraucht."
+      ]
+    },
+    {
+      "key": "lanternLabel",
+      "values": [
+        "Lantern",
+        "Фонарь",
+        "Linterna",
+        "Lanterna",
+        "Lanterne",
+        "Laterne"
+      ]
+    },
+    {
+      "key": "oldKey",
+      "values": [
+        "Old key",
+        "Старый ключ",
+        "Llave vieja",
+        "Chave antiga",
+        "Vieille clé",
+        "Alter Schlüssel"
+      ]
+    },
+    {
+      "key": "equipmentLabel",
+      "values": [
+        "Equipment · 1 / 2 / 3",
+        "Снаряжение · 1 / 2 / 3",
+        "Equipo · 1 / 2 / 3",
+        "Equipamento · 1 / 2 / 3",
+        "Équipement · 1 / 2 / 3",
+        "Ausrüstung · 1 / 2 / 3"
+      ]
+    },
+    {
+      "key": "lanternToolLabel",
+      "values": [
+        "1 · Lantern",
+        "1 · Фонарь",
+        "1 · Linterna",
+        "1 · Lanterna",
+        "1 · Lanterne",
+        "1 · Laterne"
+      ]
+    },
+    {
+      "key": "keyToolLabel",
+      "values": [
+        "2 · Old key",
+        "2 · Старый ключ",
+        "2 · Llave vieja",
+        "2 · Chave antiga",
+        "2 · Vieille clé",
+        "2 · Alter Schlüssel"
+      ]
+    },
+    {
+      "key": "seedsToolLabel",
+      "values": [
+        "3 · Seed pouch",
+        "3 · Мешочек",
+        "3 · Bolsa de semillas",
+        "3 · Bolsa de sementes",
+        "3 · Bourse de graines",
+        "3 · Samenbeutel"
+      ]
+    },
+    {
+      "key": "toolSelected",
+      "values": [
+        "Selected",
+        "Выбрано",
+        "Seleccionado",
+        "Selecionado",
+        "Sélectionné",
+        "Ausgewählt"
+      ]
+    },
+    {
+      "key": "inspectKeyButton",
+      "values": [
+        "Inspect key",
+        "Осмотреть ключ",
+        "Inspeccionar llave",
+        "Inspecionar chave",
+        "Examiner la clé",
+        "Schlüssel untersuchen"
+      ]
+    },
+    {
+      "key": "offerSeedsButton",
+      "values": [
+        "Offer 6 seeds",
+        "Поднести 6 семян",
+        "Ofrecer 6 semillas",
+        "Oferecer 6 sementes",
+        "Offrir 6 graines",
+        "6 Samen darbringen"
+      ]
+    },
+    {
+      "key": "objectiveProgress",
+      "values": [
+        "{0} / {1} glow seeds",
+        "{0} / {1} светящихся семян",
+        "{0} / {1} semillas luminosas",
+        "{0} / {1} sementes luminosas",
+        "{0} / {1} graines lumineuses",
+        "{0} / {1} Leuchtsamen"
+      ]
+    },
+    {
+      "key": "needSeeds",
+      "values": [
+        "More seeds needed: {0}",
+        "Нужно ещё семян: {0}",
+        "Faltan semillas: {0}",
+        "Faltam sementes: {0}",
+        "Graines manquantes : {0}",
+        "Noch benötigte Samen: {0}"
+      ]
+    },
+    {
+      "key": "brandLabel",
+      "values": [
+        "ODDFOLK UI",
+        "ODDFOLK UI",
+        "ODDFOLK UI",
+        "ODDFOLK UI",
+        "ODDFOLK UI",
+        "ODDFOLK UI"
+      ]
+    },
+    {
+      "key": "titleLabel",
+      "values": [
+        "THE LAST\nLIGHT",
+        "ПОСЛЕДНИЙ\nОГОНЬ",
+        "LA ÚLTIMA\nLUZ",
+        "A ÚLTIMA\nLUZ",
+        "LA DERNIÈRE\nLUMIÈRE",
+        "DAS LETZTE\nLICHT"
+      ]
+    },
+    {
+      "key": "startButton",
+      "values": [
+        "New game",
+        "Новая игра",
+        "Nueva partida",
+        "Novo jogo",
+        "Nouvelle partie",
+        "Neues Spiel"
+      ]
+    },
+    {
+      "key": "continueButton",
+      "values": [
+        "Continue",
+        "Продолжить",
+        "Continuar",
+        "Continuar",
+        "Continuer",
+        "Fortsetzen"
+      ]
+    },
+    {
+      "key": "menuSettingsButton",
+      "values": [
+        "Settings",
+        "Настройки",
+        "Ajustes",
+        "Configurações",
+        "Paramètres",
+        "Einstellungen"
+      ]
+    },
+    {
+      "key": "pauseSettingsButton",
+      "values": [
+        "Settings",
+        "Настройки",
+        "Ajustes",
+        "Configurações",
+        "Paramètres",
+        "Einstellungen"
+      ]
+    },
+    {
+      "key": "quitButton",
+      "values": [
+        "Quit game",
+        "Выйти из игры",
+        "Salir del juego",
+        "Sair do jogo",
+        "Quitter le jeu",
+        "Spiel beenden"
+      ]
+    },
+    {
+      "key": "pauseButton",
+      "values": [
+        "Pause",
+        "Пауза",
+        "Pausa",
+        "Pausa",
+        "Pause",
+        "Pause"
+      ]
+    },
+    {
+      "key": "demoEyebrow",
+      "values": [
+        "Demo controls",
+        "Управление демо",
+        "Controles de la demo",
+        "Controles da demonstração",
+        "Commandes de la démo",
+        "Demo-Steuerung"
+      ]
+    },
+    {
+      "key": "demoCaveat",
+      "values": [
+        "Progress lasts until you close the demo.",
+        "Прогресс сохраняется до закрытия демо.",
+        "El progreso dura hasta que cierres la demo.",
+        "O progresso dura até você fechar a demonstração.",
+        "La progression est conservée jusqu'à la fermeture de la démo.",
+        "Der Fortschritt bleibt bis zum Schließen der Demo erhalten."
+      ]
+    },
+    {
+      "key": "demoSeedButton",
+      "values": [
+        "Gather seed · -10 light",
+        "Собрать семечко · -10 заряда",
+        "Recoger semilla · -10 de luz",
+        "Coletar semente · -10 de luz",
+        "Récolter une graine · -10 de lumière",
+        "Samen sammeln · -10 Licht"
+      ]
+    },
+    {
+      "key": "demoLightButton",
+      "values": [
+        "Refill lantern",
+        "Заправить фонарь",
+        "Recargar linterna",
+        "Recarregar lanterna",
+        "Recharger la lanterne",
+        "Laterne auffüllen"
+      ]
+    },
+    {
+      "key": "footerKeys",
+      "values": [
+        "Tab · Navigate  |  Enter · Select  |  Esc · Back",
+        "Tab · Переход  |  Enter · Выбор  |  Esc · Назад",
+        "Tab · Navegar / Intro · Seleccionar / Esc · Volver",
+        "Tab · Navegar / Enter · Selecionar / Esc · Voltar",
+        "Tab · Naviguer / Entrée · Choisir / Échap · Retour",
+        "Tab · Navigieren / Eingabe · Auswählen / Esc · Zurück"
+      ]
+    },
+    {
+      "key": "pauseTitle",
+      "values": [
+        "Paused",
+        "Пауза",
+        "En pausa",
+        "Em pausa",
+        "En pause",
+        "Pausiert"
+      ]
+    },
+    {
+      "key": "resumeButton",
+      "values": [
+        "Resume",
+        "Продолжить",
+        "Reanudar",
+        "Retomar",
+        "Reprendre",
+        "Weiterspielen"
+      ]
+    },
+    {
+      "key": "returnButton",
+      "values": [
+        "Main menu",
+        "Главное меню",
+        "Menú principal",
+        "Menu principal",
+        "Menu principal",
+        "Hauptmenü"
+      ]
+    },
+    {
+      "key": "settingsTitle",
+      "values": [
+        "Settings",
+        "Настройки",
+        "Ajustes",
+        "Configurações",
+        "Paramètres",
+        "Einstellungen"
+      ]
+    },
+    {
+      "key": "volumeSlider",
+      "values": [
+        "Master volume",
+        "Общая громкость",
+        "Volumen general",
+        "Volume geral",
+        "Volume général",
+        "Gesamtlautstärke"
+      ]
+    },
+    {
+      "key": "textSizeSlider",
+      "values": [
+        "Text size",
+        "Размер текста",
+        "Tamaño del texto",
+        "Tamanho do texto",
+        "Taille du texte",
+        "Textgröße"
+      ]
+    },
+    {
+      "key": "languageGroup",
+      "values": [
+        "Language",
+        "Язык",
+        "Idioma",
+        "Idioma",
+        "Langue",
+        "Sprache"
+      ]
+    },
+    {
+      "key": "skinGroup",
+      "values": [
+        "Color theme",
+        "Цветовая тема",
+        "Tema de color",
+        "Tema de cores",
+        "Palette de couleurs",
+        "Farbschema"
+      ]
+    },
+    {
+      "key": "contrastToggle",
+      "values": [
+        "High contrast",
+        "Высокий контраст",
+        "Alto contraste",
+        "Alto contraste",
+        "Contraste élevé",
+        "Hoher Kontrast"
+      ]
+    },
+    {
+      "key": "motionToggle",
+      "values": [
+        "Reduce motion",
+        "Меньше анимации",
+        "Reducir movimiento",
+        "Reduzir movimento",
+        "Réduire les animations",
+        "Bewegung reduzieren"
+      ]
+    },
+    {
+      "key": "applyButton",
+      "values": [
+        "Apply",
+        "Применить",
+        "Aplicar",
+        "Aplicar",
+        "Appliquer",
+        "Übernehmen"
+      ]
+    },
+    {
+      "key": "cancelSettingsButton",
+      "values": [
+        "Cancel",
+        "Отмена",
+        "Cancelar",
+        "Cancelar",
+        "Annuler",
+        "Abbrechen"
+      ]
+    },
+    {
+      "key": "defaultsButton",
+      "values": [
+        "Reset settings",
+        "Сбросить настройки",
+        "Restablecer",
+        "Restaurar",
+        "Réinitialiser",
+        "Zurücksetzen"
+      ]
+    },
+    {
+      "key": "modalCancelButton",
+      "values": [
+        "Cancel",
+        "Отмена",
+        "Cancelar",
+        "Cancelar",
+        "Annuler",
+        "Abbrechen"
+      ]
+    },
+    {
+      "key": "sizeStandard",
+      "values": [
+        "Standard",
+        "Обычный",
+        "Estándar",
+        "Padrão",
+        "Standard",
+        "Standard"
+      ]
+    },
+    {
+      "key": "sizeLarge",
+      "values": [
+        "Large",
+        "Крупный",
+        "Grande",
+        "Grande",
+        "Grand",
+        "Groß"
+      ]
+    },
+    {
+      "key": "sizeLargest",
+      "values": [
+        "Extra large",
+        "Очень крупный",
+        "Muy grande",
+        "Muito grande",
+        "Très grand",
+        "Sehr groß"
+      ]
+    },
+    {
+      "key": "skinEmber",
+      "values": [
+        "Lantern",
+        "Фонарь",
+        "Linterna",
+        "Lanterna",
+        "Lanterne",
+        "Laterne"
+      ]
+    },
+    {
+      "key": "skinMoss",
+      "values": [
+        "Mist",
+        "Туман",
+        "Niebla",
+        "Névoa",
+        "Brume",
+        "Nebel"
+      ]
+    },
+    {
+      "key": "skinDusk",
+      "values": [
+        "Dusk",
+        "Сумерки",
+        "Crepúsculo",
+        "Crepúsculo",
+        "Crépuscule",
+        "Dämmerung"
+      ]
+    },
+    {
+      "key": "sessionReady",
+      "values": [
+        "Progress lasts until you close the demo.",
+        "Прогресс сохраняется до закрытия демо.",
+        "El progreso dura hasta que cierres la demo.",
+        "O progresso dura até você fechar a demonstração.",
+        "La progression est conservée jusqu'à la fermeture de la démo.",
+        "Der Fortschritt bleibt bis zum Schließen der Demo erhalten."
+      ]
+    },
+    {
+      "key": "location",
+      "values": [
+        "The quiet woods",
+        "Тихий лес",
+        "El bosque tranquilo",
+        "A floresta tranquila",
+        "Le bois paisible",
+        "Der stille Wald"
+      ]
+    },
+    {
+      "key": "demoLocation",
+      "values": [
+        "The quiet woods",
+        "Тихий лес",
+        "El bosque tranquilo",
+        "A floresta tranquila",
+        "Le bois paisible",
+        "Der stille Wald"
+      ]
+    },
+    {
+      "key": "lightValue",
+      "values": [
+        "Light: {0} / {1}",
+        "Свет: {0} / {1}",
+        "Luz: {0} / {1}",
+        "Luz: {0} / {1}",
+        "Lumière : {0} / {1}",
+        "Licht: {0} / {1}"
+      ]
+    },
+    {
+      "key": "seedLabel",
+      "values": [
+        "Seeds · {0}",
+        "Семена · {0}",
+        "Semillas · {0}",
+        "Sementes · {0}",
+        "Graines · {0}",
+        "Samen · {0}"
+      ]
+    },
+    {
+      "key": "draftChanged",
+      "values": [
+        "Preview · unsaved changes",
+        "Предпросмотр · не сохранено",
+        "Vista previa · cambios sin guardar",
+        "Prévia · alterações não salvas",
+        "Aperçu · modifications non enregistrées",
+        "Vorschau · ungespeicherte Änderungen"
+      ]
+    },
+    {
+      "key": "settingsDone",
+      "values": [
+        "Done",
+        "Готово",
+        "Listo",
+        "Concluído",
+        "Terminé",
+        "Fertig"
+      ]
+    },
+    {
+      "key": "noticeInfo",
+      "values": [
+        "Information",
+        "Информация",
+        "Información",
+        "Informação",
+        "Information",
+        "Information"
+      ]
+    },
+    {
+      "key": "noticeSuccess",
+      "values": [
+        "Success",
+        "Готово",
+        "Éxito",
+        "Sucesso",
+        "Succès",
+        "Erfolg"
+      ]
+    },
+    {
+      "key": "noticeWarning",
+      "values": [
+        "Warning",
+        "Внимание",
+        "Advertencia",
+        "Aviso",
+        "Avertissement",
+        "Warnung"
+      ]
+    },
+    {
+      "key": "noticeError",
+      "values": [
+        "Error",
+        "Ошибка",
+        "Error",
+        "Erro",
+        "Erreur",
+        "Fehler"
+      ]
+    },
+    {
+      "key": "noticeDismissButton",
+      "values": [
+        "Dismiss",
+        "Скрыть",
+        "Cerrar",
+        "Fechar",
+        "Fermer",
+        "Schließen"
+      ]
+    },
+    {
+      "key": "noticeRetrySaving",
+      "values": [
+        "Retry saving",
+        "Повторить сохранение",
+        "Reintentar guardado",
+        "Tentar salvar novamente",
+        "Réessayer l'enregistrement",
+        "Speichern erneut versuchen"
+      ]
+    },
+    {
+      "key": "demoFeedbackLabel",
+      "values": [
+        "Feedback examples",
+        "Примеры уведомлений",
+        "Ejemplos de avisos",
+        "Exemplos de notificações",
+        "Exemples de notifications",
+        "Beispielmeldungen"
+      ]
+    },
+    {
+      "key": "demoSuccessButton",
+      "values": [
+        "Success",
+        "Успех",
+        "Éxito",
+        "Sucesso",
+        "Succès",
+        "Erfolg"
+      ]
+    },
+    {
+      "key": "demoWarningButton",
+      "values": [
+        "Warning",
+        "Предупреждение",
+        "Advertencia",
+        "Aviso",
+        "Avertissement",
+        "Warnung"
+      ]
+    },
+    {
+      "key": "demoErrorButton",
+      "values": [
+        "Error",
+        "Ошибка",
+        "Error",
+        "Erro",
+        "Erreur",
+        "Fehler"
+      ]
+    },
+    {
+      "key": "demoNoticeSuccess",
+      "values": [
+        "Example success notification. No data was changed.",
+        "Пример уведомления об успехе. Данные не изменены.",
+        "Ejemplo de aviso de éxito. No se ha cambiado ningún dato.",
+        "Exemplo de notificação de sucesso. Nenhum dado foi alterado.",
+        "Exemple de notification de succès. Aucune donnée n'a été modifiée.",
+        "Beispiel einer Erfolgsmeldung. Es wurden keine Daten geändert."
+      ]
+    },
+    {
+      "key": "demoNoticeWarning",
+      "values": [
+        "Example warning notification. No data was changed.",
+        "Пример предупреждения. Данные не изменены.",
+        "Ejemplo de advertencia. No se ha cambiado ningún dato.",
+        "Exemplo de aviso. Nenhum dado foi alterado.",
+        "Exemple d'avertissement. Aucune donnée n'a été modifiée.",
+        "Beispiel einer Warnmeldung. Es wurden keine Daten geändert."
+      ]
+    },
+    {
+      "key": "demoNoticeError",
+      "values": [
+        "Example error notification. No data was changed.",
+        "Пример уведомления об ошибке. Данные не изменены.",
+        "Ejemplo de aviso de error. No se ha cambiado ningún dato.",
+        "Exemplo de notificação de erro. Nenhum dado foi alterado.",
+        "Exemple de notification d'erreur. Aucune donnée n'a été modifiée.",
+        "Beispiel einer Fehlermeldung. Es wurden keine Daten geändert."
+      ]
+    },
+    {
+      "key": "settingsSaved",
+      "values": [
+        "Settings saved",
+        "Настройки сохранены",
+        "Ajustes guardados",
+        "Configurações salvas",
+        "Paramètres enregistrés",
+        "Einstellungen gespeichert"
+      ]
+    },
+    {
+      "key": "settingsSaveFailed",
+      "values": [
+        "Settings applied for this session, but not saved. Retry saves applied settings only.",
+        "Настройки применены на этот сеанс, но не сохранены. Повтор сохраняет только применённые настройки.",
+        "Los ajustes se han aplicado a esta sesión, pero no se han guardado. Reintentar solo guarda los ajustes aplicados.",
+        "As configurações foram aplicadas nesta sessão, mas não foram salvas. Tentar novamente salva apenas as configurações aplicadas.",
+        "Les paramètres sont appliqués à cette session, mais ne sont pas enregistrés. Réessayer enregistre uniquement les paramètres appliqués.",
+        "Die Einstellungen gelten für diese Sitzung, wurden aber nicht gespeichert. Beim erneuten Versuch werden nur übernommene Einstellungen gespeichert."
+      ]
+    },
+    {
+      "key": "newTitle",
+      "values": [
+        "Start a new game?",
+        "Начать новую игру?",
+        "¿Empezar una nueva partida?",
+        "Começar um novo jogo?",
+        "Commencer une nouvelle partie ?",
+        "Neues Spiel starten?"
+      ]
+    },
+    {
+      "key": "newBody",
+      "values": [
+        "Your current progress will be replaced.",
+        "Текущий прогресс будет заменён.",
+        "Se reemplazará tu progreso actual.",
+        "Seu progresso atual será substituído.",
+        "Votre progression actuelle sera remplacée.",
+        "Dein aktueller Fortschritt wird ersetzt."
+      ]
+    },
+    {
+      "key": "newAction",
+      "values": [
+        "New game",
+        "Новая игра",
+        "Nueva partida",
+        "Novo jogo",
+        "Nouvelle partie",
+        "Neues Spiel"
+      ]
+    },
+    {
+      "key": "quitTitle",
+      "values": [
+        "Quit game?",
+        "Выйти из игры?",
+        "¿Salir del juego?",
+        "Sair do jogo?",
+        "Quitter le jeu ?",
+        "Spiel beenden?"
+      ]
+    },
+    {
+      "key": "quitBody",
+      "values": [
+        "The game will close. Unsaved progress may be lost.",
+        "Игра закроется. Несохранённый прогресс может быть потерян.",
+        "El juego se cerrará. Podrías perder el progreso no guardado.",
+        "O jogo será fechado. O progresso não salvo poderá ser perdido.",
+        "Le jeu va se fermer. La progression non enregistrée risque d'être perdue.",
+        "Das Spiel wird geschlossen. Ungespeicherter Fortschritt kann verloren gehen."
+      ]
+    },
+    {
+      "key": "quitAction",
+      "values": [
+        "Quit game",
+        "Выйти из игры",
+        "Salir del juego",
+        "Sair do jogo",
+        "Quitter le jeu",
+        "Spiel beenden"
+      ]
+    },
+    {
+      "key": "returnTitle",
+      "values": [
+        "Return to main menu?",
+        "Вернуться в главное меню?",
+        "¿Volver al menú principal?",
+        "Voltar ao menu principal?",
+        "Revenir au menu principal ?",
+        "Zum Hauptmenü zurückkehren?"
+      ]
+    },
+    {
+      "key": "returnBody",
+      "values": [
+        "Unsaved progress may be lost.",
+        "Несохранённый прогресс может быть потерян.",
+        "Podrías perder el progreso no guardado.",
+        "O progresso não salvo poderá ser perdido.",
+        "La progression non enregistrée risque d'être perdue.",
+        "Ungespeicherter Fortschritt kann verloren gehen."
+      ]
+    },
+    {
+      "key": "returnAction",
+      "values": [
+        "Main menu",
+        "Главное меню",
+        "Menú principal",
+        "Menu principal",
+        "Menu principal",
+        "Hauptmenü"
+      ]
+    },
+    {
+      "key": "demoReturnBody",
+      "values": [
+        "You can continue from the main menu.",
+        "Вы сможете продолжить из главного меню.",
+        "Puedes continuar desde el menú principal.",
+        "Você pode continuar pelo menu principal.",
+        "Vous pouvez continuer depuis le menu principal.",
+        "Du kannst im Hauptmenü fortsetzen."
+      ]
+    },
+    {
+      "key": "demoQuitBody",
+      "values": [
+        "Your progress will be lost when you close the game.",
+        "При закрытии игры текущий прогресс будет потерян.",
+        "Perderás el progreso cuando cierres el juego.",
+        "Seu progresso será perdido ao fechar o jogo.",
+        "Votre progression sera perdue à la fermeture du jeu.",
+        "Dein Fortschritt geht verloren, wenn du das Spiel schließt."
+      ]
+    },
+    {
+      "key": "editorQuitBody",
+      "values": [
+        "Quit works in a built game. The Unity Editor will stay open.",
+        "Выход работает в сборке игры. Редактор Unity останется открыт.",
+        "Salir funciona en una compilación del juego. El editor de Unity seguirá abierto.",
+        "Sair funciona em uma versão compilada do jogo. O Editor do Unity continuará aberto.",
+        "La sortie fonctionne dans une version compilée du jeu. L'éditeur Unity restera ouvert.",
+        "Beenden funktioniert in einem erstellten Spiel. Der Unity Editor bleibt geöffnet."
+      ]
+    },
+    {
+      "key": "muted",
+      "values": [
+        "Sound is off",
+        "Звук выключен",
+        "Sonido desactivado",
+        "Som desativado",
+        "Son désactivé",
+        "Ton ausgeschaltet"
+      ]
+    },
+    {
+      "key": "lanternLow",
+      "values": [
+        "Not enough light.",
+        "Недостаточно света.",
+        "No hay suficiente luz.",
+        "Luz insuficiente.",
+        "Pas assez de lumière.",
+        "Nicht genug Licht."
+      ]
+    },
+    {
+      "key": "editorQuit",
+      "values": [
+        "Quit works in a built game. The Unity Editor will stay open.",
+        "Выход работает в сборке игры. Редактор Unity останется открыт.",
+        "Salir funciona en una compilación del juego. El editor de Unity seguirá abierto.",
+        "Sair funciona em uma versão compilada do jogo. O Editor do Unity continuará aberto.",
+        "La sortie fonctionne dans une version compilée du jeu. L'éditeur Unity restera ouvert.",
+        "Beenden funktioniert in einem erstellten Spiel. Der Unity Editor bleibt geöffnet."
+      ]
+    },
+    {
+      "key": "musicVolumeSlider",
+      "values": [
+        "Music",
+        "Музыка",
+        "Música",
+        "Música",
+        "Musique",
+        "Musik"
+      ]
+    },
+    {
+      "key": "effectsVolumeSlider",
+      "values": [
+        "Sound effects",
+        "Звуковые эффекты",
+        "Efectos de sonido",
+        "Efeitos sonoros",
+        "Effets sonores",
+        "Soundeffekte"
+      ]
+    },
+    {
+      "key": "interfaceVolumeSlider",
+      "values": [
+        "UI sounds",
+        "Звуки интерфейса",
+        "Sonidos de interfaz",
+        "Sons da interface",
+        "Sons de l'interface",
+        "Oberflächenklänge"
+      ]
+    },
+    {
+      "key": "muteUnfocusedToggle",
+      "values": [
+        "Mute in background",
+        "Отключать звук в фоне",
+        "Silenciar en segundo plano",
+        "Silenciar em segundo plano",
+        "Couper le son en arrière-plan",
+        "Im Hintergrund stummschalten"
+      ]
+    },
+    {
+      "key": "musicSampleButton",
+      "values": [
+        "Listen",
+        "Слушать",
+        "Escuchar",
+        "Ouvir",
+        "Écouter",
+        "Anhören"
+      ]
+    },
+    {
+      "key": "effectsSampleButton",
+      "values": [
+        "Listen",
+        "Слушать",
+        "Escuchar",
+        "Ouvir",
+        "Écouter",
+        "Anhören"
+      ]
+    },
+    {
+      "key": "interfaceSampleButton",
+      "values": [
+        "Listen",
+        "Слушать",
+        "Escuchar",
+        "Ouvir",
+        "Écouter",
+        "Anhören"
+      ]
+    },
+    {
+      "key": "audioTabButton",
+      "values": [
+        "Audio",
+        "Звук",
+        "Audio",
+        "Áudio",
+        "Audio",
+        "Audio"
+      ]
+    },
+    {
+      "key": "displayTabButton",
+      "values": [
+        "Display",
+        "Экран",
+        "Pantalla",
+        "Tela",
+        "Affichage",
+        "Anzeige"
+      ]
+    },
+    {
+      "key": "accessibilityTabButton",
+      "values": [
+        "Accessibility",
+        "Доступность",
+        "Accesibilidad",
+        "Acessibilidade",
+        "Accessibilité",
+        "Barrierefreiheit"
+      ]
+    },
+    {
+      "key": "closeSettingsButton",
+      "values": [
+        "Close",
+        "Закрыть",
+        "Cerrar",
+        "Fechar",
+        "Fermer",
+        "Schließen"
+      ]
+    },
+    {
+      "key": "showcase.quiet.woods",
+      "values": [
+        "Quiet woods",
+        "Тихий лес",
+        "Bosque tranquilo",
+        "Floresta tranquila",
+        "Bois paisible",
+        "Stiller Wald"
+      ]
+    },
+    {
+      "key": "showcase.component.workbench",
+      "values": [
+        "Component workbench",
+        "Мастерская компонентов",
+        "Taller de componentes",
+        "Oficina de componentes",
+        "Atelier de composants",
+        "Komponentenwerkstatt"
+      ]
+    },
+    {
+      "key": "showcase.adjust.the.controls.and.see.your.trail.marker.change.preview.only.noth",
+      "values": [
+        "Adjust the controls and see your trail marker change. Preview only; nothing is saved.",
+        "Меняйте параметры и наблюдайте за меткой. Это предпросмотр — ничего не сохраняется.",
+        "Ajusta los controles y observa cómo cambia la señal del sendero. Es solo una vista previa; no se guarda nada.",
+        "Ajuste os controles e veja o marcador da trilha mudar. É apenas uma prévia; nada é salvo.",
+        "Réglez les commandes et observez votre repère changer. C'est un aperçu ; rien n'est enregistré.",
+        "Passe die Steuerelemente an und beobachte deine Wegmarkierung. Nur eine Vorschau; nichts wird gespeichert."
+      ]
+    },
+    {
+      "key": "showcase.color.theme",
+      "values": [
+        "Color theme",
+        "Цветовая тема",
+        "Tema de color",
+        "Tema de cores",
+        "Palette de couleurs",
+        "Farbschema"
+      ]
+    },
+    {
+      "key": "showcase.text.size",
+      "values": [
+        "Text size",
+        "Размер текста",
+        "Tamaño del texto",
+        "Tamanho do texto",
+        "Taille du texte",
+        "Textgröße"
+      ]
+    },
+    {
+      "key": "showcase.high.contrast",
+      "values": [
+        "High contrast",
+        "Высокий контраст",
+        "Alto contraste",
+        "Alto contraste",
+        "Contraste élevé",
+        "Hoher Kontrast"
+      ]
+    },
+    {
+      "key": "showcase.reduce.motion",
+      "values": [
+        "Reduce motion",
+        "Уменьшить движение",
+        "Reducir movimiento",
+        "Reduzir movimento",
+        "Réduire les animations",
+        "Bewegung reduzieren"
+      ]
+    },
+    {
+      "key": "showcase.compare.color.themes",
+      "values": [
+        "Compare color themes",
+        "Сравнить цветовые темы",
+        "Comparar temas de color",
+        "Comparar temas de cores",
+        "Comparer les palettes de couleurs",
+        "Farbschemata vergleichen"
+      ]
+    },
+    {
+      "key": "showcase.trail.marker.preview",
+      "values": [
+        "Trail marker preview",
+        "Предпросмотр метки тропы",
+        "Vista previa de señal",
+        "Prévia do marcador da trilha",
+        "Aperçu du repère",
+        "Vorschau der Wegmarkierung"
+      ]
+    },
+    {
+      "key": "showcase.marker.name",
+      "values": [
+        "Marker name",
+        "Название метки",
+        "Nombre de la señal",
+        "Nome do marcador",
+        "Nom du repère",
+        "Name der Markierung"
+      ]
+    },
+    {
+      "key": "showcase.marker",
+      "values": [
+        "Marker",
+        "Метка",
+        "Señal",
+        "Marcador",
+        "Repère",
+        "Markierung"
+      ]
+    },
+    {
+      "key": "showcase.camp",
+      "values": [
+        "Camp",
+        "Лагерь",
+        "Campamento",
+        "Acampamento",
+        "Campement",
+        "Lager"
+      ]
+    },
+    {
+      "key": "showcase.water",
+      "values": [
+        "Water",
+        "Вода",
+        "Agua",
+        "Água",
+        "Eau",
+        "Wasser"
+      ]
+    },
+    {
+      "key": "showcase.lookout",
+      "values": [
+        "Lookout",
+        "Обзор",
+        "Mirador",
+        "Mirante",
+        "Point de vue",
+        "Aussichtspunkt"
+      ]
+    },
+    {
+      "key": "showcase.trail",
+      "values": [
+        "Trail",
+        "Тропа",
+        "Sendero",
+        "Trilha",
+        "Sentier",
+        "Pfad"
+      ]
+    },
+    {
+      "key": "showcase.waypoints",
+      "values": [
+        "Waypoints",
+        "Остановки",
+        "Puntos de ruta",
+        "Pontos de passagem",
+        "Étapes",
+        "Wegpunkte"
+      ]
+    },
+    {
+      "key": "showcase.show.marker",
+      "values": [
+        "Show marker",
+        "Показывать метку",
+        "Mostrar señal",
+        "Mostrar marcador",
+        "Afficher le repère",
+        "Markierung anzeigen"
+      ]
+    },
+    {
+      "key": "showcase.preview.light",
+      "values": [
+        "Preview light",
+        "Свет в предпросмотре",
+        "Luz de vista previa",
+        "Luz da prévia",
+        "Lumière de l'aperçu",
+        "Vorschaulicht"
+      ]
+    },
+    {
+      "key": "showcase.reset.preview",
+      "values": [
+        "Reset preview",
+        "Сбросить предпросмотр",
+        "Restablecer vista previa",
+        "Redefinir prévia",
+        "Réinitialiser l'aperçu",
+        "Vorschau zurücksetzen"
+      ]
+    },
+    {
+      "key": "showcase.light",
+      "values": [
+        "Light: ",
+        "Свет: ",
+        "Luz: ",
+        "Luz: ",
+        "Lumière : ",
+        "Licht: "
+      ]
+    },
+    {
+      "key": "showcase.marker.hidden",
+      "values": [
+        "Marker hidden",
+        "Метка скрыта",
+        "Señal oculta",
+        "Marcador oculto",
+        "Repère masqué",
+        "Markierung ausgeblendet"
+      ]
+    },
+    {
+      "key": "showcase.enter.a.name.to.preview.the.marker",
+      "values": [
+        "Enter a name to preview the marker.",
+        "Введите название для предпросмотра метки.",
+        "Introduce un nombre para ver la señal.",
+        "Digite um nome para visualizar o marcador.",
+        "Saisissez un nom pour prévisualiser le repère.",
+        "Gib einen Namen ein, um die Markierung anzuzeigen."
+      ]
+    },
+    {
+      "key": "showcase.old.crossing",
+      "values": [
+        "Old crossing",
+        "Старая переправа",
+        "Paso antiguo",
+        "Travessia antiga",
+        "Ancien passage",
+        "Alter Übergang"
+      ]
+    },
+    {
+      "key": "showcase.hill.garden",
+      "values": [
+        "Hill garden",
+        "Сад на холме",
+        "Jardín de la colina",
+        "Jardim da colina",
+        "Jardin de la colline",
+        "Hügelgarten"
+      ]
+    },
+    {
+      "key": "showcase.unavailable.controls",
+      "values": [
+        "Unavailable controls",
+        "Недоступные элементы",
+        "Controles no disponibles",
+        "Controles indisponíveis",
+        "Commandes indisponibles",
+        "Nicht verfügbare Steuerelemente"
+      ]
+    },
+    {
+      "key": "showcase.these.examples.cannot.be.changed.and.are.skipped.by.keyboard.navigatio",
+      "values": [
+        "These examples cannot be changed and are skipped by keyboard navigation.",
+        "Эти примеры нельзя изменить; клавиатурная навигация их пропускает.",
+        "Estos ejemplos no se pueden modificar y se omiten al navegar con el teclado.",
+        "Estes exemplos não podem ser alterados e são ignorados na navegação por teclado.",
+        "Ces exemples ne peuvent pas être modifiés et sont ignorés lors de la navigation au clavier.",
+        "Diese Beispiele können nicht geändert werden und werden bei der Tastaturnavigation übersprungen."
+      ]
+    },
+    {
+      "key": "showcase.unavailable.example",
+      "values": [
+        "Unavailable example",
+        "Недоступный пример",
+        "Ejemplo no disponible",
+        "Exemplo indisponível",
+        "Exemple indisponible",
+        "Nicht verfügbares Beispiel"
+      ]
+    },
+    {
+      "key": "showcase.tab.to.inspect.focus.each.theme.keeps.its.own.scroll.and.values",
+      "values": [
+        "Tab to inspect focus. Each theme keeps its own scroll and values.",
+        "Tab показывает фокус. Каждая тема сохраняет свою прокрутку и значения.",
+        "Pulsa Tab para ver el foco. Cada tema conserva su desplazamiento y sus valores.",
+        "Use Tab para verificar o foco. Cada tema mantém sua própria rolagem e seus valores.",
+        "Appuyez sur Tab pour observer le focus. Chaque thème garde son défilement et ses valeurs.",
+        "Prüfe den Fokus mit Tab. Jedes Farbschema behält seine Scrollposition und Werte."
+      ]
+    },
+    {
+      "key": "showcase.back.to.workbench",
+      "values": [
+        "Back to workbench",
+        "Вернуться в мастерскую",
+        "Volver al taller",
+        "Voltar à oficina",
+        "Retour à l'atelier",
+        "Zurück zur Werkstatt"
+      ]
+    },
+    {
+      "key": "showcase.standard.contrast",
+      "values": [
+        "Standard contrast",
+        "Обычный контраст",
+        "Contraste estándar",
+        "Contraste padrão",
+        "Contraste standard",
+        "Standardkontrast"
+      ]
+    },
+    {
+      "key": "showcase.primary.action",
+      "values": [
+        "Primary action",
+        "Основное действие",
+        "Acción principal",
+        "Ação principal",
+        "Action principale",
+        "Primäre Aktion"
+      ]
+    },
+    {
+      "key": "showcase.secondary.action",
+      "values": [
+        "Secondary action",
+        "Дополнительное действие",
+        "Acción secundaria",
+        "Ação secundária",
+        "Action secondaire",
+        "Sekundäre Aktion"
+      ]
+    },
+    {
+      "key": "showcase.components",
+      "values": [
+        "Components",
+        "Компоненты",
+        "Componentes",
+        "Componentes",
+        "Composants",
+        "Komponenten"
+      ]
+    },
+    {
+      "key": "showcase.close.examples",
+      "values": [
+        "Close examples",
+        "Закрыть примеры",
+        "Cerrar ejemplos",
+        "Fechar exemplos",
+        "Fermer les exemples",
+        "Beispiele schließen"
+      ]
+    },
+    {
+      "key": "showcase.audio",
+      "values": [
+        "Audio",
+        "Звук",
+        "Audio",
+        "Áudio",
+        "Audio",
+        "Audio"
+      ]
+    },
+    {
+      "key": "showcase.display",
+      "values": [
+        "Display",
+        "Экран",
+        "Pantalla",
+        "Tela",
+        "Affichage",
+        "Anzeige"
+      ]
+    },
+    {
+      "key": "showcase.accessibility",
+      "values": [
+        "Accessibility",
+        "Доступность",
+        "Accesibilidad",
+        "Acessibilidade",
+        "Accessibilité",
+        "Barrierefreiheit"
+      ]
+    },
+    {
+      "key": "showcase.success",
+      "values": [
+        "Success",
+        "Успех",
+        "Éxito",
+        "Sucesso",
+        "Succès",
+        "Erfolg"
+      ]
+    },
+    {
+      "key": "showcase.warning",
+      "values": [
+        "Warning",
+        "Предупреждение",
+        "Advertencia",
+        "Aviso",
+        "Avertissement",
+        "Warnung"
+      ]
+    },
+    {
+      "key": "showcase.error",
+      "values": [
+        "Error",
+        "Ошибка",
+        "Error",
+        "Erro",
+        "Erreur",
+        "Fehler"
+      ]
+    },
+    {
+      "key": "showcase.your.lantern.is.ready.for.the.trail",
+      "values": [
+        "Your lantern is ready for the trail.",
+        "Фонарь готов к пути.",
+        "Tu linterna está lista para el camino.",
+        "Sua lanterna está pronta para a trilha.",
+        "Votre lanterne est prête pour le sentier.",
+        "Deine Laterne ist bereit für den Weg."
+      ]
+    },
+    {
+      "key": "showcase.the.light.is.fading.refill.your.lantern",
+      "values": [
+        "The light is fading. Refill your lantern.",
+        "Свет гаснет. Заправьте фонарь.",
+        "La luz se apaga. Recarga la linterna.",
+        "A luz está diminuindo. Recarregue sua lanterna.",
+        "La lumière faiblit. Rechargez votre lanterne.",
+        "Das Licht schwindet. Fülle deine Laterne auf."
+      ]
+    },
+    {
+      "key": "showcase.the.path.is.blocked.find.another.way",
+      "values": [
+        "The path is blocked. Find another way.",
+        "Путь закрыт. Найдите другой маршрут.",
+        "El camino está bloqueado. Busca otra ruta.",
+        "O caminho está bloqueado. Encontre outra rota.",
+        "Le chemin est bloqué. Trouvez un autre passage.",
+        "Der Weg ist versperrt. Finde eine andere Route."
+      ]
+    },
+    {
+      "key": "showcase.buttons",
+      "values": [
+        "Buttons",
+        "Кнопки",
+        "Botones",
+        "Botões",
+        "Boutons",
+        "Schaltflächen"
+      ]
+    },
+    {
+      "key": "showcase.continue",
+      "values": [
+        "Continue",
+        "Продолжить",
+        "Continuar",
+        "Continuar",
+        "Continuer",
+        "Fortsetzen"
+      ]
+    },
+    {
+      "key": "showcase.back",
+      "values": [
+        "Back",
+        "Назад",
+        "Volver",
+        "Voltar",
+        "Retour",
+        "Zurück"
+      ]
+    },
+    {
+      "key": "showcase.checkboxes",
+      "values": [
+        "Checkboxes",
+        "Флажки",
+        "Casillas de verificación",
+        "Caixas de seleção",
+        "Cases à cocher",
+        "Kontrollkästchen"
+      ]
+    },
+    {
+      "key": "showcase.ui.sounds",
+      "values": [
+        "UI sounds",
+        "Звуки интерфейса",
+        "Sonidos de interfaz",
+        "Sons da interface",
+        "Sons de l'interface",
+        "Oberflächenklänge"
+      ]
+    },
+    {
+      "key": "showcase.subtitles",
+      "values": [
+        "Subtitles",
+        "Субтитры",
+        "Subtítulos",
+        "Legendas",
+        "Sous-titres",
+        "Untertitel"
+      ]
+    },
+    {
+      "key": "showcase.toggle",
+      "values": [
+        "Toggle",
+        "Переключатель",
+        "Interruptor",
+        "Interruptor",
+        "Interrupteur",
+        "Umschalter"
+      ]
+    },
+    {
+      "key": "showcase.mute.in.background",
+      "values": [
+        "Mute in background",
+        "Без звука в фоне",
+        "Silenciar en segundo plano",
+        "Silenciar em segundo plano",
+        "Couper le son en arrière-plan",
+        "Im Hintergrund stummschalten"
+      ]
+    },
+    {
+      "key": "showcase.slider",
+      "values": [
+        "Slider",
+        "Ползунок",
+        "Deslizador",
+        "Controle deslizante",
+        "Curseur",
+        "Schieberegler"
+      ]
+    },
+    {
+      "key": "showcase.volume",
+      "values": [
+        "Volume",
+        "Громкость",
+        "Volumen",
+        "Volume",
+        "Volume",
+        "Lautstärke"
+      ]
+    },
+    {
+      "key": "showcase.notification.triggers",
+      "values": [
+        "Notification triggers",
+        "Примеры уведомлений",
+        "Activadores de avisos",
+        "Acionadores de notificações",
+        "Déclencheurs de notifications",
+        "Meldungen auslösen"
+      ]
+    },
+    {
+      "key": "showcase.open.component.examples",
+      "values": [
+        "Open component examples",
+        "Открыть примеры компонентов",
+        "Abrir ejemplos de componentes",
+        "Abrir exemplos de componentes",
+        "Ouvrir les exemples de composants",
+        "Komponentenbeispiele öffnen"
+      ]
+    },
+    {
+      "key": "showcase.dismiss",
+      "values": [
+        "Dismiss",
+        "Закрыть",
+        "Cerrar",
+        "Fechar",
+        "Fermer",
+        "Schließen"
+      ]
+    },
+    {
+      "key": "preview.closed",
+      "values": [
+        "Preview closed",
+        "Предпросмотр закрыт",
+        "Vista previa cerrada",
+        "Prévia fechada",
+        "Aperçu fermé",
+        "Vorschau geschlossen"
+      ]
+    },
+    {
+      "key": "preview.continue",
+      "values": [
+        "You can continue from where you left off.",
+        "Продолжить можно с того же места.",
+        "Puedes continuar donde lo dejaste.",
+        "Você pode continuar de onde parou.",
+        "Vous pouvez reprendre là où vous en étiez.",
+        "Du kannst dort weitermachen, wo du aufgehört hast."
+      ]
+    },
+    {
+      "key": "preview.open",
+      "values": [
+        "Open preview",
+        "Открыть предпросмотр",
+        "Abrir vista previa",
+        "Abrir prévia",
+        "Ouvrir l’aperçu",
+        "Vorschau öffnen"
+      ]
+    },
+    {
+      "key": "showcase.waypoints.count",
+      "values": [
+        "Waypoints: {0}",
+        "Остановки: {0}",
+        "Puntos de ruta: {0}",
+        "Pontos de passagem: {0}",
+        "Étapes : {0}",
+        "Wegpunkte: {0}"
+      ]
+    },
+    {
+      "key": "showcase.appearance.controls",
+      "values": [
+        "Appearance controls",
+        "Настройки оформления",
+        "Opciones de apariencia",
+        "Opções de aparência",
+        "Réglages d’apparence",
+        "Darstellungseinstellungen"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0ee5df93fc3b8cf46bd190e4317f46a5
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423478
+  packageName: "Oddfolk UI \u2014 Illustrated Menus for Unity UI Toolkit"
+  packageVersion: 1.1.0
+  assetPath: Assets/OddfolkUI/Documentation/LUCIDE_LICENSE.txt
+  uploadId: 1092022

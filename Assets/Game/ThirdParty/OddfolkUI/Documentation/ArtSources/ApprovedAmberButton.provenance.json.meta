@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: da27172c976d48008e73e0250d42832e
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423478
+  packageName: "Oddfolk UI \u2014 Illustrated Menus for Unity UI Toolkit"
+  packageVersion: 1.1.0
+  assetPath: Assets/OddfolkUI/Documentation/ArtSources/ApprovedAmberButton.provenance.json
+  uploadId: 1092022

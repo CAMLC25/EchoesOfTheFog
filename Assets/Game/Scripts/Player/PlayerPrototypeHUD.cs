@@ -28,7 +28,8 @@ namespace EchoesOfTheFog.Player
             GUI.Label(new Rect(28, 48, 330, 24), $"STAMINA  {stamina.Current:0} / {stamina.Maximum:0}", text);
             GUI.Label(new Rect(28, 76, 330, 24), "WASD move  |  Shift run  |  Space jump", text);
             string escapeHint = input.HasPauseMenu ? "Esc pause" : "Esc releases mouse";
-            GUI.Label(new Rect(28, 100, 330, 24), (armed ? "RMB aim  |  " : "F pick up items  |  ") + escapeHint, text);
+            string weaponHint = armed ? "1 holster  |  RMB aim  |  " : rifle != null && rifle.OwnsWeapon ? "1 draw weapon  |  " : "F pick up items  |  ";
+            GUI.Label(new Rect(28, 100, 350, 24), weaponHint + escapeHint, text);
             if (armed)
             {
                 GUI.Label(new Rect(28, 124, 350, 24), $"AMMO  {rifle.Loaded} / {rifle.Reserve}" + (rifle.IsReloading ? "  RELOADING..." : ""), text);

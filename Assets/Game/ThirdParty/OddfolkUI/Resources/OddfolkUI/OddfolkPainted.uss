@@ -1,0 +1,100 @@
+/* Native game artwork: source alpha is preserved; layout remains in UXML. */
+.odd-root {
+    --of-window-frame-style: 0;
+    --of-divider-style: 0;
+    --of-light-panel-art: 0; --of-dusk-panel-art: 0; --of-panel-art-tint: white; --of-amber-art: 1;
+    --of-amber-hover-tint: #FFF5D6;
+    --of-amber-pressed-tint: #E8DECC;
+    --of-painted-panel-image: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/Painted/ApprovedPanel.png");
+    --of-painted-face: transparent;
+    --of-painted-border-width: 0px;
+    --of-painted-notice-left-width: 0px;
+    --of-painted-reading-radius: 0px;
+    --of-painted-utility-ink: #DEB279;
+    --of-painted-primary-ink: var(--of-on-accent);
+    --of-painted-selected-ink: var(--of-on-selected);
+}
+.odd-root.skin-moss {
+    --of-light-panel-art: 1; --of-amber-art: 0;
+    --of-window-frame-style: 1;
+    --of-window-frame-color: rgba(118, 90, 139, 0.85);
+    --of-divider-style: 1;
+    --of-divider-color: rgba(118, 90, 139, 0.55);
+    --of-painted-panel-image: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/Painted/ApprovedMistPanel.png");
+    --of-painted-utility-ink: #674873;
+}
+.odd-root.skin-dusk {
+    --of-dusk-panel-art: 1; --of-amber-art: 0;
+    --of-painted-panel-image: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/Painted/ApprovedDuskPanel.png");
+    --of-painted-utility-ink: #CBB1EB;
+}
+.odd-root.high-contrast {
+    --of-window-frame-style: 0;
+    --of-divider-style: 0;
+    --of-painted-panel-image: none;
+    --of-painted-face: var(--of-surface-panel);
+    --of-painted-border-width: 1px;
+    --of-painted-notice-left-width: 4px;
+    --of-painted-reading-radius: 12px;
+    --of-painted-utility-ink: var(--of-text);
+}
+.odd-root .ui-icon.painted-icon { width: var(--of-button-icon-size); height: var(--of-button-icon-size); -unity-background-image-tint-color: white; }
+.odd-root .ui-icon.painted-utility { -unity-background-image-tint-color: var(--of-painted-utility-ink); }
+.odd-root .icon-sliders-horizontal { -unity-background-image-tint-color: var(--of-accent); }
+.odd-root .button.icon-button { padding: 0; }
+.odd-root .button.icon-button > .painted-icon { width: 22px; height: 22px; }
+.odd-root .button.selected-tab > .painted-icon { -unity-background-image-tint-color: var(--of-painted-selected-ink); }
+.odd-root .button.primary > .painted-icon { -unity-background-image-tint-color: var(--of-painted-primary-ink); }
+.odd-root .button:disabled > .painted-icon { opacity: 0.45; }
+.odd-root .notice-card > .notice-icon.painted-icon { width: var(--of-toast-icon-size); height: var(--of-toast-icon-size); margin-top: 0; }
+.settings-lantern-emblem { width: 56px; height: 56px; flex-shrink: 0; margin-right: 18px; background-image: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/LanternTool.png"); -unity-background-scale-mode: scale-to-fit; }
+.settings-lantern-emblem.painted-mist-emblem { filter: grayscale(1) tint(var(--of-painted-utility-ink)); }
+.odd-root .painted-mist-divider { visibility: hidden; }
+.odd-root .settings-header { margin-bottom: 12px; }
+.odd-root .settings-header > .heading { font-size: 34px; }
+.audio-illustrated-line { padding-left: var(--of-audio-content-inset); min-height: var(--of-audio-row-height); margin-bottom: var(--of-space-2); }
+.odd-root .audio-illustrated-line .unity-base-field__label { margin-left: 16px; }
+.odd-root .audio-illustrated-line .slider { min-height: 48px; }
+.odd-root .audio-illustrated-line .slider > .unity-base-field__label { margin-bottom: 4px; }
+.odd-root .audio-illustrated-line .slider .unity-base-field__input,
+.odd-root .audio-illustrated-line .slider .unity-base-slider__drag-container { min-height: 24px; }
+.odd-root .audio-illustrated-line > .setting-value { top: 3px; }
+.odd-root .audio-setting-row > .sample-button { margin-top: 0; }
+.odd-root .audio-illustrated-line > .audio-row-icon { position: absolute; left: 0; top: 2px; width: var(--of-audio-icon-size); height: var(--of-audio-icon-size); }
+/* The final row already contains breathing room. Avoid a second bottom inset
+   that needlessly scrolls four audio rows at the reference viewport. */
+.odd-root .settings-scroll .unity-scroll-view__content-container { padding-bottom: 0; }
+.odd-root .settings-page { padding-bottom: 0; }
+.odd-root .glass-backdrop-tint,
+.odd-root .hud-reading-group,
+.odd-root .hud-context,
+.odd-root .notice-card,
+.odd-root.expedition-map-has-art .expedition-map-caption {
+    background-image: var(--of-painted-panel-image);
+    background-color: var(--of-painted-face);
+    -unity-slice-left: 100; -unity-slice-right: 100; -unity-slice-top: 100; -unity-slice-bottom: 100;
+    -unity-slice-scale: 0.24px;
+    -unity-background-image-tint-color: white;
+    border-width: var(--of-painted-border-width);
+    border-color: var(--of-focus);
+    border-radius: 0;
+}
+.odd-root .hud-reading-group { border-radius: var(--of-painted-reading-radius); }
+.odd-root .hud-context.context-compact { background-image: none; }
+.odd-root .notice-card { border-left-width: var(--of-painted-notice-left-width); }
+.odd-root .notice-success { border-left-color: var(--of-notice-success); }
+.odd-root .notice-warning { border-left-color: var(--of-notice-warning); }
+.odd-root .notice-error { border-left-color: var(--of-notice-error); }
+.odd-root .notice-info { border-left-color: var(--of-notice-info); }
+/* Owned markers also match the map's more specific illustrated-caption rule. */
+.odd-root .expedition-map-caption.painted-mist-material,
+.odd-root .painted-mist-material { background-image: none; background-color: transparent; border-width: 0; }
+.painted-divider { flex-direction: row; flex-shrink: 0; align-items: center; height: 14px; }
+.divider-left, .divider-right { flex-grow: 1; height: 14px; -unity-background-scale-mode: stretch-to-fill; }
+.divider-center { width: 14px; height: 14px; margin: 0 5px; flex-shrink: 0; -unity-background-scale-mode: scale-to-fit; }
+.settings-upper-divider { margin: -12px 0 8px 0; }
+.settings-lower-divider { margin-bottom: var(--of-action-gap); }
+.odd-root .settings-actions { border-top-width: 0; padding-top: 0; }
+.odd-root .painted-divider { opacity: var(--of-decoration-opacity); }
+.odd-root .menu-moth { align-self: center; width: 74px; height: 64px; margin: 0 0 20px 0; }
+.odd-root .menu-content > .title { -unity-text-align: middle-center; }

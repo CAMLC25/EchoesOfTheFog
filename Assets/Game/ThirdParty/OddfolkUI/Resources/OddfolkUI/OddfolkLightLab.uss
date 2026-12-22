@@ -1,0 +1,11 @@
+/* LIGHT LAB addendum. Loaded only by an explicit OddfolkLightLabBinding. */
+.of-light-lab-owner { --of-light-lab-enabled: 1; }
+.of-light-lab-owner:disabled { --of-light-lab-enabled: 0; }
+.of-light-lab-spill {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    overflow: hidden;
+}

@@ -12,7 +12,7 @@ namespace EchoesOfTheFog.Interaction
         [SerializeField, Min(1)] private int quantity = 30;
         public SupplyKind Kind => kind;
         public int Remaining { get; private set; }
-        public string InteractionPrompt => kind == SupplyKind.Ammo ? $"F — Nhặt {Remaining} viên đạn" : $"F — Nhặt {Remaining} cứu thương";
+        public string InteractionPrompt => kind == SupplyKind.Ammo ? $"[F] Nhặt {Remaining} viên đạn" : $"[F] Nhặt {Remaining} hộp cứu thương";
         private void Awake() => Remaining = quantity;
         public bool CanInteract(GameObject actor)
         {

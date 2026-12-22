@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 6a1775fa515841a1baf2b11fdf02d0cc
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423478
+  packageName: "Oddfolk UI \u2014 Illustrated Menus for Unity UI Toolkit"
+  packageVersion: 1.1.0
+  assetPath: Assets/OddfolkUI/Documentation/ArtSources/PainterGlyphs.provenance.json
+  uploadId: 1092022

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a815a1029d314f70a08c81a68b9cf038
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423478
+  packageName: "Oddfolk UI \u2014 Illustrated Menus for Unity UI Toolkit"
+  packageVersion: 1.1.0
+  assetPath: Assets/OddfolkUI/Documentation/COMPONENT_SPACING_RU.md
+  uploadId: 1092022

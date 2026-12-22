@@ -1,0 +1,68 @@
+{
+  "asset": "ExpeditionMapWoods",
+  "date": "2026-10-14",
+  "generator": "built-in ImageGen",
+  "status": "production illustration, native overlay integration not verified",
+  "sourceReference": "[original local path omitted]/04-lantern-map.png",
+  "referenceCrop": {
+    "path": "references/Woods-map-terrain-crop.jpg",
+    "sourceRectTopLeft": [
+      175,
+      315,
+      1060,
+      865
+    ],
+    "size": [
+      885,
+      550
+    ],
+    "method": "deterministic JPEG context crop only; source unchanged"
+  },
+  "outputs": {
+    "path": "[original local path omitted]/ExpeditionMapWoods.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGB",
+    "sha256": "21e6f9c9c8059b654d85e5791aa91a43461bbdaebe1f6256e8779b21c3d0ddb6",
+    "bytes": 3061085,
+    "preview": "ExpeditionMapWoods.preview.jpg",
+    "previewSettings": "prepare-context-image.py, quality90, 4:4:4, no upscaling"
+  },
+  "attempts": [
+    {
+      "prompt": "Use case: precise-object-edit. Asset type: one production painted TERRAIN MAP PLATE for an existing forest-adventure Unity UI, opaque RGB artwork only. Edit the supplied crop of the approved Woods map. Preserve its exact warm hand-painted gouache language, oblique bird's-eye illustrated atlas viewpoint, deep quiet blue-green woodland, silver-blue winding stream, rocks, orange wildflowers, cabin warmth and restrained amber fireflies. Remove ALL UI: every word/label/label box, circular markers, painted selection ring, moth emblem, lock, lantern icon, dotted yellow route, outlines and frames. Seamlessly paint plausible terrain where they were removed. Recompose the terrain as a 3:2 landscape plate, target around1536x1024, full-bleed opaque rectangular artwork with no border and no transparent corners. Preserve only the THREE existing meaningful locations: keeper's cabin clearing in the lower-left, firefly grove near the middle, unlit dark trail beacon on a rocky upper-right rise. Crucial anchor geometry from the TOP-LEFT of the final canvas: leave a small open readable courtyard at (18% width,62% height), with its modest timber cabin just behind/above it; the open glowing firefly grove is centered on (55%,37%); the FOOT of the dark unlit beacon is centered on (83%,22%), its modest tower rising above that point. These three anchor zones must be visually clear and not blocked by foreground trees because real native controls will later be overlaid there. Connect the three locations with one subtle natural hand-painted dirt footpath, not a dotted UI route; the path crosses the stream over a small ordinary footbridge where necessary. Keep the map fully readable at approximately650x400px: broad clear landmark silhouettes and quiet detail around node zones, richly painterly terrain between them. A top-down oblique map with no sky/horizon and no foreground character. No additional named places, new objectives, extra cabins, UI panels, text, letters, numbers, compass, legend, map pins, selection halos, circles, lock symbols or giant jeweled objects. The goal beacon stays visibly dark/unlit. All fills are terrain; pure map illustration ready for native UI overlay.",
+      "output": "[original local path omitted]/exec-a8e2e9ea-bc24-40b1-9e11-c0065f7cc138.png",
+      "result": "clean terrain; home anchor below original courtyard required correction"
+    },
+    {
+      "prompt": "Use case: precise-object-edit. Make ONLY two small local map-layout corrections to this otherwise finished opaque1536x1024 terrain map. Preserve the exact painterly style, entire river/bridge/waterfall, firefly grove, colors, no labels and all other composition. Correction1: extend the existing cabin's lit grassy courtyard DOWNWARDS so that pixel (276,635), normalized (18%,62%) from TOP-LEFT, sits clearly inside an open gently lit earthy/grassy clearing. Remove the foreground trees currently blocking this specific small area and blend it into the existing cabin courtyard; create a natural irregular clearing approximately140x100px around (276,635), not a circle, badge or blank UI patch. Do not move the cabin itself. Correction2: move the entire dark unlit beacon and its immediate rocky base slightly LEFT and UP so that its FOOT/entry path is centered at pixel (1275,225), normalized (83%,22%) from TOP-LEFT; keep the tower upright in the same oblique viewpoint, with no new symbols or lights, reconnect its small approach path naturally. Preserve the firefly grove at (55%,37%) exactly. Do not add any UI, lines, markers, text, rings or arrows. Do not change dimensions, viewpoint, style or terrain elsewhere. Opaque landscape terrain plate only.",
+      "output": "[original local path omitted]/exec-9e19bf79-59a7-4202-af0c-d04c7f3c7595.png",
+      "result": "selected"
+    }
+  ],
+  "inspection": {
+    "referenceAndResults": "Each source/result inspected individually as JPEG",
+    "opaque": true,
+    "textOrUI": false,
+    "composition": "bird-eye oblique painted forest, cabin clearing lower-left, firefly grove middle, dark beacon upper-right, stream and natural footpath",
+    "anchorsTopLeft": {
+      "Home": [
+        0.18,
+        0.62
+      ],
+      "Resource": [
+        0.55,
+        0.37
+      ],
+      "Goal": [
+        0.83,
+        0.22
+      ]
+    },
+    "anchorNotes": "Home target is now inside expanded natural clearing. Resource target is inside grove ground. Goal target overlaps lower tower/base, with stairs continuing to about y=.26. No code anchor change required by this art inspection; check native overlays at final size.",
+    "scope": "PNG copied byte-for-byte; no resizing, no Unity/source/gallery/scenes edits"
+  },
+  "deliveryPrivacyNote": "Absolute workstation paths are shortened to their original filenames. Original records are retained in the full delivery Review/Baseline/ArtSources. This does not verify rights or reconstruct missing provenance."
+}

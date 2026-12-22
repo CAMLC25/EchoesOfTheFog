@@ -1,0 +1,36 @@
+/* Role-based TextCore typography. All font bytes are bundled; no OS/network dependency.
+   Sizes and accessibility variants are defined once in Oddfolk.uss.
+   Golos weights are genuine static instances (400/600), never faux bold. */
+.odd-root,
+.odd-root .unity-text-element,
+.odd-root .unity-base-text-field__input,
+.odd-root .unity-base-popup-field__text,
+.odd-root .unity-base-dropdown__label {
+    -unity-font-definition: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/Fonts/GolosText-Regular SDF.asset");
+    -unity-font-style: normal;
+}
+
+/* Display face belongs to product/screen/section headings, not general labels. */
+.odd-root .title,
+.odd-root .heading,
+.odd-root .expedition-title,
+.odd-root .expedition-speaker-name,
+.odd-root .brand-stamp,
+.odd-root #brandLabel {
+    -unity-font-definition: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/Fonts/Underdog SDF.asset");
+    -unity-font-style: normal;
+}
+
+/* Strong utility text keeps the quieter family and uses its real 600 outline. */
+.odd-root .button,
+.odd-root .settings-tab,
+.odd-root .unity-base-field__label,
+.odd-root .expedition-hud-label,
+.odd-root .expedition-slot-name,
+.odd-root .expedition-map-name,
+.odd-root .hud-location,
+.odd-root .hud-objective-title,
+.odd-root .notice-title {
+    -unity-font-definition: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/Fonts/GolosText-SemiBold SDF.asset");
+    -unity-font-style: normal;
+}

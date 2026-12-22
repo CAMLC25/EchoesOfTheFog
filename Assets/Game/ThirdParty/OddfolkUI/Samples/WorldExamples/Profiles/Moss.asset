@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 185c4586b38455748920408c923dfcd6, type: 3}
+  m_Name: Moss
+  m_EditorClassIdentifier: OddfolkUI.Runtime::OddfolkUI.OddfolkAppearanceProfile
+  gameTitle: 'MOSS &
+
+    COPPER'
+  gameEmblem: {fileID: 2800000, guid: 4166984475af41346b274af46c85877d, type: 3}
+  titleBackground: {fileID: 2800000, guid: db55048b3a7b378489e028f8d80f4084, type: 3}
+  settingsBackground: {fileID: 2800000, guid: db55048b3a7b378489e028f8d80f4084, type: 3}
+  hudBackground: {fileID: 2800000, guid: db55048b3a7b378489e028f8d80f4084, type: 3}
+  lantern:
+    accent: {r: 0.5019608, g: 0.8039216, b: 0.70980394, a: 1}
+    accentHover: {r: 0.69411767, g: 0.92941177, b: 0.8352941, a: 1}
+    onAccent: {r: 0.078431375, g: 0.1764706, b: 0.15294118, a: 1}
+    text: {r: 0.91764706, g: 0.9607843, b: 0.9098039, a: 1}
+    muted: {r: 0.7529412, g: 0.8352941, b: 0.8039216, a: 1}
+    focus: {r: 0.7764706, g: 0.9607843, b: 0.8784314, a: 1}
+    panel: {r: 0.14509805, g: 0.12156863, b: 0.1882353, a: 0.9}
+    frame: {r: 0.56078434, g: 0.84705883, b: 0.74509805, a: 1}
+    artworkTint: {r: 0.7019608, g: 0.90588236, b: 0.80784315, a: 1}
+    divider: {r: 0.56078434, g: 0.84705883, b: 0.74509805, a: 0.72}
+    overrideControlNeutrals: 1
+    idleControl: {r: 0.1882353, g: 0.29803923, b: 0.27058825, a: 1}
+    mutedTrack: {r: 0.19215687, g: 0.3019608, b: 0.27058825, a: 1}
+    disabledControl: {r: 0.16078432, g: 0.23921569, b: 0.21568628, a: 1}
+    disabledInk: {r: 0.6313726, g: 0.73333335, b: 0.68235296, a: 1}
+    controlPaper: {r: 0.8980392, g: 0.95686275, b: 0.9137255, a: 1}
+    thumbEdge: {r: 0.10980392, g: 0.20784314, b: 0.16862746, a: 1}
+    quietHover: {r: 0.21568628, g: 0.3529412, b: 0.29803923, a: 1}
+  mist:
+    accent: {r: 0.2509804, g: 0.43137255, b: 0.38039216, a: 1}
+    accentHover: {r: 0.3137255, g: 0.49411765, b: 0.4392157, a: 1}
+    onAccent: {r: 1, g: 0.9764706, b: 1, a: 1}
+    text: {r: 0.15686275, g: 0.24313726, b: 0.20392157, a: 1}
+    muted: {r: 0.28627452, g: 0.37254903, b: 0.33333334, a: 1}
+    focus: {r: 0.19215687, g: 0.3647059, b: 0.29803923, a: 1}
+    panel: {r: 0.7176471, g: 0.6784314, b: 0.7647059, a: 0.94}
+    frame: {r: 0.31764707, g: 0.49019608, b: 0.42352942, a: 1}
+    artworkTint: {r: 0.8901961, g: 0.9490196, b: 0.9019608, a: 1}
+    divider: {r: 0.31764707, g: 0.49019608, b: 0.42352942, a: 0.72}
+    overrideControlNeutrals: 1
+    idleControl: {r: 0.7058824, g: 0.8, b: 0.75686276, a: 1}
+    mutedTrack: {r: 0.6666667, g: 0.7764706, b: 0.7254902, a: 1}
+    disabledControl: {r: 0.7882353, g: 0.8509804, b: 0.8156863, a: 1}
+    disabledInk: {r: 0.39215687, g: 0.48235294, b: 0.4392157, a: 1}
+    controlPaper: {r: 1, g: 0.9882353, b: 0.9607843, a: 1}
+    thumbEdge: {r: 0.3529412, g: 0.5019608, b: 0.42745098, a: 1}
+    quietHover: {r: 0.81960785, g: 0.8901961, b: 0.84313726, a: 1}
+  dusk:
+    accent: {r: 0.5019608, g: 0.8039216, b: 0.70980394, a: 1}
+    accentHover: {r: 0.69411767, g: 0.92941177, b: 0.8352941, a: 1}
+    onAccent: {r: 0.078431375, g: 0.1764706, b: 0.15294118, a: 1}
+    text: {r: 0.91764706, g: 0.9607843, b: 0.9098039, a: 1}
+    muted: {r: 0.7529412, g: 0.8352941, b: 0.8039216, a: 1}
+    focus: {r: 0.7764706, g: 0.9607843, b: 0.8784314, a: 1}
+    panel: {r: 0.1254902, g: 0.09803922, b: 0.19215687, a: 0.9}
+    frame: {r: 0.56078434, g: 0.84705883, b: 0.74509805, a: 1}
+    artworkTint: {r: 0.7019608, g: 0.90588236, b: 0.80784315, a: 1}
+    divider: {r: 0.56078434, g: 0.84705883, b: 0.74509805, a: 0.72}
+    overrideControlNeutrals: 1
+    idleControl: {r: 0.1882353, g: 0.29803923, b: 0.27058825, a: 1}
+    mutedTrack: {r: 0.19215687, g: 0.3019608, b: 0.27058825, a: 1}
+    disabledControl: {r: 0.16078432, g: 0.23921569, b: 0.21568628, a: 1}
+    disabledInk: {r: 0.6313726, g: 0.73333335, b: 0.68235296, a: 1}
+    controlPaper: {r: 0.8980392, g: 0.95686275, b: 0.9137255, a: 1}
+    thumbEdge: {r: 0.10980392, g: 0.20784314, b: 0.16862746, a: 1}
+    quietHover: {r: 0.21568628, g: 0.3529412, b: 0.29803923, a: 1}
+  windowFrameStyle: 1
+  customWindowFrame: {fileID: 0}
+  customFrameSlice: {x: 0.14, y: 0.14}
+  customFrameCornerSize: 24
+  customFrameBodyInset: {x: 0.055, y: 0.055}
+  customFrameBodyRadius: 10
+  dividerStyle: 1
+  customDivider: {fileID: 0}
+  displayFont: {fileID: 0}
+  bodyFont: {fileID: 0}
+  strongFont: {fileID: 0}
+  soundPalette: {fileID: 0}
+  generatedStyle: {fileID: 7433441132597879392, guid: 87184ac3537ea1d4bbc372c12ee4ed45, type: 3}
+  generatedSignature: 9aa6f51647bf6873a1e8b44e306e4449b1e2bed04ff3d80f00f17195f4f221c9
+  generatedScopeClass: odd-profile-23cf589e8f14b91409b52f9213a66070

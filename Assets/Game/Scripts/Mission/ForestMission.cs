@@ -5,29 +5,37 @@ using UnityEngine;
 
 namespace EchoesOfTheFog.Mission
 {
-    public enum ForestObjective { FindWeapon, ReachVillage, Completed }
+    public enum ForestObjective { FindCrossing, ReachVillage, Completed }
 
     public sealed class ForestMission : MonoBehaviour
     {
         [SerializeField] private PlayerEquipment player;
-        [SerializeField] private Transform weaponTarget, villageTarget;
+        [SerializeField] private Transform crossingTarget, villageTarget;
+        [SerializeField] private ForestSporeHunt sporeHunt;
         public PlayerEquipment Player => player;
         public ForestObjective Objective { get; private set; }
+        public bool CheckpointSaved { get; private set; }
         public event Action<ForestObjective> ObjectiveChanged;
-        public string ObjectiveText => Objective == ForestObjective.FindWeapon ? "Tìm khẩu súng ức chế sinh học"
-            : Objective == ForestObjective.ReachVillage ? "Vượt qua khu rừng, tới cổng làng" : "Đã tới cổng làng Blackwood";
-        public Transform CurrentTarget => Objective == ForestObjective.FindWeapon ? weaponTarget : Objective == ForestObjective.ReachVillage ? villageTarget : null;
-        private void Awake() => Objective = player.HasWeapon ? ForestObjective.ReachVillage : ForestObjective.FindWeapon;
-        private void OnEnable() => player.WeaponEquipped += OnEquipped;
-        private void OnDisable() { if (player != null) player.WeaponEquipped -= OnEquipped; }
-        private void OnEquipped()
+        public const string OpeningObjective = "Tìm đường vào làng Blackwood";
+        public const string SporeObjective = "Tìm mẫu bào tử";
+        public ForestSporeHunt SporeHunt => sporeHunt;
+        public string ObjectiveText => Objective == ForestObjective.Completed ? "Đã tới cổng làng Blackwood" : OpeningObjective;
+        public Transform CurrentTarget => Objective == ForestObjective.FindCrossing ? crossingTarget : Objective == ForestObjective.ReachVillage ? villageTarget : null;
+        private void Awake() => Objective = crossingTarget != null ? ForestObjective.FindCrossing : ForestObjective.ReachVillage;
+
+        private void Update()
         {
-            if (Objective != ForestObjective.FindWeapon) return;
-            Objective = ForestObjective.ReachVillage; ObjectiveChanged?.Invoke(Objective);
+            if (Objective != ForestObjective.FindCrossing || player.GetComponent<Health>().IsDead) return;
+            Vector3 delta = Vector3.ProjectOnPlane(crossingTarget.position - player.transform.position, Vector3.up);
+            if (delta.sqrMagnitude > 9f) return;
+            Objective = ForestObjective.ReachVillage;
+            ObjectiveChanged?.Invoke(Objective);
         }
         public bool ReachVillage(PlayerEquipment actor)
         {
-            if (actor != player || Objective != ForestObjective.ReachVillage || !actor.HasWeapon || actor.GetComponent<Health>().IsDead) return false;
+            if (actor != player || Objective == ForestObjective.Completed || actor.GetComponent<Health>().IsDead) return false;
+            if (sporeHunt != null && !sporeHunt.CanFinish) return false;
+            CheckpointSaved = CampaignProgress.CompleteForest(actor, sporeHunt != null && sporeHunt.HasSample);
             Objective = ForestObjective.Completed; ObjectiveChanged?.Invoke(Objective); return true;
         }
     }

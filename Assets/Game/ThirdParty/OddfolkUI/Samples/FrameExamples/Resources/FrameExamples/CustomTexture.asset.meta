@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0b0803adf4452d04f95ddae7675f9632
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423478
+  packageName: "Oddfolk UI \u2014 Illustrated Menus for Unity UI Toolkit"
+  packageVersion: 1.1.0
+  assetPath: Assets/OddfolkUI/Samples/FrameExamples/Resources/FrameExamples/CustomTexture.asset
+  uploadId: 1092022

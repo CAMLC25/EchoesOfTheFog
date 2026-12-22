@@ -1,0 +1,60 @@
+/* Generated from your Oddfolk appearance profile. Edit the profile, then rebuild. */
+.odd-profile-25cf303a725cfdd409f9061e8980607b.odd-design-lantern {
+    --of-window-frame-style: 1;
+    --of-divider-style: 1;
+    --of-divider-color: rgba(136, 215, 189, 0.75);
+    --of-accent: rgba(122, 212, 184, 1);
+    --of-selected-face: rgba(122, 212, 184, 1);
+    --of-range-fill: rgba(122, 212, 184, 1);
+    --of-progress-fill: rgba(122, 212, 184, 1);
+    --of-jewel: rgba(122, 212, 184, 1);
+    --of-tool-selection: rgba(122, 212, 184, 1);
+    --of-card-selection-edge: rgba(122, 212, 184, 1);
+    --of-hud-light: rgba(122, 212, 184, 1);
+    --of-painted-utility-ink: rgba(122, 212, 184, 1);
+    --of-accent-hover: rgba(168, 240, 209, 1);
+    --of-selected-hover: rgba(168, 240, 209, 1);
+    --of-on-accent: rgba(26, 51, 48, 1);
+    --of-on-selected: rgba(26, 51, 48, 1);
+    --of-material-edge: rgba(136, 215, 189, 1);
+    --of-panel-edge: rgba(136, 215, 189, 1);
+    --of-shape-edge: rgba(136, 215, 189, 1);
+    --of-primary-edge: rgba(136, 215, 189, 1);
+    --of-selected-edge: rgba(136, 215, 189, 1);
+    --of-toggle-edge: rgba(136, 215, 189, 1);
+    --of-amber-art: 0;
+    --of-profile-frame: 1;
+    --of-window-frame-color: rgba(136, 215, 189, 1);
+}
+.odd-profile-25cf303a725cfdd409f9061e8980607b.odd-design-lantern.divider-left, .odd-profile-25cf303a725cfdd409f9061e8980607b.odd-design-lantern.divider-center, .odd-profile-25cf303a725cfdd409f9061e8980607b.odd-design-lantern.divider-right { visibility: hidden; }
+.odd-profile-25cf303a725cfdd409f9061e8980607b.odd-design-lantern.glass-backdrop-tint, .odd-profile-25cf303a725cfdd409f9061e8980607b.odd-design-lantern.hud-reading-group, .odd-profile-25cf303a725cfdd409f9061e8980607b.odd-design-lantern.hud-context, .odd-profile-25cf303a725cfdd409f9061e8980607b.odd-design-lantern.notice-card, .odd-profile-25cf303a725cfdd409f9061e8980607b.odd-design-lantern.expedition-map-caption { background-image: none; background-color: transparent; border-width: 0; }
+.odd-profile-25cf303a725cfdd409f9061e8980607b.odd-design-mist {
+    --of-window-frame-style: 1;
+    --of-divider-style: 1;
+    --of-divider-color: rgba(76, 117, 102, 0.75);
+    --of-material-edge: rgba(76, 117, 102, 0.9);
+    --of-panel-edge: rgba(76, 117, 102, 0.9);
+    --of-shape-edge: rgba(76, 117, 102, 0.9);
+    --of-primary-edge: rgba(76, 117, 102, 0.9);
+    --of-selected-edge: rgba(76, 117, 102, 0.9);
+    --of-toggle-edge: rgba(76, 117, 102, 0.9);
+    --of-profile-frame: 1;
+    --of-window-frame-color: rgba(76, 117, 102, 0.9);
+}
+.odd-profile-25cf303a725cfdd409f9061e8980607b.odd-design-mist.divider-left, .odd-profile-25cf303a725cfdd409f9061e8980607b.odd-design-mist.divider-center, .odd-profile-25cf303a725cfdd409f9061e8980607b.odd-design-mist.divider-right { visibility: hidden; }
+.odd-profile-25cf303a725cfdd409f9061e8980607b.odd-design-mist.glass-backdrop-tint, .odd-profile-25cf303a725cfdd409f9061e8980607b.odd-design-mist.hud-reading-group, .odd-profile-25cf303a725cfdd409f9061e8980607b.odd-design-mist.hud-context, .odd-profile-25cf303a725cfdd409f9061e8980607b.odd-design-mist.notice-card, .odd-profile-25cf303a725cfdd409f9061e8980607b.odd-design-mist.expedition-map-caption { background-image: none; background-color: transparent; border-width: 0; }
+.odd-profile-25cf303a725cfdd409f9061e8980607b.odd-design-dusk {
+    --of-window-frame-style: 1;
+    --of-divider-style: 1;
+    --of-divider-color: rgba(199, 173, 232, 0.75);
+    --of-material-edge: rgba(199, 173, 232, 0.9);
+    --of-panel-edge: rgba(199, 173, 232, 0.9);
+    --of-shape-edge: rgba(199, 173, 232, 0.9);
+    --of-primary-edge: rgba(199, 173, 232, 0.9);
+    --of-selected-edge: rgba(199, 173, 232, 0.9);
+    --of-toggle-edge: rgba(199, 173, 232, 0.9);
+    --of-profile-frame: 1;
+    --of-window-frame-color: rgba(199, 173, 232, 0.9);
+}
+.odd-profile-25cf303a725cfdd409f9061e8980607b.odd-design-dusk.divider-left, .odd-profile-25cf303a725cfdd409f9061e8980607b.odd-design-dusk.divider-center, .odd-profile-25cf303a725cfdd409f9061e8980607b.odd-design-dusk.divider-right { visibility: hidden; }
+.odd-profile-25cf303a725cfdd409f9061e8980607b.odd-design-dusk.glass-backdrop-tint, .odd-profile-25cf303a725cfdd409f9061e8980607b.odd-design-dusk.hud-reading-group, .odd-profile-25cf303a725cfdd409f9061e8980607b.odd-design-dusk.hud-context, .odd-profile-25cf303a725cfdd409f9061e8980607b.odd-design-dusk.notice-card, .odd-profile-25cf303a725cfdd409f9061e8980607b.odd-design-dusk.expedition-map-caption { background-image: none; background-color: transparent; border-width: 0; }

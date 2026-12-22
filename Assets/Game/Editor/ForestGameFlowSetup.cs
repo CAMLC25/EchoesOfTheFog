@@ -17,6 +17,35 @@ namespace EchoesOfTheFog.Editor
 {
     public static class ForestGameFlowSetup
     {
+        public static void AddLeaveConfirmation()
+        {
+            foreach (string path in new[] { GameScenes.Forest, GameScenes.Village })
+            {
+                ProjectBackups.PreserveAsset(path, "BeforeLeaveConfirmation");
+                var scene = EditorSceneManager.OpenScene(path);
+                AddLeaveConfirmation(UnityEngine.Object.FindFirstObjectByType<ForestGameFlow>());
+                EditorSceneManager.SaveScene(scene);
+            }
+        }
+
+        private static void AddLeaveConfirmation(ForestGameFlow flow)
+        {
+            if (flow.transform.Find("Leave confirmation") != null) return;
+            var panel = Panel(flow.transform, "Leave confirmation", "VỀ MENU CHÍNH?",
+                "Tiến trình trong màn này sẽ mất.\nCác màn đã hoàn thành vẫn được lưu.");
+            var card = panel.transform.Find("Card");
+            var cancel = Button(card, "CancelLeaveButton", "QUAY LẠI", 246);
+            var confirm = Button(card, "ConfirmLeaveButton", "VỀ MENU", 336);
+            var serialized = new SerializedObject(flow);
+            Set(serialized, "leaveConfirmation", panel);
+            Set(serialized, "confirmationTitle", card.Find("Title").GetComponent<TMP_Text>());
+            Set(serialized, "confirmCaption", confirm.GetComponentInChildren<TMP_Text>());
+            Set(serialized, "cancelLeave", cancel);
+            Set(serialized, "confirmLeave", confirm);
+            serialized.ApplyModifiedPropertiesWithoutUndo();
+            panel.SetActive(false);
+        }
+
         public static void Apply()
         {
             if (!Application.isBatchMode) throw new InvalidOperationException("Close Unity and run in batch mode.");
@@ -54,8 +83,9 @@ namespace EchoesOfTheFog.Editor
             var canvases = serialized.FindProperty("gameplayCanvases"); canvases.arraySize = gameplay.Length;
             for (int i = 0; i < gameplay.Length; i++) canvases.GetArrayElementAtIndex(i).objectReferenceValue = gameplay[i];
             serialized.ApplyModifiedPropertiesWithoutUndo(); pause.SetActive(false); death.SetActive(false);
+            AddLeaveConfirmation(flow);
         }
-        private static GameObject Panel(Transform parent, string name, string title, string description)
+        internal static GameObject Panel(Transform parent, string name, string title, string description)
         {
             var panel = Rect(name, parent, 0, 0, 0, 0); panel.anchorMin = Vector2.zero; panel.anchorMax = Vector2.one; panel.sizeDelta = Vector2.zero;
             panel.gameObject.AddComponent<Image>().color = new Color(.015f, .025f, .03f, .86f);
@@ -70,12 +100,12 @@ namespace EchoesOfTheFog.Editor
             var rect = new GameObject(name, typeof(RectTransform)).GetComponent<RectTransform>(); rect.SetParent(parent, false);
             rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(0, 1); rect.anchoredPosition = new Vector2(x, -y); rect.sizeDelta = new Vector2(w, h); return rect;
         }
-        private static TMP_Text Label(Transform parent, string name, string text, float x, float y, float w, float h, int size)
+        internal static TMP_Text Label(Transform parent, string name, string text, float x, float y, float w, float h, int size)
         {
             var label = Rect(name, parent, x, y, w, h).gameObject.AddComponent<TextMeshProUGUI>(); label.font = MainMenuTypography.GetFontAsset(); label.fontSize = size;
             label.text = text; label.alignment = TextAlignmentOptions.Center; label.color = new Color(.91f, .93f, .87f); label.extraPadding = true; label.raycastTarget = false; return label;
         }
-        private static Button Button(Transform parent, string name, string text, float y)
+        internal static Button Button(Transform parent, string name, string text, float y)
         {
             var rect = Rect(name, parent, 100, y, 520, 64); var image = rect.gameObject.AddComponent<Image>(); image.color = new Color(.19f, .27f, .24f);
             var button = rect.gameObject.AddComponent<Button>(); button.targetGraphic = image;

@@ -1,0 +1,265 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="Oddfolk.uss" />
+    <ui:VisualElement name="oddRoot" class="odd-root skin-ember">
+        <ui:Image name="sceneBackdrop" class="scene-backdrop is-hidden" picking-mode="Ignore" focusable="false" />
+        <ui:VisualElement name="appBody" class="app-body">
+          <ui:VisualElement name="mainContent" class="main-content">
+            <ui:VisualElement class="masthead">
+                <ui:VisualElement class="brand">
+                    <ui:Label text="OF." class="brand-stamp" />
+                    <ui:Label name="brandLabel" text="ODDFOLK UI" class="eyebrow" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:ScrollView name="menuScreen" class="screen menu-screen settings-scroll" mode="Vertical" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Auto">
+                <ui:VisualElement class="menu-columns">
+                    <ui:VisualElement name="menuCard" class="menu-content">
+                        <ui:VisualElement class="settings-lantern-emblem menu-moth" picking-mode="Ignore" />
+                        <ui:Label name="titleLabel" text="THE LAST&#10;LIGHT" class="title" />
+                        <ui:VisualElement class="painted-divider menu-divider" picking-mode="Ignore">
+                            <ui:VisualElement class="divider-left" /><ui:VisualElement class="divider-center" /><ui:VisualElement class="divider-right" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="menu-actions">
+                            <ui:Button name="continueButton" text="Continue" class="button primary has-icon is-hidden"><ui:VisualElement class="ui-icon icon-play" picking-mode="Ignore" /></ui:Button>
+                            <ui:Button name="startButton" text="New game" class="button primary has-icon"><ui:VisualElement class="ui-icon icon-play" picking-mode="Ignore" /></ui:Button>
+                            <ui:Button name="menuSettingsButton" text="Settings" class="button subtle has-icon"><ui:VisualElement class="ui-icon icon-sliders-horizontal" picking-mode="Ignore" /></ui:Button>
+                            <ui:Button name="quitButton" text="Quit game" class="button subtle has-icon"><ui:VisualElement class="ui-icon icon-x" picking-mode="Ignore" /></ui:Button>
+                        </ui:VisualElement>
+                        <ui:Label name="saveHint" text="" class="quiet menu-save-hint is-hidden" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="artHost" class="illustration-host" picking-mode="Ignore" />
+                </ui:VisualElement>
+            </ui:ScrollView>
+            <ui:ScrollView name="gameScreen" class="screen game-screen is-hidden" mode="Vertical">
+                <ui:VisualElement class="hud">
+                    <ui:VisualElement class="hud-left">
+                        <ui:VisualElement class="hud-vitals hud-reading-group">
+                            <ui:VisualElement class="hud-vitals-row">
+                                <ui:VisualElement name="hudLanternArtwork" class="hud-lantern-artwork" picking-mode="Ignore" />
+                                <ui:VisualElement class="hud-vitals-copy">
+                                    <ui:Label name="lanternLabel" text="Lantern" class="hud-objective-title" />
+                                    <ui:Label name="lightStateLabel" class="quiet" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                            <ui:ProgressBar name="lightProgress" title="" low-value="0" high-value="100" value="75" class="progress" />
+                            <ui:Label name="lightValue" text="Light: {0} / {1}" class="hud-value" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="hud-place-group hud-reading-group">
+                            <ui:VisualElement class="hud-location-row">
+                                <ui:VisualElement name="hudObjectiveIcon" class="ui-icon icon-sparkles" picking-mode="Ignore" />
+                                <ui:Label name="locationLabel" text="THE QUIET WOODS" class="hud-location" />
+                            </ui:VisualElement>
+                            <ui:VisualElement name="objectivePanel" class="hud-objective is-hidden">
+                                <ui:Label name="objectiveTitle" text="Light the trail beacon" class="hud-objective-title" />
+                                <ui:Label name="objectiveStateLabel" class="hud-state" />
+                                <ui:Label name="objectiveCopyLabel" class="quiet" />
+                                <ui:Label name="objectiveProgressLabel" class="quiet" />
+                                <ui:Label name="objectiveNext" text="Select the seed pouch when ready." class="quiet is-hidden" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:Button name="pauseButton" text="Pause" class="button compact has-icon">
+                        <ui:VisualElement name="pauseIcon" class="ui-icon icon-pause" picking-mode="Ignore" />
+                    </ui:Button>
+                </ui:VisualElement>
+                <ui:VisualElement class="hud-open-center" picking-mode="Ignore" />
+                <ui:VisualElement class="hud-bottom">
+                    <ui:VisualElement class="hud-inventory">
+                        <ui:VisualElement class="hud-supply-context hud-material">
+                            <ui:Label name="seedLabel" text="Seeds {0}" class="hud-resource" />
+                        </ui:VisualElement>
+                        <ui:VisualElement name="demoPanel" class="toolbelt is-hidden">
+                            <ui:Button name="lanternToolButton" class="button tool-slot selected-tool">
+                                <ui:Image name="lanternToolImage" class="tool-image" picking-mode="Ignore" focusable="false" />
+                                <ui:Label name="lanternToolLabel" text="1 · Lantern" class="tool-label" picking-mode="Ignore" />
+                            </ui:Button>
+                            <ui:Button name="keyToolButton" class="button tool-slot">
+                                <ui:Image name="keyToolImage" class="tool-image" picking-mode="Ignore" focusable="false" />
+                                <ui:Label name="keyToolLabel" text="2 · Old key" class="tool-label" picking-mode="Ignore" />
+                            </ui:Button>
+                            <ui:Button name="seedsToolButton" class="button tool-slot">
+                                <ui:Image name="seedsToolImage" class="tool-image" picking-mode="Ignore" focusable="false" />
+                                <ui:Label name="seedsToolLabel" text="3 · Seed pouch" class="tool-label" picking-mode="Ignore" />
+                            </ui:Button>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="toolContext" class="hud-context hud-material is-hidden">
+                        <ui:Label name="toolTitleLabel" class="hud-objective-title" />
+                        <ui:Label name="toolDescriptionLabel" class="quiet" />
+                        <ui:Label name="actionReasonLabel" class="quiet hud-action-reason" />
+                        <ui:Button name="demoSeedButton" text="Gather seed · -10 light" class="button primary has-icon">
+                            <ui:VisualElement name="gatherIcon" class="ui-icon icon-leaf" picking-mode="Ignore" />
+                        </ui:Button>
+                        <ui:Button name="inspectKeyButton" text="Inspect key" class="button primary is-hidden has-icon">
+                            <ui:VisualElement name="inspectIcon" class="ui-icon icon-info" picking-mode="Ignore" />
+                        </ui:Button>
+                        <ui:Button name="offerSeedsButton" text="Offer 6 seeds" class="button primary is-hidden has-icon">
+                            <ui:VisualElement name="offerIcon" class="ui-icon icon-sparkles" picking-mode="Ignore" />
+                        </ui:Button>
+                        <ui:Button name="demoLightButton" text="Refill lantern" class="button subtle scene-action has-icon">
+                            <ui:VisualElement name="refillIcon" class="ui-icon icon-rotate-ccw" picking-mode="Ignore" />
+                        </ui:Button>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:ScrollView>
+            <ui:VisualElement class="footer">
+                <ui:Label name="footerKeys" text="Tab · Navigate  |  Enter · Select  |  Esc · Back" class="quiet" />
+            </ui:VisualElement>
+          </ui:VisualElement>
+            <ui:VisualElement name="pauseLayer" class="layer is-hidden">
+                <ui:VisualElement class="paper-panel pause-panel">
+                    <ui:VisualElement class="panel-heading">
+                        <ui:VisualElement class="settings-lantern-emblem" picking-mode="Ignore" />
+                        <ui:Label name="pauseTitle" text="Paused" class="heading" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="painted-divider panel-divider" picking-mode="Ignore"><ui:VisualElement class="divider-left" /><ui:VisualElement class="divider-center" /><ui:VisualElement class="divider-right" /></ui:VisualElement>
+                    <ui:Button name="resumeButton" text="Resume" class="button primary has-icon"><ui:VisualElement class="ui-icon icon-play" picking-mode="Ignore" /></ui:Button>
+                    <ui:Button name="pauseSettingsButton" text="Settings" class="button subtle has-icon"><ui:VisualElement class="ui-icon icon-sliders-horizontal" picking-mode="Ignore" /></ui:Button>
+                    <ui:Button name="returnButton" text="Main menu" class="button subtle has-icon"><ui:VisualElement class="ui-icon icon-rotate-ccw" picking-mode="Ignore" /></ui:Button>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="settingsLayer" class="layer settings-layer is-hidden">
+                <ui:VisualElement name="settingsPanel" class="paper-panel settings-panel">
+                    <ui:VisualElement class="settings-header">
+                        <ui:VisualElement class="settings-lantern-emblem" picking-mode="Ignore" />
+                        <ui:Label name="settingsTitle" text="Settings" class="heading" />
+                        <ui:Button name="closeSettingsButton" text="Close" class="button compact icon-button quiet-action">
+                            <ui:VisualElement name="settingsCloseIcon" class="ui-icon icon-x" picking-mode="Ignore" />
+                        </ui:Button>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="settings-tabs">
+                        <ui:Button name="audioTabButton" text="Audio" class="button settings-tab selected-tab has-icon">
+                            <ui:VisualElement name="audioTabIcon" class="ui-icon icon-volume-2" picking-mode="Ignore" />
+                        </ui:Button>
+                        <ui:Button name="displayTabButton" text="Display" class="button settings-tab has-icon">
+                            <ui:VisualElement name="displayTabIcon" class="ui-icon icon-monitor" picking-mode="Ignore" />
+                        </ui:Button>
+                        <ui:Button name="accessibilityTabButton" text="Accessibility" class="button settings-tab has-icon">
+                            <ui:VisualElement name="accessibilityTabIcon" class="ui-icon icon-accessibility" picking-mode="Ignore" />
+                        </ui:Button>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="painted-divider settings-upper-divider" picking-mode="Ignore">
+                        <ui:VisualElement class="divider-left" /><ui:VisualElement class="divider-center" /><ui:VisualElement class="divider-right" />
+                    </ui:VisualElement>
+                    <ui:ScrollView name="settingsScroll" class="settings-scroll" mode="Vertical">
+                        <ui:VisualElement name="audioSettingsPage" class="settings-page">
+                            <ui:VisualElement class="audio-setting-row">
+                                <ui:VisualElement class="setting-line audio-level audio-illustrated-line">
+                                    <ui:VisualElement class="ui-icon icon-volume-2 audio-row-icon" picking-mode="Ignore" />
+                                    <ui:Slider name="volumeSlider" label="Master volume" low-value="0" high-value="100" value="70" class="slider" />
+                                    <ui:Label name="volumeValue" text="70%" class="setting-value" />
+                                </ui:VisualElement>
+                                <ui:VisualElement class="audio-sample-spacer" picking-mode="Ignore" />
+                            </ui:VisualElement>
+                            <ui:VisualElement class="audio-setting-row">
+                                <ui:VisualElement class="setting-line audio-level audio-illustrated-line">
+                                    <ui:VisualElement class="ui-icon icon-music audio-row-icon" picking-mode="Ignore" />
+                                    <ui:Slider name="musicVolumeSlider" label="Music" low-value="0" high-value="100" value="100" class="slider" />
+                                    <ui:Label name="musicVolumeValue" text="100%" class="setting-value" />
+                                </ui:VisualElement>
+                                <ui:Button name="musicSampleButton" text="Listen" class="button compact subtle sample-button has-icon">
+                                    <ui:VisualElement name="musicSampleIcon" class="ui-icon icon-play" picking-mode="Ignore" />
+                                </ui:Button>
+                            </ui:VisualElement>
+                            <ui:VisualElement class="audio-setting-row">
+                                <ui:VisualElement class="setting-line audio-level audio-illustrated-line">
+                                    <ui:VisualElement class="ui-icon icon-sparkles audio-row-icon" picking-mode="Ignore" />
+                                    <ui:Slider name="effectsVolumeSlider" label="Sound effects" low-value="0" high-value="100" value="100" class="slider" />
+                                    <ui:Label name="effectsVolumeValue" text="100%" class="setting-value" />
+                                </ui:VisualElement>
+                                <ui:Button name="effectsSampleButton" text="Listen" class="button compact subtle sample-button has-icon">
+                                    <ui:VisualElement name="effectsSampleIcon" class="ui-icon icon-play" picking-mode="Ignore" />
+                                </ui:Button>
+                            </ui:VisualElement>
+                            <ui:VisualElement class="audio-setting-row">
+                                <ui:VisualElement class="setting-line audio-level audio-illustrated-line">
+                                    <ui:VisualElement class="ui-icon icon-leaf audio-row-icon" picking-mode="Ignore" />
+                                    <ui:Slider name="interfaceVolumeSlider" label="UI sounds" low-value="0" high-value="100" value="100" class="slider" />
+                                    <ui:Label name="interfaceVolumeValue" text="100%" class="setting-value" />
+                                </ui:VisualElement>
+                                <ui:Button name="interfaceSampleButton" text="Listen" class="button compact subtle sample-button has-icon">
+                                    <ui:VisualElement name="interfaceSampleIcon" class="ui-icon icon-play" picking-mode="Ignore" />
+                                </ui:Button>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="displaySettingsPage" class="settings-page is-hidden">
+                            <ui:VisualElement class="setting-line">
+                                <ui:SliderInt name="textSizeSlider" label="Text size" low-value="0" high-value="2" value="0" class="slider" />
+                                <ui:Label name="textSizeValue" text="Standard" class="setting-value" />
+                            </ui:VisualElement>
+                            <ui:RadioButtonGroup name="skinGroup" label="Color theme" choices="Lantern,Mist,Dusk" value="0" class="choice-group" />
+                            <ui:RadioButtonGroup name="languageGroup" label="Language" choices="English,Русский,Español,Português (Brasil),Français,Deutsch" value="0" class="choice-group" />
+                        </ui:VisualElement>
+                        <ui:VisualElement name="accessibilitySettingsPage" class="settings-page is-hidden">
+                            <ui:Toggle name="muteUnfocusedToggle" label="Mute in background" value="false" class="toggle" />
+                            <ui:Toggle name="motionToggle" label="Reduce motion" value="false" class="toggle" />
+                            <ui:Toggle name="contrastToggle" label="High contrast" value="false" class="toggle" />
+                            <ui:VisualElement name="feedbackPreview" class="feedback-preview is-hidden">
+                                <ui:Label name="demoFeedbackLabel" text="Feedback examples" class="eyebrow" />
+                                <ui:VisualElement class="row notice-examples">
+                                    <ui:Button name="demoSuccessButton" text="Success" class="button compact has-icon semantic-success">
+                                        <ui:VisualElement name="successExampleIcon" class="ui-icon icon-circle-check" picking-mode="Ignore" />
+                                    </ui:Button>
+                                    <ui:Button name="demoWarningButton" text="Warning" class="button compact has-icon semantic-warning">
+                                        <ui:VisualElement name="warningExampleIcon" class="ui-icon icon-triangle-alert" picking-mode="Ignore" />
+                                    </ui:Button>
+                                    <ui:Button name="demoErrorButton" text="Error" class="button compact has-icon semantic-error">
+                                        <ui:VisualElement name="errorExampleIcon" class="ui-icon icon-octagon-x" picking-mode="Ignore" />
+                                    </ui:Button>
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                    </ui:ScrollView>
+                    <ui:VisualElement class="settings-note" picking-mode="Ignore">
+                        <ui:Label name="settingsHint" text="" class="quiet settings-status-label" picking-mode="Ignore" />
+                        <ui:VisualElement name="settingsSavedMark" class="ui-icon icon-check settings-status-mark" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="painted-divider settings-lower-divider" picking-mode="Ignore">
+                        <ui:VisualElement class="divider-left" /><ui:VisualElement class="divider-center" /><ui:VisualElement class="divider-right" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="row settings-actions">
+                        <ui:Button name="defaultsButton" text="Reset settings" class="button wide-label reset-action quiet-action has-icon">
+                            <ui:VisualElement name="defaultsIcon" class="ui-icon icon-rotate-ccw" picking-mode="Ignore" />
+                        </ui:Button>
+                        <ui:Button name="cancelSettingsButton" text="Cancel" class="button subtle" />
+                        <ui:Button name="applyButton" text="Apply" class="button primary" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="noticeDefaultHost" class="notice-default-host is-hidden" picking-mode="Ignore">
+            <ui:VisualElement name="noticeView" class="notice-card is-hidden">
+                <ui:VisualElement name="noticeIcon" class="ui-icon notice-icon" picking-mode="Ignore" />
+                <ui:VisualElement class="notice-content">
+                    <ui:VisualElement class="notice-copy">
+                        <ui:Label name="noticeTitle" class="notice-title" />
+                        <ui:ScrollView name="noticeMessageScroll" class="notice-message-scroll" mode="Vertical" focusable="false">
+                            <ui:VisualElement class="notice-message-wrap">
+                                <ui:Label name="noticeMessage" class="notice-message" />
+                            </ui:VisualElement>
+                        </ui:ScrollView>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="notice-actions">
+                        <ui:Button name="noticeActionButton" class="button compact recovery-action is-hidden" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:Button name="noticeDismissButton" text="Dismiss" class="button compact icon-button quiet-action">
+                    <ui:VisualElement class="ui-icon icon-x" picking-mode="Ignore" />
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="modalLayer" class="layer modal-layer is-hidden">
+            <ui:VisualElement name="modalPanel" class="paper-panel modal-panel">
+                <ui:Label name="modalTitle" text="Leave the woods?" class="heading" />
+                <ui:VisualElement class="painted-divider panel-divider" picking-mode="Ignore"><ui:VisualElement class="divider-left" /><ui:VisualElement class="divider-center" /><ui:VisualElement class="divider-right" /></ui:VisualElement>
+                <ui:VisualElement class="confirmation-content">
+                    <ui:Label name="modalBody" text="The game will close. Unsaved progress may be lost." class="body-copy" />
+                    <ui:VisualElement class="confirmation-lantern" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:VisualElement class="row confirmation-actions">
+                    <ui:Button name="modalCancelButton" text="Cancel" class="button primary" />
+                    <ui:Button name="modalConfirmButton" text="Leave" class="button subtle danger" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

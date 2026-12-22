@@ -245,25 +245,15 @@ namespace EchoesOfTheFog.Tests
     public sealed class RunnerForestTests : InputTestFixture
     {
         [UnityTest]
-        public IEnumerator ForestSceneHasFiveNavigatingRunnersTargetingTheSharedPlayer()
+        public IEnumerator ForestSceneStartsWithoutRunnersUntilThePlayerIsArmed()
         {
             InputSystem.AddDevice<Keyboard>(); InputSystem.AddDevice<Mouse>();
             yield return EditorSceneManager.LoadSceneAsyncInPlayMode("Assets/Game/Scenes/Main/Level01_Forest.unity", new LoadSceneParameters(LoadSceneMode.Single));
             yield return new WaitForSeconds(0.6f);
             var runners = Object.FindObjectsByType<RunnerBrain>(FindObjectsSortMode.None);
             var player = Object.FindFirstObjectByType<PlayerMotor>();
-            Assert.That(runners.Length, Is.EqualTo(5)); Assert.That(player, Is.Not.Null);
-            foreach (var runner in runners)
-            {
-                Assert.That(runner.NavigationReady, Is.True);
-                Assert.That(runner.Target, Is.EqualTo(player.GetComponent<Health>()));
-                Assert.That(runner.State, Is.EqualTo(RunnerState.Patrol).Or.EqualTo(RunnerState.Idle));
-                Assert.That(NavMesh.SamplePosition(player.transform.position, out var playerFloor, 2, NavMesh.AllAreas), Is.True);
-                var path = new NavMeshPath();
-                Assert.That(NavMesh.CalculatePath(runner.transform.position, playerFloor.position, NavMesh.AllAreas, path), Is.True);
-                Assert.That(path.status, Is.EqualTo(NavMeshPathStatus.PathComplete), "Each Runner must be able to reach the player's route.");
-            }
-            RunnerTests.CapturePose(runners[0].gameObject, "Forest");
+            Assert.That(runners, Is.Empty);
+            Assert.That(player, Is.Not.Null);
             Assert.That(player.GetComponent<Health>().CurrentHealth, Is.EqualTo(100), "The player should have a safe starting distance.");
         }
 

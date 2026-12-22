@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0fbb35362cb6fb84a9f5bf8b9f887c66
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423478
+  packageName: "Oddfolk UI \u2014 Illustrated Menus for Unity UI Toolkit"
+  packageVersion: 1.1.0
+  assetPath: Assets/OddfolkUI/Documentation/README.md
+  uploadId: 1092022

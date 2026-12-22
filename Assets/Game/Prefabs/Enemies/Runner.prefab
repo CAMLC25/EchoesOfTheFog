@@ -16,6 +16,9 @@ GameObject:
   - component: {fileID: 2067826493540252800}
   - component: {fileID: 6072888983322141037}
   - component: {fileID: 6654259442165376259}
+  - component: {fileID: 4255914181231543379}
+  - component: {fileID: 3353234967502108479}
+  - component: {fileID: 956968077813875456}
   m_Layer: 9
   m_Name: Runner
   m_TagString: Untagged
@@ -139,7 +142,7 @@ MonoBehaviour:
   tuning: {fileID: 11400000, guid: 8b959024855817f44a862650a4d7f621, type: 2}
   occlusionMask:
     serializedVersion: 2
-    m_Bits: 4294966527
+    m_Bits: 3127
 --- !u!114 &6072888983322141037
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -153,6 +156,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: EchoesOfTheFog.Runtime::EchoesOfTheFog.Enemy.RunnerBrain
   tuning: {fileID: 11400000, guid: 8b959024855817f44a862650a4d7f621, type: 2}
+  enemyType: Runner
   target: {fileID: 0}
   patrolPoints: []
   findPlayerOnStart: 1
@@ -171,6 +175,131 @@ MonoBehaviour:
   animator: {fileID: 7532221663458603969}
   attackClipLength1: 2.6333334
   attackClipLength2: 4.6333337
+--- !u!82 &4255914181231543379
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4030796097977999330}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 0
+  MinDistance: 1
+  MaxDistance: 16
+  Pan2D: 0
+  rolloffMode: 1
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!114 &3353234967502108479
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4030796097977999330}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ccdd33034e1dcf646aab5dee291aebcb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: EchoesOfTheFog.Runtime::EchoesOfTheFog.Enemy.EnemySound
+  vocal: {fileID: 8300000, guid: b648194f2e57ae54bb1616f3e5d6eb61, type: 3}
+  hurt: {fileID: 8300000, guid: 0f238807ff6f36c4e80e8796a3b49bec, type: 3}
+  death: {fileID: 8300000, guid: 9b8b46e66fdf95c469fd67b21d9155ee, type: 3}
+--- !u!114 &956968077813875456
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4030796097977999330}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b57a14434cab274f97854f6e4b3c418, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: EchoesOfTheFog.Runtime::EchoesOfTheFog.Core.AudioSourceLevel
+  channel: 3
 --- !u!1001 &4174069515450256976
 PrefabInstance:
   m_ObjectHideFlags: 0

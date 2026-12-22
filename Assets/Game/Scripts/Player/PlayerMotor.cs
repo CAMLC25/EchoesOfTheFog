@@ -27,7 +27,9 @@ namespace EchoesOfTheFog.Player
         private PlayerStamina stamina;
         private Health health;
         private HitscanRifle rifle;
+        private PlayerAnimationDriver animationDriver;
         private Vector3 previousPosition;
+        private int noStepMask;
         private readonly RaycastHit[] groundHits = new RaycastHit[12];
 
         public bool IsGrounded { get; private set; }
@@ -42,6 +44,8 @@ namespace EchoesOfTheFog.Player
             input = GetComponent<PlayerInputReader>(); view = GetComponent<PlayerCameraRig>();
             stamina = GetComponent<PlayerStamina>(); health = GetComponent<Health>();
             rifle = GetComponent<HitscanRifle>();
+            animationDriver = GetComponent<PlayerAnimationDriver>();
+            noStepMask = LayerMask.GetMask("NoStep");
             previousPosition = body.position;
         }
 
@@ -57,12 +61,12 @@ namespace EchoesOfTheFog.Player
         {
             input.SetControlsEnabled(false);
             IsSprinting = false;
-            body.linearVelocity = new Vector3(0, body.linearVelocity.y, 0);
+            if (!body.isKinematic) body.linearVelocity = new Vector3(0, body.linearVelocity.y, 0);
         }
 
         private void FixedUpdate()
         {
-            if (health.IsDead) return;
+            if (health.IsDead || input.IsDriving) return;
             if (body.position.y < deathBelowY) { health.TakeDamage(health.CurrentHealth); return; }
             float actualSpeed = Vector3.ProjectOnPlane(body.position - previousPosition, Vector3.up).magnitude / Time.fixedDeltaTime;
             previousPosition = body.position;
@@ -70,7 +74,8 @@ namespace EchoesOfTheFog.Player
             IsGrounded = FindGround(out var ground);
             IsGrounded &= body.linearVelocity.y <= 1f;
 
-            Vector2 move = input.Move;
+            bool punching = animationDriver != null && animationDriver.IsPunching;
+            Vector2 move = punching ? Vector2.zero : input.Move;
             Quaternion yaw = Quaternion.Euler(0, view.Yaw, 0);
             Vector3 wish = yaw * new Vector3(move.x, 0, move.y);
             bool faceCamera = view.IsAiming || (rifle != null && rifle.IsInFirePose);
@@ -95,7 +100,7 @@ namespace EchoesOfTheFog.Player
                 vertical = tangent.y - 0.8f;
             }
             body.linearVelocity = new Vector3(planar.x, vertical, planar.z);
-            if (input.ConsumeJump() && IsGrounded)
+            if (input.ConsumeJump() && IsGrounded && !punching)
             {
                 var velocity = body.linearVelocity;
                 velocity.y = JumpSpeed;
@@ -103,7 +108,13 @@ namespace EchoesOfTheFog.Player
                 IsGrounded = false;
                 IsSprinting = false;
             }
-            if (faceCamera || wish.sqrMagnitude > 0.01f)
+            if (input.IsRepairing)
+            {
+                Vector3 toward = Vector3.ProjectOnPlane(input.RepairTarget.position - body.position, Vector3.up);
+                if (toward.sqrMagnitude > .01f)
+                    body.MoveRotation(Quaternion.RotateTowards(body.rotation, Quaternion.LookRotation(toward), turnDegreesPerSecond * Time.fixedDeltaTime));
+            }
+            else if (faceCamera || wish.sqrMagnitude > 0.01f)
             {
                 Quaternion target = faceCamera ? yaw : Quaternion.LookRotation(wish);
                 body.MoveRotation(Quaternion.RotateTowards(body.rotation, target, turnDegreesPerSecond * Time.fixedDeltaTime));
@@ -147,10 +158,12 @@ namespace EchoesOfTheFog.Player
             Vector3 upperLeg = body.position + Vector3.up * Mathf.Max(0.05f, maximumStep - 0.025f);
             if (!Physics.CapsuleCast(lower, upperLeg, 0.025f, direction, out var obstacle, reach, groundMask, QueryTriggerInteraction.Ignore)
                 || Vector3.Angle(obstacle.normal, Vector3.up) <= maximumSlope) return false;
+            if ((noStepMask & (1 << obstacle.collider.gameObject.layer)) != 0) return false;
             Vector3 above = body.position + Vector3.up * (maximumStep + 0.06f);
             if (Physics.Raycast(above, direction, reach, groundMask, QueryTriggerInteraction.Ignore)) return false;
             if (!Physics.Raycast(above + direction * reach, Vector3.down, out var top, maximumStep + 0.05f, groundMask, QueryTriggerInteraction.Ignore)
                 || Vector3.Angle(top.normal, Vector3.up) > maximumSlope) return false;
+            if ((noStepMask & (1 << top.collider.gameObject.layer)) != 0) return false;
             float rise = top.point.y - body.position.y;
             if (rise <= 0.02f || rise > maximumStep) return false;
             Vector3 next = body.position + Vector3.up * (rise + 0.02f);

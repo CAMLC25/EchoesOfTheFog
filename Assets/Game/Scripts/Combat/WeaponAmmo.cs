@@ -25,6 +25,12 @@ namespace EchoesOfTheFog.Combat
             Loaded--; return true;
         }
 
+        internal void Restore(int loaded, int reserve)
+        {
+            Loaded = Math.Clamp(loaded, 0, Capacity);
+            Reserve = Math.Clamp(reserve, 0, ReserveCapacity);
+        }
+
         public int AddReserve(int amount)
         {
             if (amount < 0) throw new ArgumentOutOfRangeException(nameof(amount));

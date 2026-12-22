@@ -1,0 +1,154 @@
+/* Generated from your Oddfolk appearance profile. Edit the profile, then rebuild. */
+.odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-lantern {
+    --of-window-frame-style: 1;
+    --of-divider-style: 1;
+    --of-divider-color: rgba(143, 216, 190, 0.72);
+    --of-accent: rgba(128, 205, 181, 1);
+    --of-selected-face: rgba(128, 205, 181, 1);
+    --of-range-fill: rgba(128, 205, 181, 1);
+    --of-progress-fill: rgba(128, 205, 181, 1);
+    --of-jewel: rgba(128, 205, 181, 1);
+    --of-tool-selection: rgba(128, 205, 181, 1);
+    --of-card-selection-edge: rgba(128, 205, 181, 1);
+    --of-hud-light: rgba(128, 205, 181, 1);
+    --of-painted-utility-ink: rgba(128, 205, 181, 1);
+    --of-accent-hover: rgba(177, 237, 213, 1);
+    --of-selected-hover: rgba(177, 237, 213, 1);
+    --of-on-accent: rgba(20, 45, 39, 1);
+    --of-on-selected: rgba(20, 45, 39, 1);
+    --of-text: rgba(234, 245, 232, 1);
+    --of-button-text: rgba(234, 245, 232, 1);
+    --of-card-ink: rgba(234, 245, 232, 1);
+    --of-notice-ink: rgba(234, 245, 232, 1);
+    --of-hud-text: rgba(234, 245, 232, 1);
+    --of-muted: rgba(192, 213, 205, 1);
+    --of-hud-muted: rgba(192, 213, 205, 1);
+    --of-scene-scrim-muted: rgba(192, 213, 205, 1);
+    --of-focus: rgba(198, 245, 224, 1);
+    --of-notice-focus: rgba(198, 245, 224, 1);
+    --of-hud-focus: rgba(198, 245, 224, 1);
+    --of-material-edge: rgba(143, 216, 190, 1);
+    --of-panel-edge: rgba(143, 216, 190, 1);
+    --of-shape-edge: rgba(143, 216, 190, 1);
+    --of-primary-edge: rgba(143, 216, 190, 1);
+    --of-selected-edge: rgba(143, 216, 190, 1);
+    --of-toggle-edge: rgba(143, 216, 190, 1);
+    --of-panel-art-tint: rgba(179, 231, 206, 1);
+    --of-toggle-off: rgba(48, 76, 69, 1);
+    --of-rail-muted: rgba(49, 77, 69, 1);
+    --of-button-disabled: rgba(41, 61, 55, 1);
+    --of-button-disabled-text: rgba(161, 187, 174, 1);
+    --of-control-paper: rgba(229, 244, 233, 1);
+    --of-thumb-edge: rgba(28, 53, 43, 1);
+    --of-subtle-button-hover: rgba(55, 90, 76, 1);
+    --of-surface-hover: rgba(55, 90, 76, 1);
+    --of-button-hover: rgba(55, 90, 76, 1);
+    --of-amber-art: 0;
+    --of-profile-frame: 1;
+    --of-window-frame-color: rgba(143, 216, 190, 1);
+}
+.odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-lantern.divider-left, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-lantern.divider-center, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-lantern.divider-right { visibility: hidden; }
+.odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-lantern.glass-backdrop-tint, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-lantern.hud-reading-group, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-lantern.hud-context, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-lantern.notice-card, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-lantern.expedition-map-caption { -unity-background-image-tint-color: var(--of-panel-art-tint); }
+.odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-lantern.glass-backdrop-tint, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-lantern.hud-reading-group, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-lantern.hud-context, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-lantern.notice-card, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-lantern.expedition-map-caption { background-image: none; background-color: transparent; border-width: 0; }
+.odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-mist {
+    --of-window-frame-style: 1;
+    --of-divider-style: 1;
+    --of-divider-color: rgba(81, 125, 108, 0.72);
+    --of-accent: rgba(64, 110, 97, 1);
+    --of-selected-face: rgba(64, 110, 97, 1);
+    --of-range-fill: rgba(64, 110, 97, 1);
+    --of-progress-fill: rgba(64, 110, 97, 1);
+    --of-jewel: rgba(64, 110, 97, 1);
+    --of-tool-selection: rgba(64, 110, 97, 1);
+    --of-card-selection-edge: rgba(64, 110, 97, 1);
+    --of-hud-light: rgba(64, 110, 97, 1);
+    --of-painted-utility-ink: rgba(64, 110, 97, 1);
+    --of-accent-hover: rgba(80, 126, 112, 1);
+    --of-selected-hover: rgba(80, 126, 112, 1);
+    --of-on-accent: rgba(255, 249, 255, 1);
+    --of-on-selected: rgba(255, 249, 255, 1);
+    --of-text: rgba(40, 62, 52, 1);
+    --of-button-text: rgba(40, 62, 52, 1);
+    --of-card-ink: rgba(40, 62, 52, 1);
+    --of-notice-ink: rgba(40, 62, 52, 1);
+    --of-hud-text: rgba(40, 62, 52, 1);
+    --of-muted: rgba(73, 95, 85, 1);
+    --of-hud-muted: rgba(73, 95, 85, 1);
+    --of-scene-scrim-muted: rgba(73, 95, 85, 1);
+    --of-focus: rgba(49, 93, 76, 1);
+    --of-notice-focus: rgba(49, 93, 76, 1);
+    --of-hud-focus: rgba(49, 93, 76, 1);
+    --of-material-edge: rgba(81, 125, 108, 1);
+    --of-panel-edge: rgba(81, 125, 108, 1);
+    --of-shape-edge: rgba(81, 125, 108, 1);
+    --of-primary-edge: rgba(81, 125, 108, 1);
+    --of-selected-edge: rgba(81, 125, 108, 1);
+    --of-toggle-edge: rgba(81, 125, 108, 1);
+    --of-panel-art-tint: rgba(227, 242, 230, 1);
+    --of-toggle-off: rgba(180, 204, 193, 1);
+    --of-rail-muted: rgba(170, 198, 185, 1);
+    --of-button-disabled: rgba(201, 217, 208, 1);
+    --of-button-disabled-text: rgba(100, 123, 112, 1);
+    --of-control-paper: rgba(255, 252, 245, 1);
+    --of-thumb-edge: rgba(90, 128, 109, 1);
+    --of-subtle-button-hover: rgba(209, 227, 215, 1);
+    --of-surface-hover: rgba(209, 227, 215, 1);
+    --of-button-hover: rgba(209, 227, 215, 1);
+    --of-amber-art: 0;
+    --of-profile-frame: 1;
+    --of-window-frame-color: rgba(81, 125, 108, 1);
+}
+.odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-mist.divider-left, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-mist.divider-center, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-mist.divider-right { visibility: hidden; }
+.odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-mist.glass-backdrop-tint, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-mist.hud-reading-group, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-mist.hud-context, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-mist.notice-card, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-mist.expedition-map-caption { -unity-background-image-tint-color: var(--of-panel-art-tint); }
+.odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-mist.glass-backdrop-tint, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-mist.hud-reading-group, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-mist.hud-context, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-mist.notice-card, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-mist.expedition-map-caption { background-image: none; background-color: transparent; border-width: 0; }
+.odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-dusk {
+    --of-window-frame-style: 1;
+    --of-divider-style: 1;
+    --of-divider-color: rgba(143, 216, 190, 0.72);
+    --of-accent: rgba(128, 205, 181, 1);
+    --of-selected-face: rgba(128, 205, 181, 1);
+    --of-range-fill: rgba(128, 205, 181, 1);
+    --of-progress-fill: rgba(128, 205, 181, 1);
+    --of-jewel: rgba(128, 205, 181, 1);
+    --of-tool-selection: rgba(128, 205, 181, 1);
+    --of-card-selection-edge: rgba(128, 205, 181, 1);
+    --of-hud-light: rgba(128, 205, 181, 1);
+    --of-painted-utility-ink: rgba(128, 205, 181, 1);
+    --of-accent-hover: rgba(177, 237, 213, 1);
+    --of-selected-hover: rgba(177, 237, 213, 1);
+    --of-on-accent: rgba(20, 45, 39, 1);
+    --of-on-selected: rgba(20, 45, 39, 1);
+    --of-text: rgba(234, 245, 232, 1);
+    --of-button-text: rgba(234, 245, 232, 1);
+    --of-card-ink: rgba(234, 245, 232, 1);
+    --of-notice-ink: rgba(234, 245, 232, 1);
+    --of-hud-text: rgba(234, 245, 232, 1);
+    --of-muted: rgba(192, 213, 205, 1);
+    --of-hud-muted: rgba(192, 213, 205, 1);
+    --of-scene-scrim-muted: rgba(192, 213, 205, 1);
+    --of-focus: rgba(198, 245, 224, 1);
+    --of-notice-focus: rgba(198, 245, 224, 1);
+    --of-hud-focus: rgba(198, 245, 224, 1);
+    --of-material-edge: rgba(143, 216, 190, 1);
+    --of-panel-edge: rgba(143, 216, 190, 1);
+    --of-shape-edge: rgba(143, 216, 190, 1);
+    --of-primary-edge: rgba(143, 216, 190, 1);
+    --of-selected-edge: rgba(143, 216, 190, 1);
+    --of-toggle-edge: rgba(143, 216, 190, 1);
+    --of-panel-art-tint: rgba(179, 231, 206, 1);
+    --of-toggle-off: rgba(48, 76, 69, 1);
+    --of-rail-muted: rgba(49, 77, 69, 1);
+    --of-button-disabled: rgba(41, 61, 55, 1);
+    --of-button-disabled-text: rgba(161, 187, 174, 1);
+    --of-control-paper: rgba(229, 244, 233, 1);
+    --of-thumb-edge: rgba(28, 53, 43, 1);
+    --of-subtle-button-hover: rgba(55, 90, 76, 1);
+    --of-surface-hover: rgba(55, 90, 76, 1);
+    --of-button-hover: rgba(55, 90, 76, 1);
+    --of-amber-art: 0;
+    --of-profile-frame: 1;
+    --of-window-frame-color: rgba(143, 216, 190, 1);
+}
+.odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-dusk.divider-left, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-dusk.divider-center, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-dusk.divider-right { visibility: hidden; }
+.odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-dusk.glass-backdrop-tint, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-dusk.hud-reading-group, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-dusk.hud-context, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-dusk.notice-card, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-dusk.expedition-map-caption { -unity-background-image-tint-color: var(--of-panel-art-tint); }
+.odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-dusk.glass-backdrop-tint, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-dusk.hud-reading-group, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-dusk.hud-context, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-dusk.notice-card, .odd-profile-23cf589e8f14b91409b52f9213a66070.odd-design-dusk.expedition-map-caption { background-image: none; background-color: transparent; border-width: 0; }

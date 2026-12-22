@@ -16,7 +16,7 @@ namespace EchoesOfTheFog.Editor
     // Never executes during import, Play Mode or a player build.
     public static class ForestEntryStudy
     {
-        private const string Source = "Assets/Flooded_Grounds/";
+        private const string Source = "Assets/Game/ThirdParty/Flooded_Grounds/";
         private const string Output = "Assets/Game/Art/ForestEntryStudy";
         private const string ScenePath = "Assets/Game/Scenes/Tests/AssetValidation.unity";
         private static readonly Dictionary<string, GameObject> Prefabs = new Dictionary<string, GameObject>();

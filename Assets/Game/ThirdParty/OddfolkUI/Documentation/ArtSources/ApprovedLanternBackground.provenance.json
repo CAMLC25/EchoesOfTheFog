@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "asset": "Resources/OddfolkUI/Painted/ApprovedLanternBackground.png",
+  "sha256": "b7093458381ea92ece8e8ada1abff8842d48d3f8b4fdbeeb44ebbecec5c87b18",
+  "generation_date": "2026-10-14",
+  "timezone": "Asia/Tbilisi",
+  "creator_context": "Generated for the pav interaction Oddfolk UI project",
+  "tool": "OpenAI built-in image generation",
+  "exact_model_version": "Not recorded",
+  "origin": "Recovered project generation record and original generated output",
+  "preparation": "Runtime PNG matches the archived review PNG and the original generated PNG byte-for-byte.",
+  "generation_record_sha256": "a8209736fef1967cd04acb23b3a5e6f0c913f7f15ee72446b303d9a4f0617eb1",
+  "reference_context": "The original project record describes generation or style adaptation for the approved Oddfolk UI direction.",
+  "recovered_on": "2026-10-20",
+  "identity_verified": true,
+  "rights_scope": "Origin/byte-identity evidence, not an independent legal rights or exclusivity certification."
+}

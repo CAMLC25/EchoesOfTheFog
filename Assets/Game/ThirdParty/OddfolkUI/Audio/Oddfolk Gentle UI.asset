@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31db570baa5c5eb695bc6f5968cbd8c0, type: 3}
+  m_Name: Oddfolk Gentle UI
+  m_EditorClassIdentifier:
+  hover: {fileID: 8300000, guid: ce38f6cf19e756d28bc474106ce54d46, type: 3}
+  click: {fileID: 8300000, guid: cc0d5686b345567f9c9754c32cf88f22, type: 3}
+  confirm: {fileID: 8300000, guid: 076fe835033f5151ae0a53953a93b471, type: 3}
+  back: {fileID: 8300000, guid: b105882f30b1595fb0dda1e9feae9ca0, type: 3}
+  toggleOn: {fileID: 8300000, guid: 9c5363550f4c53d6a1958b5fcc791552, type: 3}
+  toggleOff: {fileID: 8300000, guid: c72782e2e7175da0b772b427246310d9, type: 3}
+  adjust: {fileID: 8300000, guid: 01d63801330b56799120e5635c16a74f, type: 3}
+  success: {fileID: 8300000, guid: a00782b914e5568fb1e7c7cfb854ef80, type: 3}
+  warning: {fileID: 8300000, guid: 778be3e074c55c0fbdbfd562999ea71f, type: 3}
+  error: {fileID: 8300000, guid: 5dc1d901d8e45238a6fa4be6317c3155, type: 3}

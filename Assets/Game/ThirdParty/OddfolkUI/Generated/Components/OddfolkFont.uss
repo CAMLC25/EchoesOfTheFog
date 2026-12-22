@@ -1,0 +1,2 @@
+/* Shared bundled typography; retains this prepared stylesheet identity. */
+@import url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/OddfolkTypography.uss");

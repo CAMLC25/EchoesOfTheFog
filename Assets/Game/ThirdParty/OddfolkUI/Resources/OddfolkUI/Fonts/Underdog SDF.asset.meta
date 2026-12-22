@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c6f0f4c3759d57508b72d37b7d8e1c99
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423478
+  packageName: "Oddfolk UI \u2014 Illustrated Menus for Unity UI Toolkit"
+  packageVersion: 1.1.0
+  assetPath: Assets/OddfolkUI/Resources/OddfolkUI/Fonts/Underdog SDF.asset
+  uploadId: 1092022

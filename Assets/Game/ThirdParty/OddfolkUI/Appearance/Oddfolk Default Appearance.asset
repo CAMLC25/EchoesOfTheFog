@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 185c4586b38455748920408c923dfcd6, type: 3}
+  m_Name: Oddfolk Default Appearance
+  m_EditorClassIdentifier:
+  titleBackground: {fileID: 2800000, guid: dfadadbbbb7e4368bcf754ef2e66ed1b, type: 3}
+  settingsBackground: {fileID: 2800000, guid: 4628b13f8123407088d46ab0ce4868a2, type: 3}
+  hudBackground: {fileID: 2800000, guid: abeb44c35c514fbb9d42e04d71e830f2, type: 3}
+  lantern:
+    accent: {r: 0.9372549020, g: 0.7411764706, b: 0.5137254902, a: 1.0000000000}
+    accentHover: {r: 1.0000000000, g: 0.8117647059, b: 0.6000000000, a: 1.0000000000}
+    onAccent: {r: 0.1686274510, g: 0.1254901961, b: 0.1882352941, a: 1.0000000000}
+    text: {r: 1.0000000000, g: 0.9411764706, b: 0.8666666667, a: 1.0000000000}
+    muted: {r: 0.8862745098, g: 0.8235294118, b: 0.9019607843, a: 1.0000000000}
+    focus: {r: 1.0000000000, g: 0.9411764706, b: 0.8470588235, a: 1.0000000000}
+    panel: {r: 0.1450980392, g: 0.1215686275, b: 0.1882352941, a: 0.9000000000}
+    frame: {r: 0.8000000000, g: 0.6509803922, b: 0.5294117647, a: 0.2400000000}
+    artworkTint: {r: 1.0000000000, g: 1.0000000000, b: 1.0000000000, a: 1.0000000000}
+  mist:
+    accent: {r: 0.4627450980, g: 0.3529411765, b: 0.5450980392, a: 1.0000000000}
+    accentHover: {r: 0.4823529412, g: 0.3686274510, b: 0.5647058824, a: 1.0000000000}
+    onAccent: {r: 1.0000000000, g: 0.9764705882, b: 0.9529411765, a: 1.0000000000}
+    text: {r: 1.0000000000, g: 0.9411764706, b: 0.8666666667, a: 1.0000000000}
+    muted: {r: 0.8862745098, g: 0.8235294118, b: 0.9019607843, a: 1.0000000000}
+    focus: {r: 1.0000000000, g: 0.9411764706, b: 0.8470588235, a: 1.0000000000}
+    panel: {r: 0.7176470588, g: 0.6784313725, b: 0.7647058824, a: 0.9400000000}
+    frame: {r: 0.4078431373, g: 0.3098039216, b: 0.4784313725, a: 0.2800000000}
+    artworkTint: {r: 1.0000000000, g: 1.0000000000, b: 1.0000000000, a: 1.0000000000}
+  dusk:
+    accent: {r: 0.7686274510, g: 0.6862745098, b: 0.8941176471, a: 1.0000000000}
+    accentHover: {r: 0.8705882353, g: 0.7960784314, b: 0.9568627451, a: 1.0000000000}
+    onAccent: {r: 0.1450980392, g: 0.1058823529, b: 0.1960784314, a: 1.0000000000}
+    text: {r: 1.0000000000, g: 0.9411764706, b: 0.8666666667, a: 1.0000000000}
+    muted: {r: 0.8862745098, g: 0.8235294118, b: 0.9019607843, a: 1.0000000000}
+    focus: {r: 1.0000000000, g: 0.9411764706, b: 0.8470588235, a: 1.0000000000}
+    panel: {r: 0.1254901961, g: 0.0980392157, b: 0.1921568627, a: 0.9000000000}
+    frame: {r: 0.6980392157, g: 0.5921568627, b: 0.8117647059, a: 0.2600000000}
+    artworkTint: {r: 1.0000000000, g: 1.0000000000, b: 1.0000000000, a: 1.0000000000}
+  displayFont: {fileID: 11400000, guid: c6f0f4c3759d57508b72d37b7d8e1c99, type: 2}
+  bodyFont: {fileID: 11400000, guid: ca9d50ee357656dca7da150277f59fa0, type: 2}
+  strongFont: {fileID: 11400000, guid: a3a3884ef350514bb6bf3853b096f26f, type: 2}
+  soundPalette: {fileID: 11400000, guid: 8aa10ebb7ad75aac9b31a3b94bd5b4bc, type: 2}
+  generatedStyle: {fileID: 0}
+  generatedSignature:
+  generatedScopeClass:

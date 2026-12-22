@@ -1,0 +1,343 @@
+{
+  "schema": 1,
+  "revision": "R10-RC1 artwork origin inventory",
+  "recorded_utc": "2026-10-20",
+  "scope": "All 18 runtime Painted PNGs. Byte identity only; not an original-generation manifest or certification of authorship, rights, exclusivity, native rendering or store readiness.",
+  "path_base": "Assets/OddfolkUI",
+  "provenance_sources": "Seven previously supplied detailed records plus eleven recovered project records verified against original generated output. Historical records are retained in local review evidence.",
+  "detailed_origin_records_missing": 0,
+  "owner_rights_confirmation": "OWNER_REVIEW_BEFORE_PUBLICATION",
+  "support_contact": "OWNER_PLANS_TO_CREATE_EMAIL_LATER",
+  "current_native_validation": "R10 rendered evidence recorded separately; origin inventory does not certify rendering or art acceptance.",
+  "assets": [
+    {
+      "path": "Resources/OddfolkUI/Painted/ApprovedAmberButton.png",
+      "guid": "eb8fe3de4d2c49358fe13bc1a4dc3ab5",
+      "sha256": "27070727671d17682727bf64f9e8278bcb87d332d50b5a51fb984d509bcda4ff",
+      "bytes": 2042548,
+      "width": 2172,
+      "height": 724,
+      "png_color_type": 6,
+      "use": "Lantern selected-tab and primary-action brush material",
+      "origin_status": "RECOVERED_DETAILED_RECORD_AND_ORIGINAL_OUTPUT_VERIFIED",
+      "owner_rights_confirmation": "OWNER_REVIEW_BEFORE_PUBLICATION",
+      "supplied_record": {
+        "path": "Documentation/ArtSources/ApprovedAmberButton.provenance.json",
+        "sha256": "23455a23471eea38835f87dedbb0abc62cfa9d578c4e8b539a80d92814821e0c"
+      },
+      "source_bytes_modified": false
+    },
+    {
+      "path": "Resources/OddfolkUI/Painted/ApprovedDivider.png",
+      "guid": "4687e04f817e49afb51a9e00b789902b",
+      "sha256": "c16a558c240a2bb9e64b8787495509003d5cd92ba1eac3b40d88641aea81e92d",
+      "bytes": 93108,
+      "width": 1586,
+      "height": 992,
+      "png_color_type": 6,
+      "use": "Painted line/central ornament sprite regions",
+      "origin_status": "RECOVERED_DETAILED_RECORD_AND_ORIGINAL_OUTPUT_VERIFIED",
+      "owner_rights_confirmation": "OWNER_REVIEW_BEFORE_PUBLICATION",
+      "supplied_record": {
+        "path": "Documentation/ArtSources/ApprovedDivider.provenance.json",
+        "sha256": "8d0b8fa3c4ecab6e4bc5003ecf6da5277f7cc2ab4755e3eea7a716348bebcf8e"
+      },
+      "source_bytes_modified": false
+    },
+    {
+      "path": "Resources/OddfolkUI/Painted/ApprovedDuskPanel.png",
+      "guid": "01ebc980240b410281ffc9d1854cd555",
+      "sha256": "e4cec441fba82fb992f21d1095674e997b08cd9a0580f62839437c3cfe27fb3f",
+      "bytes": 2133792,
+      "width": 1448,
+      "height": 1086,
+      "png_color_type": 6,
+      "use": "Dusk deep-plum painted panel with lilac/silver rim",
+      "origin_status": "SUPPLIED_DETAILED_RECORD",
+      "owner_rights_confirmation": "BLOCKED",
+      "supplied_record": {
+        "path": "Documentation/ArtSources/ApprovedDuskPanel.provenance.md",
+        "received_path": "Evidence/ArtProvenance/ApprovedDuskPanel.provenance.md",
+        "sha256": "1ad32342b04250f21018b3bb1302325517ac33ceaba892fbb76c00266741aa36",
+        "runtime_sha256_matches_record": true
+      },
+      "source_bytes_modified": false
+    },
+    {
+      "path": "Resources/OddfolkUI/Painted/ApprovedHudBackground.png",
+      "guid": "abeb44c35c514fbb9d42e04d71e830f2",
+      "sha256": "ea89e615a7706d44e5874968851c1bcd6de77bf9e8e8c2f870c9d24ba1014218",
+      "bytes": 2204854,
+      "width": 1672,
+      "height": 941,
+      "png_color_type": 2,
+      "use": "Gameplay HUD path/village/lantern backdrop",
+      "origin_status": "SUPPLIED_DETAILED_RECORD",
+      "owner_rights_confirmation": "BLOCKED",
+      "supplied_record": {
+        "path": "Documentation/ArtSources/ApprovedHudBackground.provenance.md",
+        "received_path": "Evidence/ArtProvenance/ApprovedHudBackground.provenance.md",
+        "sha256": "2c5b23691f738c59664723808a640cbb43992e7d15a75b42f821357b315ae455",
+        "runtime_sha256_matches_record": true
+      },
+      "source_bytes_modified": false
+    },
+    {
+      "path": "Resources/OddfolkUI/Painted/ApprovedLanternBackground.png",
+      "guid": "4628b13f8123407088d46ab0ce4868a2",
+      "sha256": "b7093458381ea92ece8e8ada1abff8842d48d3f8b4fdbeeb44ebbecec5c87b18",
+      "bytes": 1912285,
+      "width": 1672,
+      "height": 941,
+      "png_color_type": 2,
+      "use": "Settings/Woods painted dusk forest and lantern backdrop",
+      "origin_status": "RECOVERED_DETAILED_RECORD_AND_ORIGINAL_OUTPUT_VERIFIED",
+      "owner_rights_confirmation": "OWNER_REVIEW_BEFORE_PUBLICATION",
+      "supplied_record": {
+        "path": "Documentation/ArtSources/ApprovedLanternBackground.provenance.json",
+        "sha256": "bf761a93e3ed09526470274378a39c2e2db08377c073d62207ade6a804b96236"
+      },
+      "source_bytes_modified": false
+    },
+    {
+      "path": "Resources/OddfolkUI/Painted/ApprovedMenuBackground.png",
+      "guid": "dfadadbbbb7e4368bcf754ef2e66ed1b",
+      "sha256": "59c744c4888b5de19faf5d2c9c12158a04f73cf26781aacada5b140953fb832e",
+      "bytes": 2226151,
+      "width": 1672,
+      "height": 941,
+      "png_color_type": 2,
+      "use": "Main-menu lakeside village and foreground lantern backdrop",
+      "origin_status": "SUPPLIED_DETAILED_RECORD",
+      "owner_rights_confirmation": "BLOCKED",
+      "supplied_record": {
+        "path": "Documentation/ArtSources/ApprovedMenuBackground.provenance.json",
+        "received_path": "Evidence/ArtProvenance/ApprovedMenuBackground.provenance.json",
+        "sha256": "be353e82650ed043a3aef078bc593e74dde7df3b4aa889879b01964eb525a3d1",
+        "runtime_sha256_matches_record": true
+      },
+      "source_bytes_modified": false
+    },
+    {
+      "path": "Resources/OddfolkUI/Painted/ApprovedMistPanel.png",
+      "guid": "bc3ea65628cf43bca07f558c3bcca28d",
+      "sha256": "5debcf97cd2012b13519a6d5f7768d236e0f02ab0c694394df16609ed83495cd",
+      "bytes": 2190108,
+      "width": 1448,
+      "height": 1086,
+      "png_color_type": 6,
+      "use": "Mist light-lavender painted panel with copper rim",
+      "origin_status": "RECOVERED_DETAILED_RECORD_AND_ORIGINAL_OUTPUT_VERIFIED",
+      "owner_rights_confirmation": "OWNER_REVIEW_BEFORE_PUBLICATION",
+      "supplied_record": {
+        "path": "Documentation/ArtSources/ApprovedMistPanel.provenance.json",
+        "sha256": "91ef7ff3ee4c768c8cc44f948feca6b9f86d485eb49f986ad451788cb2ca1ba4"
+      },
+      "source_bytes_modified": false
+    },
+    {
+      "path": "Resources/OddfolkUI/Painted/ApprovedMoth.png",
+      "guid": "631e7e54eef3458b9de9143687056d3f",
+      "sha256": "de566133e763ae77f99f0ceac8e93a6e51b92b6e959f40f0ff50d23de0e529d2",
+      "bytes": 663952,
+      "width": 1448,
+      "height": 1086,
+      "png_color_type": 6,
+      "use": "Settings/main-menu emblem",
+      "origin_status": "RECOVERED_DETAILED_RECORD_AND_ORIGINAL_OUTPUT_VERIFIED",
+      "owner_rights_confirmation": "OWNER_REVIEW_BEFORE_PUBLICATION",
+      "supplied_record": {
+        "path": "Documentation/ArtSources/ApprovedMoth.provenance.json",
+        "sha256": "4802e0e82bdd8350fb91ab8f1a0ea57f5b9359a1d12f62fead0921549461ee41"
+      },
+      "source_bytes_modified": false
+    },
+    {
+      "path": "Resources/OddfolkUI/Painted/ApprovedNeutralBrush.png",
+      "guid": "f93e41b143a148889d1cdd0109ccc859",
+      "sha256": "13ba82ebb90bcf86be1805ea57884cf8dc57097bfe80f1c0205a4a880d89eeb2",
+      "bytes": 1769929,
+      "width": 2171,
+      "height": 724,
+      "png_color_type": 6,
+      "use": "Theme-tinted neutral brush material",
+      "origin_status": "RECOVERED_DETAILED_RECORD_AND_ORIGINAL_OUTPUT_VERIFIED",
+      "owner_rights_confirmation": "OWNER_REVIEW_BEFORE_PUBLICATION",
+      "supplied_record": {
+        "path": "Documentation/ArtSources/ApprovedNeutralBrush.provenance.json",
+        "sha256": "af37666bfca342f3ead6c8a3ab675b42189a276a8f645fa0d42753e401ce13ff"
+      },
+      "source_bytes_modified": false
+    },
+    {
+      "path": "Resources/OddfolkUI/Painted/ApprovedPanel.png",
+      "guid": "53ff55ff7475418a9f9568622a63330d",
+      "sha256": "124febc9f5da22e99e1516ea81de6053991cc605e49e13a09a70ba59a1d736c4",
+      "bytes": 2199171,
+      "width": 1448,
+      "height": 1086,
+      "png_color_type": 6,
+      "use": "Lantern dark-plum painted panel with copper rim",
+      "origin_status": "RECOVERED_DETAILED_RECORD_AND_ORIGINAL_OUTPUT_VERIFIED",
+      "owner_rights_confirmation": "OWNER_REVIEW_BEFORE_PUBLICATION",
+      "supplied_record": {
+        "path": "Documentation/ArtSources/ApprovedPanel.provenance.json",
+        "sha256": "03aa6b514e0d4b2fec52f971328b7e9eaf5ab99287e59e6b04441a083c36f06a"
+      },
+      "cross_reference": "ArtSources/ApprovedDuskPanel.provenance.md records this source texture hash, but not its original generation record.",
+      "source_bytes_modified": false
+    },
+    {
+      "path": "Resources/OddfolkUI/Painted/ApprovedUtilityGlyphs.png",
+      "guid": "c2b8bb9e5d244ad3a14b581e062e6a36",
+      "sha256": "2a1bee045f94be23643a54f429a883b2ed8d341a742dd2795681755c7f491209",
+      "bytes": 557517,
+      "width": 1448,
+      "height": 1086,
+      "png_color_type": 6,
+      "use": "Theme-tinted painted utility glyphs",
+      "origin_status": "RECOVERED_DETAILED_RECORD_AND_ORIGINAL_OUTPUT_VERIFIED",
+      "owner_rights_confirmation": "OWNER_REVIEW_BEFORE_PUBLICATION",
+      "supplied_record": {
+        "path": "Documentation/ArtSources/ApprovedUtilityGlyphs.provenance.json",
+        "sha256": "72edd844d212154bb5b1eaf270cff433e05f03323f9d258032085e8f717c844a"
+      },
+      "source_bytes_modified": false
+    },
+    {
+      "path": "Resources/OddfolkUI/Painted/ExpeditionMapCauseway.png",
+      "guid": "4bd74977392048a8bd95bc1b20b0e41c",
+      "sha256": "cca12d3e720ca32b1b75cbc6889fdf544b852e163fa693ce5a7afbe5f863875e",
+      "bytes": 3129152,
+      "width": 1536,
+      "height": 1024,
+      "png_color_type": 2,
+      "use": "Causeway terrain plate under native nodes/labels",
+      "origin_status": "SUPPLIED_DETAILED_RECORD",
+      "owner_rights_confirmation": "BLOCKED",
+      "supplied_record": {
+        "path": "Documentation/ArtSources/ExpeditionMapCauseway.provenance.json",
+        "received_path": "Evidence/ArtProvenance/ExpeditionMapCauseway.provenance.json",
+        "sha256": "757394d521f95b8f522ff9904240cfeae55b75c35cc6cd7faf31730c2b77914b",
+        "runtime_sha256_matches_record": true
+      },
+      "source_bytes_modified": false
+    },
+    {
+      "path": "Resources/OddfolkUI/Painted/ExpeditionMapGarden.png",
+      "guid": "7373792d8e544fa7bffffa63a41527a3",
+      "sha256": "9cdd6270aa3eae92a83a381a0357e69e565088c34a9b967826f0109a7748d970",
+      "bytes": 3724982,
+      "width": 1536,
+      "height": 1024,
+      "png_color_type": 2,
+      "use": "Garden terrain plate under native nodes/labels",
+      "origin_status": "SUPPLIED_DETAILED_RECORD",
+      "owner_rights_confirmation": "BLOCKED",
+      "supplied_record": {
+        "path": "Documentation/ArtSources/ExpeditionMapGarden.provenance.json",
+        "received_path": "Evidence/ArtProvenance/ExpeditionMapGarden.provenance.json",
+        "sha256": "546430f4aaa6daae83f730f006fa0683c57c185b1f7378deea8648b81a7fe2fa",
+        "runtime_sha256_matches_record": true
+      },
+      "source_bytes_modified": false
+    },
+    {
+      "path": "Resources/OddfolkUI/Painted/ExpeditionMapWoods.png",
+      "guid": "d559c1e67bae4f50ae3362c6f5febd24",
+      "sha256": "21e6f9c9c8059b654d85e5791aa91a43461bbdaebe1f6256e8779b21c3d0ddb6",
+      "bytes": 3061085,
+      "width": 1536,
+      "height": 1024,
+      "png_color_type": 2,
+      "use": "Woods terrain plate under native nodes/labels",
+      "origin_status": "SUPPLIED_DETAILED_RECORD",
+      "owner_rights_confirmation": "BLOCKED",
+      "supplied_record": {
+        "path": "Documentation/ArtSources/ExpeditionMapWoods.provenance.json",
+        "received_path": "Evidence/ArtProvenance/ExpeditionMapWoods.provenance.json",
+        "sha256": "b3c3d18fd6d334c903deebd3c908e1975719ae4ed25032983d10559ac4b46e3c",
+        "runtime_sha256_matches_record": true
+      },
+      "source_bytes_modified": false
+    },
+    {
+      "path": "Resources/OddfolkUI/Painted/MaraPortrait.png",
+      "guid": "e5c8c7029d0d43ffaa34548a8fa40797",
+      "sha256": "7027dc3782af5e4a49616d4a86352ccb091a0cf190778dc3814ab67a70313e20",
+      "bytes": 2741561,
+      "width": 1024,
+      "height": 1536,
+      "png_color_type": 6,
+      "use": "Woods keeper conversation portrait",
+      "origin_status": "SUPPLIED_DETAILED_RECORD",
+      "owner_rights_confirmation": "BLOCKED",
+      "supplied_record": {
+        "path": "Documentation/ArtSources/MaraPortrait.provenance.md",
+        "received_path": "Evidence/ArtProvenance/MaraPortrait.provenance.md",
+        "sha256": "da98b1a593de1fc9fba1239c48869954c2d81083c9218b02998130412d806bc9",
+        "runtime_sha256_matches_record": true
+      },
+      "source_bytes_modified": false
+    },
+    {
+      "path": "Resources/OddfolkUI/Painted/PainterButton.png",
+      "guid": "fe2900524906429b922d6b0d539e12f4",
+      "sha256": "adeef0920189f41176d9d1de894fef6d938edc2c49d12aec0e8a627078d7c6da",
+      "bytes": 2110744,
+      "width": 1774,
+      "height": 887,
+      "png_color_type": 6,
+      "use": "Secondary-control paper material",
+      "origin_status": "RECOVERED_DETAILED_RECORD_AND_ORIGINAL_OUTPUT_VERIFIED",
+      "owner_rights_confirmation": "OWNER_REVIEW_BEFORE_PUBLICATION",
+      "supplied_record": {
+        "path": "Documentation/ArtSources/PainterButton.provenance.json",
+        "sha256": "b83db93c62ec495e383b0f12283b2f2e108fb0778a14e9983db902f6f1f9d750"
+      },
+      "source_bytes_modified": false
+    },
+    {
+      "path": "Resources/OddfolkUI/Painted/PainterFrame.png",
+      "guid": "7e504d8c354d42d7bfc4ecc0dd026632",
+      "sha256": "82aab6dd108c80dbb7c697ede93417360b3c9d23b4070a2996c5925bd84a1da2",
+      "bytes": 306720,
+      "width": 1254,
+      "height": 1254,
+      "png_color_type": 6,
+      "use": "Secondary-control rim/frame fallback",
+      "origin_status": "RECOVERED_DETAILED_RECORD_AND_ORIGINAL_OUTPUT_VERIFIED",
+      "owner_rights_confirmation": "OWNER_REVIEW_BEFORE_PUBLICATION",
+      "supplied_record": {
+        "path": "Documentation/ArtSources/PainterFrame.provenance.json",
+        "sha256": "6171c1b2065804106165ad96c4e34c18cce514982e4868fd5c551bee90d4fd7b"
+      },
+      "source_bytes_modified": false
+    },
+    {
+      "path": "Resources/OddfolkUI/Painted/PainterGlyphs.png",
+      "guid": "370b43fcc097418f83013cced6f48180",
+      "sha256": "67b69ba28f03188b5f80842b18de2772916ef49698a47baf5d36cb822f7ce56d",
+      "bytes": 977378,
+      "width": 1254,
+      "height": 1254,
+      "png_color_type": 6,
+      "use": "Semantic status seals and retained earlier utility glyph variants",
+      "origin_status": "RECOVERED_DETAILED_RECORD_AND_ORIGINAL_OUTPUT_VERIFIED",
+      "owner_rights_confirmation": "OWNER_REVIEW_BEFORE_PUBLICATION",
+      "supplied_record": {
+        "path": "Documentation/ArtSources/PainterGlyphs.provenance.json",
+        "sha256": "50ac5568d9001cb687e63920805fee12d749304f676cbc32586b8a4ccd3c889c"
+      },
+      "source_bytes_modified": false
+    }
+  ],
+  "additional_supplied_records": [
+    {
+      "path": "Documentation/ArtSources/ExpeditionMaps.manifest.json",
+      "received_path": "Evidence/ArtProvenance/ExpeditionMaps.manifest.json",
+      "sha256": "b728e1d091a7f73bf11082f774a839706abebe7bc3dfa552a28a1df00feb3e96"
+    }
+  ],
+  "verification": "All 18 runtime PNG byte lengths and SHA-256 rechecked against supplied inventory; no new authorship or rights certification."
+}

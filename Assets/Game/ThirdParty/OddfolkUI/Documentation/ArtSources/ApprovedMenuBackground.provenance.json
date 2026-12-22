@@ -1,0 +1,36 @@
+{
+  "asset": "ApprovedMenuBackground",
+  "date": "2026-10-14",
+  "generator": "built-in ImageGen",
+  "intent": "Separate production background for Main Menu lake/village composition, not the Settings forest background",
+  "reference": {
+    "path": "[original local path omitted]/01-lantern-main-menu.png",
+    "jpegInspected": "[original local path omitted]/01-lantern-main-menu.jpg",
+    "sha256": "4052e4bebcbb833299ff60dbaab9aa4de740a4a579ca064d8940eda6bb95bcb6"
+  },
+  "prompt": "Use case: precise-object-edit. Asset type: clean production BACKGROUND ART for this exact approved main-menu composition. Edit the provided game main-menu reference: remove ALL user interface and text, including the entire large left plum menu panel and copper border, its title, buttons, icons, emblem and separator, the little ODDFOLK UI text at top-left, and the keyboard instructions along the bottom. Inpaint only these removed UI areas with a seamless continuation of the illustrated landscape behind them. Preserve the existing landscape outside the UI as faithfully as possible: the HUGE warm glowing hand-painted lantern dominates the RIGHT side at exactly its current scale and placement, with its dark ring handle, orange copper roof, bright amber window and flame; keep the large nearby foreground rock and its golden edge, orange and ivory wildflowers, dark foreground leaves, upper-right tree trunk/branches, and two warm luminous scene-moths outside the removed panel. These scene moths are illustration, keep them; the butterfly emblem INSIDE the menu panel must disappear with the UI. The distant LAKE and little warmly lit VILLAGE visible around the center-left must naturally continue into the formerly covered LEFT area, with reflecting water, quiet wooded shore, small houses, dark cypresses/pines, receding violet hills and rich painterly lavender-to-orange SUNSET clouds. Keep the left background calmer and more distant so native menu UI can later sit there, but do not leave a flat blank rectangle or copy the Settings forest background: this is the Main Menu's lake-and-village composition. Full-bleed opaque landscape, same16:9 view and target1672x941. Preserve rich handmade gouache brush grain, intentional colored planes, atmospheric depth and the original art quality; do not turn this into a smooth generic painting or photoreal render. No new characters, symbols, title, letters, numbers, logo, border, frame, buttons, blank UI shapes, interface elements or text of any kind. Only the illustrated sunset lake/village and giant right-hand lantern scene, as a separate background texture.",
+  "generatedOriginal": "[original local path omitted]/exec-0527d603-3115-4faf-a3f1-c3360f25d23d.png",
+  "output": {
+    "path": "[original local path omitted]/ApprovedMenuBackground.png",
+    "size": [
+      1672,
+      941
+    ],
+    "mode": "RGB",
+    "sha256": "59c744c4888b5de19faf5d2c9c12158a04f73cf26781aacada5b140953fb832e",
+    "bytes": 2226151,
+    "preview": "ApprovedMenuBackground.preview.jpg",
+    "previewSettings": "prepare-context-image.py --max-edge0 --quality95, 4:4:4; PNG preserved"
+  },
+  "attempts": 1,
+  "visualInspection": {
+    "referenceAndResult": "Inspected separately as full-detail JPEGs",
+    "textOrUI": false,
+    "opaque": true,
+    "composition": "Huge glowing lantern on right, original foreground rock/flowers/dark leaves and upper-right branches, scene moths; lake and warmly lit village extend across center-left below violet-orange sunset.",
+    "qualityAssessment": "No material loss of painterly texture or compositional quality observed relative to the reference. Right-hand lantern, rock, flowers and atmosphere remain close. Previously occluded left landscape is generated continuation and therefore not a pixel-identical restoration of hidden content.",
+    "limits": "Native Main Menu overlay and scale/crop not checked by art worker. File name follows requested production name; it does not claim new user acceptance of this derived background."
+  },
+  "scope": "Selected generated PNG copied byte-for-byte. Python used only for deterministic JPEG preview and read-only metadata/hash, not art edits. No Unity source or scene changes at generation. Settings background unchanged.",
+  "deliveryPrivacyNote": "Absolute workstation paths are shortened to their original filenames. Original records are retained in the full delivery Review/Baseline/ArtSources. This does not verify rights or reconstruct missing provenance."
+}

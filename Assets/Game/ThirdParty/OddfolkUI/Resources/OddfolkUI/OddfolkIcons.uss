@@ -1,0 +1,35 @@
+.ui-icon { width: 20px; height: 20px; flex-shrink: 0; -unity-background-scale-mode: scale-to-fit; -unity-background-image-tint-color: var(--of-button-text); }
+.odd-root .button.has-icon { padding-left: var(--of-button-icon-content-inset); }
+.button.has-icon > .ui-icon { position: absolute; left: var(--of-button-icon-left); top: 50%; translate: 0 -50%; }
+.odd-root .button.icon-button { min-width: 44px; width: 44px; height: 44px; min-height: 44px; margin: 0; padding: 12px; font-size: 0; justify-content: center; align-items: center; }
+.button.primary > .ui-icon { -unity-background-image-tint-color: var(--of-on-accent); }
+.button.recovery-action > .ui-icon { -unity-background-image-tint-color: var(--of-on-recovery); }
+.button.selected-tab > .ui-icon { -unity-background-image-tint-color: var(--of-on-selected); }
+.button:disabled > .ui-icon { -unity-background-image-tint-color: var(--of-button-disabled-text); }
+.notice-icon { width: 24px; height: 24px; margin-top: 1px; background-image: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/Icons/circle-check.png"); -unity-background-image-tint-color: var(--of-notice-success); }
+.notice-warning > .notice-icon { background-image: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/Icons/triangle-alert.png"); -unity-background-image-tint-color: var(--of-notice-warning); }
+.notice-error > .notice-icon { background-image: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/Icons/octagon-x.png"); -unity-background-image-tint-color: var(--of-notice-error); }
+.notice-info > .notice-icon { background-image: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/Icons/info.png"); -unity-background-image-tint-color: var(--of-notice-info); }
+.semantic-success > .ui-icon { -unity-background-image-tint-color: var(--of-notice-success); }
+.semantic-warning > .ui-icon { -unity-background-image-tint-color: var(--of-notice-warning); }
+.semantic-error > .ui-icon { -unity-background-image-tint-color: var(--of-notice-error); }
+.icon-x { background-image: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/Icons/x.png"); }
+.icon-volume-2 { background-image: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/Icons/volume-2.png"); }
+.icon-monitor { background-image: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/Icons/monitor.png"); }
+.icon-accessibility { background-image: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/Icons/accessibility.png"); }
+.icon-play { background-image: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/Icons/play.png"); }
+.icon-back { rotate: 180deg; }
+.icon-rotate-ccw { background-image: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/Icons/rotate-ccw.png"); }
+.icon-circle-check { background-image: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/Icons/circle-check.png"); }
+.icon-triangle-alert { background-image: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/Icons/triangle-alert.png"); }
+.icon-octagon-x { background-image: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/Icons/octagon-x.png"); }
+.icon-info { background-image: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/Icons/info.png"); }
+.icon-sliders-horizontal { background-image: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/Icons/sliders-horizontal.png"); }
+.icon-music { background-image: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/Icons/music.png"); }
+.icon-sparkles { background-image: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/Icons/sparkles.png"); }
+.icon-map-pin { background-image: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/Icons/map-pin.png"); }
+.icon-pause { background-image: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/Icons/pause.png"); }
+.icon-leaf { background-image: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/Icons/leaf.png"); }
+.icon-check { background-image: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/Icons/check.png"); }
+.icon-sun { background-image: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/Icons/sun.png"); }
+.icon-moon { background-image: url("project://database/Assets/Game/ThirdParty/OddfolkUI/Resources/OddfolkUI/Icons/moon.png"); }

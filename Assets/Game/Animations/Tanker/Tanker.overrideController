@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Tanker
+  m_Controller: {fileID: 9100000, guid: 51eaf75f7e2ac0542ad29b57095daeaa, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 1215cfab27ba98b4ab1541a95aad1b3d, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: 0d16f34148630d846bf6877585315245, type: 3}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 5446ff1d2d036bf4699a0321766d2c97, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: f0be842f84d20414485f5a4811a5b9b1, type: 3}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: ed0dbf3fa8987fb4888a6102891753e6, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: f0be842f84d20414485f5a4811a5b9b1, type: 3}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: be938684aa36481409252f43c147b8bd, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: fa0bd00e76af0fb4d8da3a562b4fc12f, type: 3}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 65b51b1b2ee35914091d2bc7e352cdfe, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: 2400db48f3e3e85478f71123ceba65bb, type: 3}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 7780e5e1ea1ec6843a94a816efe8d9a5, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: 0d13556bce981a043b8e41b7b6ca0e3b, type: 3}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 6553c748f8012db48a5c00b973355c4c, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: 9689f9fee51c6cb42804a644080df7f1, type: 3}

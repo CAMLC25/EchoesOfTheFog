@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 185c4586b38455748920408c923dfcd6, type: 3}
+  m_Name: LineDividers
+  m_EditorClassIdentifier: OddfolkUI.Runtime::OddfolkUI.OddfolkAppearanceProfile
+  gameTitle: 
+  gameEmblem: {fileID: 0}
+  titleBackground: {fileID: 0}
+  settingsBackground: {fileID: 0}
+  hudBackground: {fileID: 0}
+  lantern:
+    accent: {r: 0.48, g: 0.83, b: 0.72, a: 1}
+    accentHover: {r: 0.66, g: 0.94, b: 0.82, a: 1}
+    onAccent: {r: 0.1, g: 0.2, b: 0.19, a: 1}
+    text: {r: 1, g: 0.9411765, b: 0.8666667, a: 1}
+    muted: {r: 0.8862745, g: 0.8235294, b: 0.9019608, a: 1}
+    focus: {r: 1, g: 0.9411765, b: 0.84705883, a: 1}
+    panel: {r: 0.14509805, g: 0.12156863, b: 0.1882353, a: 0.9}
+    frame: {r: 0.53333336, g: 0.84313726, b: 0.7411765, a: 1}
+    artworkTint: {r: 1, g: 1, b: 1, a: 1}
+    divider: {r: 0.53333336, g: 0.84313726, b: 0.7411765, a: 0.75}
+    overrideControlNeutrals: 0
+    idleControl: {r: 0.22745098, g: 0.1882353, b: 0.28235295, a: 1}
+    mutedTrack: {r: 0.22745098, g: 0.1882353, b: 0.28235295, a: 1}
+    disabledControl: {r: 0.22352941, g: 0.18431373, b: 0.27450982, a: 1}
+    disabledInk: {r: 0.7490196, g: 0.6901961, b: 0.8039216, a: 1}
+    controlPaper: {r: 1, g: 0.94509804, b: 0.8745098, a: 1}
+    thumbEdge: {r: 0.14901961, g: 0.11764706, b: 0.17254902, a: 1}
+    quietHover: {r: 0.43137255, g: 0.28627452, b: 0.2901961, a: 1}
+  mist:
+    accent: {r: 0.4627451, g: 0.3529412, b: 0.54509807, a: 1}
+    accentHover: {r: 0.48235294, g: 0.36862746, b: 0.5647059, a: 1}
+    onAccent: {r: 1, g: 0.9764706, b: 0.9529412, a: 1}
+    text: {r: 1, g: 0.9411765, b: 0.8666667, a: 1}
+    muted: {r: 0.8862745, g: 0.8235294, b: 0.9019608, a: 1}
+    focus: {r: 1, g: 0.9411765, b: 0.84705883, a: 1}
+    panel: {r: 0.7176471, g: 0.6784314, b: 0.7647059, a: 0.94}
+    frame: {r: 0.3, g: 0.46, b: 0.4, a: 0.9}
+    artworkTint: {r: 1, g: 1, b: 1, a: 1}
+    divider: {r: 0.3, g: 0.46, b: 0.4, a: 0.75}
+    overrideControlNeutrals: 0
+    idleControl: {r: 0.22745098, g: 0.1882353, b: 0.28235295, a: 1}
+    mutedTrack: {r: 0.22745098, g: 0.1882353, b: 0.28235295, a: 1}
+    disabledControl: {r: 0.22352941, g: 0.18431373, b: 0.27450982, a: 1}
+    disabledInk: {r: 0.7490196, g: 0.6901961, b: 0.8039216, a: 1}
+    controlPaper: {r: 1, g: 0.94509804, b: 0.8745098, a: 1}
+    thumbEdge: {r: 0.14901961, g: 0.11764706, b: 0.17254902, a: 1}
+    quietHover: {r: 0.43137255, g: 0.28627452, b: 0.2901961, a: 1}
+  dusk:
+    accent: {r: 0.76862746, g: 0.6862745, b: 0.89411765, a: 1}
+    accentHover: {r: 0.87058824, g: 0.79607844, b: 0.95686275, a: 1}
+    onAccent: {r: 0.14509805, g: 0.105882354, b: 0.19607843, a: 1}
+    text: {r: 1, g: 0.9411765, b: 0.8666667, a: 1}
+    muted: {r: 0.8862745, g: 0.8235294, b: 0.9019608, a: 1}
+    focus: {r: 1, g: 0.9411765, b: 0.84705883, a: 1}
+    panel: {r: 0.1254902, g: 0.09803922, b: 0.19215687, a: 0.9}
+    frame: {r: 0.78, g: 0.68, b: 0.91, a: 0.9}
+    artworkTint: {r: 1, g: 1, b: 1, a: 1}
+    divider: {r: 0.78, g: 0.68, b: 0.91, a: 0.75}
+    overrideControlNeutrals: 0
+    idleControl: {r: 0.22745098, g: 0.1882353, b: 0.28235295, a: 1}
+    mutedTrack: {r: 0.22745098, g: 0.1882353, b: 0.28235295, a: 1}
+    disabledControl: {r: 0.22352941, g: 0.18431373, b: 0.27450982, a: 1}
+    disabledInk: {r: 0.7490196, g: 0.6901961, b: 0.8039216, a: 1}
+    controlPaper: {r: 1, g: 0.94509804, b: 0.8745098, a: 1}
+    thumbEdge: {r: 0.14901961, g: 0.11764706, b: 0.17254902, a: 1}
+    quietHover: {r: 0.43137255, g: 0.28627452, b: 0.2901961, a: 1}
+  windowFrameStyle: 1
+  customWindowFrame: {fileID: 0}
+  customFrameSlice: {x: 0.14, y: 0.14}
+  customFrameCornerSize: 24
+  customFrameBodyInset: {x: 0.055, y: 0.055}
+  customFrameBodyRadius: 10
+  dividerStyle: 2
+  customDivider: {fileID: 0}
+  displayFont: {fileID: 0}
+  bodyFont: {fileID: 0}
+  strongFont: {fileID: 0}
+  soundPalette: {fileID: 0}
+  generatedStyle: {fileID: 7433441132597879392, guid: 3ca591eab19929c4cb0e00f3967dd3ff, type: 3}
+  generatedSignature: fb12eb1c1b755ec99ea91c27afc524c9d771730d176dd6018ae9a6571aa43077
+  generatedScopeClass: odd-profile-b90e71623b05ae8478931d4bc38e5a2c

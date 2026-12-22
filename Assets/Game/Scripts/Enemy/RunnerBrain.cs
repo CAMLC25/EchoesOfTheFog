@@ -14,6 +14,7 @@ namespace EchoesOfTheFog.Enemy
     public sealed class RunnerBrain : MonoBehaviour
     {
         [SerializeField] private RunnerTuning tuning;
+        [SerializeField] private string enemyType = "Runner";
         [SerializeField] private Health target;
         [SerializeField] private Transform[] patrolPoints = Array.Empty<Transform>();
         [SerializeField] private bool findPlayerOnStart = true;
@@ -53,7 +54,7 @@ namespace EchoesOfTheFog.Enemy
         private void Start()
         {
             if (tuning == null) { Debug.LogError("RunnerBrain needs RunnerTuning.", this); enabled = false; return; }
-            config = GameConfigLoader.LoadDefault()["Runner"];
+            config = GameConfigLoader.LoadDefault()[enemyType];
             health.ResetHealth(config.Health); previousHealth = config.Health;
             if (target == null && findPlayerOnStart)
             {
@@ -182,7 +183,7 @@ namespace EchoesOfTheFog.Enemy
                 if (InAttackRange() && perception.HasClearSight(target))
                 {
                     Vector3 direction = Vector3.ProjectOnPlane(target.transform.position - transform.position, Vector3.up);
-                    if (direction.sqrMagnitude < 0.001f || Vector3.Angle(transform.forward, direction) <= tuning.attackArc * 0.5f) target.TakeDamage(config.Damage);
+                    if (direction.sqrMagnitude < 0.001f || Vector3.Angle(transform.forward, direction) <= tuning.attackArc * 0.5f) target.TakeEnemyDamage(config.Damage);
                 }
             }
             if (Time.time >= attackEnd) { Sense(); if (visible) ChangeState(RunnerState.Chase); else if (hasMemory) BeginSearch(); else ReturnToPatrol(); }

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 2c3ceb4b6673595ca5ee06ffb58bd49f
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423478
+  packageName: "Oddfolk UI \u2014 Illustrated Menus for Unity UI Toolkit"
+  packageVersion: 1.1.0
+  assetPath: Assets/OddfolkUI/Documentation/ArtSources/ApprovedMenuBackground.provenance.json
+  uploadId: 1092022

@@ -15,6 +15,7 @@ namespace EchoesOfTheFog.Core
         // Subscribe after spawning; read CurrentHealth/MaxHealth for the initial UI state.
         public event Action<float, float> HealthChanged;
         public event Action Died;
+        public event Action EnemyHitSurvived;
 
         private void Awake() => ResetHealth(maxHealth);
 
@@ -27,6 +28,13 @@ namespace EchoesOfTheFog.Core
             bool died = IsDead;
             HealthChanged?.Invoke(CurrentHealth, maxHealth);
             if (died) Died?.Invoke();
+        }
+
+        internal void TakeEnemyDamage(float amount)
+        {
+            if (IsDead) return;
+            TakeDamage(amount);
+            if (!IsDead) EnemyHitSurvived?.Invoke();
         }
 
         public void Heal(float amount)

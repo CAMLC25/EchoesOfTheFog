@@ -16,7 +16,7 @@ namespace EchoesOfTheFog.Editor
     {
         public const string PlayerPath = "Assets/Game/Prefabs/Player/PlayerCapsule.prefab";
         private const string MapPath = "Assets/Game/Scenes/Tests/AssetValidation.unity";
-        private const string InputPath = "Assets/InputSystem_Actions.inputactions";
+        private const string InputPath = "Assets/Game/Data/InputSystem_Actions.inputactions";
         private const string DataPath = "Assets/Game/Data/Player";
 
         public static void Run()

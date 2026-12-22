@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 23cf589e8f14b91409b52f9213a66070
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423478
+  packageName: "Oddfolk UI \u2014 Illustrated Menus for Unity UI Toolkit"
+  packageVersion: 1.1.0
+  assetPath: Assets/OddfolkUI/Samples/WorldExamples/Profiles/Moss.asset
+  uploadId: 1092022

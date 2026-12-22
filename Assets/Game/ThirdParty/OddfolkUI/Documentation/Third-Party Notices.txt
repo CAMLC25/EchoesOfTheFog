@@ -1,0 +1,42 @@
+Oddfolk UI — Third-Party Notices
+
+Underdog Regular font
+File: ../Resources/OddfolkUI/Underdog-Regular.ttf
+Copyright (c) 2012, Sergey Steblina (sergey@steblina.com), Jovanny Lemonad (lemonad@jovanny.ru), with Reserved Font Name 'Underdog'
+License: SIL Open Font License, Version 1.1.
+The exact license and copyright notice are included at:
+../Resources/OddfolkUI/OFL-Underdog.txt
+
+Retain that exact notice with the font and generated font assets.
+The font license does not license the rest of Oddfolk UI.
+
+Project illustration, code and synthesized audio origins are recorded in LICENSES.md.
+Publisher: pav interaction. Support: pavinteraction.help@gmail.com.
+Support website: https://pav-interaction.hiddencastleomg.chatgpt.site/support/
+Unity Asset Store distribution is governed by its applicable Asset Store EULA.
+Fab is only a possible separate channel under its applicable storefront terms.
+This is an unpublished offline release draft; this notice creates no separate product EULA.
+
+Golos Text font
+Copyright 2019 The Golos Text Project Authors (https://github.com/googlefonts/golos-text)
+License: SIL Open Font License, Version 1.1.
+Exact license and copyright notice: ../Resources/OddfolkUI/OFL-GolosText.txt
+Official source: https://github.com/google/fonts/tree/c1eda9233c33ad7775b27efd794f931095cf6133/ofl/golostext
+Original: GolosText[wght].ttf, Version 2.004, wght 400–900.
+Source Git blob: 05ee5ecc570b97818e24e58693662cd8294fdfc9.
+Bundled runtime files: ../Resources/OddfolkUI/GolosText-Regular.ttf (400), ../Resources/OddfolkUI/GolosText-SemiBold.ttf (600).
+The runtime files are project-derived static instances generated with fontTools 4.61.1,
+not separately downloaded official static releases. No outlines or repertoire were manually edited.
+Original variable file, pinned metadata, hashes and derivation settings: FontSources/.
+The optional reproducible derivation script FontSources/instantiate_golos.py remains
+only in full development source and is excluded from the buyer-source candidate.
+No Reserved Font Name is declared in the bundled Golos notice.
+Keep that complete OFL notice with all font instances and their TextCore derivatives.
+The OFL does not license the rest of Oddfolk UI. Existing Underdog notice above remains applicable.
+
+Lucide fallback utility icons
+Source commit: dab294f313897bacaa968b725b3259fa37c17bd1.
+Source and preparation: ICON_SOURCES.md.
+License: ISC, with MIT notices for the listed Feather-derived icons.
+The complete, unmodified copyright and license notices are in LUCIDE_LICENSE.txt.
+Retain that notice when distributing the bundled icon resources.

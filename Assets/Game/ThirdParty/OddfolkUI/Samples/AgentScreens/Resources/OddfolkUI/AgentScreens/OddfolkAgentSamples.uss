@@ -1,0 +1,72 @@
+/* Screen layout only. Colors, controls, fonts, paint, focus and overlay scrollers remain shared. */
+.agent-sample { padding: var(--of-space-6); }
+.agent-sample > .component-scroll > .unity-scroll-view__content-and-vertical-scroll-container > .unity-scroll-view__content-viewport > .unity-scroll-view__content-container {
+    height: 100%; flex-grow: 1; flex-shrink: 1; justify-content: center;
+}
+.agent-sample .sample-window { width: 1120px; max-width: 100%; height: 100%; max-height: 860px; min-height: 0; flex-shrink: 1; margin-bottom: 0; padding: var(--of-window-padding); }
+.agent-sample .sample-hint { font-size: var(--of-small-size); margin-bottom: var(--of-space-3); }
+.agent-sample .sample-body, .agent-sample .sample-view { flex-grow: 1; flex-shrink: 1; min-height: 0; }
+.agent-sample .sample-scroll { flex-grow: 1; flex-shrink: 1; min-height: 48px; padding-top: 0; }
+.agent-sample .sample-scroll .unity-scroll-view__content-container { align-items: stretch; padding-top: 0; }
+.agent-sample .sample-columns { flex-direction: row; align-items: flex-start; }
+.agent-sample .sample-list { width: 34%; flex-shrink: 0; padding-right: var(--of-space-6); }
+.agent-sample .sample-details { flex-grow: 1; flex-basis: 0; min-width: 0; }
+.agent-sample .sample-row { width: 100%; white-space: normal; margin: 0 0 var(--of-space-3) 0; -unity-text-align: middle-left; }
+.agent-sample .sample-row.is-selected { background-color: var(--of-selected-face); color: var(--of-on-selected); border-color: var(--of-focus); }
+.agent-sample .sample-row.is-selected:disabled { background-color: var(--of-button-disabled); color: var(--of-button-disabled-text); border-color: transparent; }
+.agent-sample .sample-actions, .agent-sample .sample-choices { flex-direction: row; flex-wrap: wrap; flex-shrink: 0; }
+.agent-sample .sample-actions > .button { flex-grow: 0; max-width: 100%; margin: 0 var(--of-space-3) var(--of-space-2) 0; }
+.agent-sample .sample-actions > .toggle { margin-right: var(--of-space-4); flex-shrink: 1; }
+.agent-sample .sample-choices > .component-dropdown { flex-grow: 1; flex-basis: 0; min-width: 0; margin-right: var(--of-space-3); }
+.agent-sample .sample-appearance { flex-shrink: 0; margin: 0 0 var(--of-space-3) 0; }
+.agent-sample .sample-footer { flex-shrink: 0; margin-top: var(--of-space-3); }
+.agent-sample .sample-footer > .component-copy { min-height: 30px; margin-bottom: var(--of-space-2); }
+.agent-sample .sample-footer > .button { align-self: flex-start; }
+.agent-sample .sample-error { color: var(--of-text); border-left-width: 3px; border-left-color: var(--of-notice-error); padding-left: var(--of-space-2); }
+.agent-sample #sample-close { align-self: flex-start; margin-top: var(--of-space-2); }
+.agent-sample.sample-stacked .sample-columns { flex-direction: column; }
+.agent-sample.sample-stacked .sample-list { width: 100%; padding-right: 0; }
+.agent-sample.sample-stacked .sample-details { flex-basis: auto; flex-shrink: 0; width: 100%; }
+.agent-sample.sample-stacked .sample-window { padding: var(--of-space-6); }
+/* The notice stays an absolute top-right sibling; it never consumes the window's layout space. */
+.agent-sample .notice-default-host { right: var(--of-space-6); top: var(--of-space-6); }
+
+.agent-sample .sample-illustration { width: 100%; height: 140px; flex-shrink: 0; margin-bottom: var(--of-space-4); border-radius: var(--of-radius-surface); overflow: hidden; }
+
+.agent-sample .sample-quantity { align-self: center; margin: 0 var(--of-space-3) var(--of-space-2) 0; }
+.agent-sample .sample-modal-layer { position: absolute; left: 0; right: 0; top: 0; bottom: 0; align-items: center; justify-content: center; padding: var(--of-space-6); background-color: var(--of-layer-blocking-scrim); }
+.agent-sample .sample-modal { border-width: var(--of-sample-modal-border-width); border-color: var(--of-focus); width: 760px; max-width: 100%; height: 54%; max-height: 430px; min-height: 0; flex-shrink: 1; padding: var(--of-dialog-padding); }
+.agent-sample .sample-modal.sample-modal-stress { height: 86%; max-height: 700px; }
+.agent-sample .sample-modal .sample-scroll { min-height: 48px; }
+.agent-sample .sample-modal .sample-actions { flex-shrink: 0; margin-top: var(--of-space-3); }
+.agent-sample .sample-modal #abandon-status { flex-shrink: 0; min-height: 30px; margin-top: var(--of-space-3); }
+.agent-sample.sample-stacked .sample-modal { padding: var(--of-space-6); }
+.agent-sample .sample-body > .button { align-self: flex-start; margin-bottom: var(--of-space-3); }
+
+/* Mist keeps its shared pale paper; a stronger separate scrim and rim establish the foreground. */
+.agent-sample.sample-stacked .sample-modal { height: 66%; max-height: 580px; }
+.agent-sample.sample-stacked .sample-modal.sample-modal-stress { height: 86%; }
+
+/* R06: keep the story and the selected object above the first scroll break. Shared
+   typography, painter surfaces, palette and focus geometry remain authoritative. */
+.agent-sample .sample-item-heading { flex-direction: row; align-items: center; margin-bottom: var(--of-space-3); }
+.agent-sample .sample-item-art { width: 112px; height: 112px; margin-right: var(--of-space-4); margin-bottom: 0; }
+.agent-sample .sample-item-summary { flex-grow: 1; flex-shrink: 1; min-width: 0; }
+.agent-sample .sample-item-summary > .component-copy { margin-bottom: var(--of-space-2); }
+.agent-sample .sample-objective { border-left-width: 2px; border-left-color: var(--of-focus); padding-left: var(--of-space-3); margin-top: var(--of-space-3); }
+.agent-sample .sample-hint { margin-top: var(--of-space-2); }
+
+/* Expanded developer controls get their own bounded overlay reader. Reset the shared
+   settings-scroll zero basis: otherwise Yoga ignores height and collapses to 48px.
+   The 192px budget reserves space for story actions on the short wide viewport. */
+.agent-sample .sample-window > .heading { flex-shrink: 0; }
+.agent-sample .sample-appearance > .unity-foldout__content { flex-shrink: 0; min-width: 0; }
+.agent-sample .sample-appearance-reader { height: 192px; max-height: 240px; flex-basis: auto; flex-grow: 0; flex-shrink: 0; min-width: 0; width: 100%; }
+.agent-sample .sample-appearance-reader > .unity-scroll-view__content-and-vertical-scroll-container { min-width: 0; min-height: 0; }
+.agent-sample .sample-appearance-reader > .unity-scroll-view__content-and-vertical-scroll-container > .unity-scroll-view__content-viewport { min-width: 0; min-height: 0; }
+.agent-sample .sample-appearance-reader > .unity-scroll-view__content-and-vertical-scroll-container > .unity-scroll-view__content-viewport > .unity-scroll-view__content-container { width: 100%; min-width: 0; align-items: stretch; }
+.agent-sample .sample-appearance-actions > .toggle { flex-basis: 220px; min-width: 220px; flex-grow: 1; flex-shrink: 0; }
+.agent-sample.sample-stacked .sample-appearance .sample-choices { flex-direction: column; flex-wrap: nowrap; min-width: 0; }
+.agent-sample.sample-stacked .sample-appearance .sample-choices > .component-dropdown { flex-basis: auto; flex-grow: 0; flex-shrink: 0; width: 100%; margin-left: 0; margin-right: 0; }
+.agent-sample.sample-stacked .sample-appearance-actions { flex-direction: column; flex-wrap: nowrap; min-width: 0; }
+.agent-sample.sample-stacked .sample-appearance-actions > .toggle { flex-basis: auto; min-width: 0; width: 100%; margin-left: 0; margin-right: 0; }

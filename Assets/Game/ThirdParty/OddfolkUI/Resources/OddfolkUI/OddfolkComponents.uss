@@ -1,0 +1,201 @@
+/* Native component layout and material. Color roles are shared with every Oddfolk surface. */
+.component-root { padding: var(--of-space-6); min-width: 0; min-height: 0; }
+.component-scroll { flex-grow: 1; flex-shrink: 1; height: auto; min-height: 0; }
+/* The standalone root already reserves the viewport inset; do not add the settings form's nested top padding. */
+.component-scroll .unity-scroll-view__content-container { align-items: center; padding-top: 0; }
+.component-panel { width: 780px; max-width: 100%; max-height: initial; margin-bottom: var(--of-space-6); flex-shrink: 0; }
+.component-copy { font-size: var(--of-body-size); color: var(--of-text); white-space: normal; margin-bottom: var(--of-space-3); }
+.component-comparison-column { flex-basis: 0; flex-grow: 1; flex-shrink: 1; min-width: 0; min-height: 0; height: 100%; padding: var(--of-space-2); }
+.component-comparison-column .component-panel { width: 100%; padding: var(--of-space-6); }
+
+.component-text-field, .component-dropdown { margin-top: var(--of-space-2); margin-bottom: var(--of-space-4); flex-direction: column; }
+.component-text-field > .unity-base-field__label, .component-dropdown > .unity-base-field__label {
+    font-size: var(--of-body-size); color: var(--of-text); white-space: normal; margin-bottom: var(--of-space-2);
+}
+.component-text-field > .unity-base-field__input, .component-dropdown > .unity-base-field__input {
+    min-height: 48px; padding: var(--of-space-2) var(--of-space-3); background-color: var(--of-button-face); color: var(--of-button-text);
+    border-width: 1.5px; border-color: var(--of-material-edge); border-radius: var(--of-radius-control); font-size: var(--of-body-size);
+}
+.component-text-field:hover > .unity-base-field__input, .component-dropdown:hover > .unity-base-field__input {
+    background-color: var(--of-button-hover);
+}
+.component-text-field.component-focused > .unity-base-field__input,
+.odd-keyboard-navigation .component-dropdown.component-focused > .unity-base-field__input,
+.component-dropdown:active > .unity-base-field__input { border-color: var(--of-focus); background-color: var(--of-button-hover); }
+.component-text-field:disabled > .unity-base-field__input, .component-dropdown:disabled > .unity-base-field__input {
+    background-color: var(--of-button-disabled); color: var(--of-button-disabled-text); border-color: var(--of-material-edge);
+}
+.component-text-field:disabled > .unity-base-field__label, .component-dropdown:disabled > .unity-base-field__label {
+    color: var(--of-button-disabled-text);
+}
+.component-text-field > .unity-base-field__input { justify-content: center; }
+.component-text-field .unity-text-element { color: var(--of-button-text); -unity-text-align: middle-left; }
+.component-text-field:disabled .unity-text-element { color: var(--of-button-disabled-text); }
+.component-dropdown > .unity-base-field__input { flex-direction: row; align-items: center; }
+.component-dropdown .unity-base-popup-field__text { flex-grow: 1; flex-shrink: 1; white-space: normal; color: var(--of-button-text); -unity-text-align: middle-left; }
+.component-dropdown .unity-base-popup-field__arrow {
+    width: 10px; height: 10px; margin-left: var(--of-space-3); margin-right: var(--of-space-1); margin-bottom: var(--of-space-1); flex-shrink: 0;
+    border-right-width: 2px; border-bottom-width: 2px; border-color: var(--of-button-text); rotate: 45deg;
+}
+.component-dropdown:disabled .unity-base-popup-field__text { color: var(--of-button-disabled-text); }
+.component-dropdown:disabled .unity-base-popup-field__arrow { border-color: var(--of-button-disabled-text); }
+
+/* Unity owns this popup and all of its pointer/keyboard behavior. Its full-panel overlay
+   remains transparent; only the menu receives an opaque, readable material surface. */
+.component-popup.odd-root {
+    position: absolute; flex-grow: 0; background-color: transparent; padding: 0;
+    color: var(--of-button-text); --of-focus: var(--of-hud-focus);
+}
+.component-popup .unity-base-dropdown__container-outer {
+    position: absolute; flex-shrink: 1; background-color: var(--of-surface-popup); color: var(--of-button-text);
+    border-width: 2px; border-color: var(--of-material-edge); border-radius: var(--of-radius-surface); overflow: hidden; padding: var(--of-space-1);
+}
+.component-popup .unity-base-dropdown__container-inner { flex-grow: 1; flex-shrink: 1; min-height: 0; }
+.component-popup .unity-scroll-view__content-and-vertical-scroll-container { flex-direction: row; flex-grow: 1; flex-shrink: 1; }
+.component-popup .unity-scroll-view__content-viewport { flex-grow: 1; flex-shrink: 1; min-width: 0; overflow: hidden; }
+.component-popup .unity-scroll-view__content-container { flex-shrink: 0; }
+.component-popup .unity-base-dropdown__item {
+    min-height: 48px; flex-shrink: 0; justify-content: center; padding: var(--of-space-2) var(--of-space-3);
+    border-width: 2px; border-color: transparent; border-radius: var(--of-radius-control); background-color: var(--of-surface-popup);
+}
+.component-popup .unity-base-dropdown__item-content { flex-direction: row; align-items: center; }
+.component-popup .unity-base-dropdown__label { font-size: var(--of-body-size); color: var(--of-button-text); white-space: normal; flex-shrink: 1; }
+.component-popup .unity-base-dropdown__item:checked { background-color: var(--of-selected-face); }
+.component-popup .unity-base-dropdown__item:checked .unity-base-dropdown__label { color: var(--of-on-selected); }
+.component-popup .unity-base-dropdown__item:hover { background-color: var(--of-popup-hover); border-color: var(--of-focus); }
+.component-popup .unity-base-dropdown__item:hover .unity-base-dropdown__label { color: var(--of-button-text); }
+.component-popup .unity-base-dropdown__checkmark {
+    width: 8px; height: 14px; margin-left: var(--of-space-1); margin-right: var(--of-space-3); margin-bottom: var(--of-space-1); flex-shrink: 0;
+    border-right-width: 2px; border-bottom-width: 2px; border-color: transparent; rotate: 45deg;
+}
+.component-popup .unity-base-dropdown__item:checked .unity-base-dropdown__checkmark { border-color: var(--of-on-selected); }
+.component-popup .unity-base-dropdown__item:checked:hover .unity-base-dropdown__checkmark { border-color: var(--of-button-text); }
+.component-popup .unity-base-dropdown__item:disabled { background-color: var(--of-button-disabled); border-color: transparent; }
+.component-popup .unity-base-dropdown__item:disabled .unity-base-dropdown__label { color: var(--of-button-disabled-text); }
+.component-popup .unity-scroller--vertical { margin-left: var(--of-space-1); }
+.component-popup .unity-scroller--vertical .unity-scroller__slider { flex-grow: 1; }
+.component-popup .unity-scroller--vertical .unity-base-field__input { flex-grow: 1; }
+.component-popup .unity-scroller--vertical .unity-base-slider__drag-container { flex-grow: 1; }
+
+/* Three flexible sibling scopes share the wide viewport. On narrow or large-text
+   viewports an explicit selector shows one retained scope, without horizontal clipping. */
+.component-comparison-root { min-width: 0; min-height: 0; padding: var(--of-space-2); }
+.component-comparison-toolbar { display: none; flex-direction: row; flex-grow: 0; flex-shrink: 0; padding: var(--of-space-2); }
+.component-comparison-tab { flex-grow: 1; flex-basis: 0; min-width: 0; margin: 0 var(--of-space-1); padding: var(--of-button-compact-padding-y) var(--of-button-compact-padding-x); }
+.component-comparison-single .component-comparison-toolbar { display: flex; }
+.component-comparison-inactive { display: none; }
+.component-comparison-scroll { min-width: 0; min-height: 0; flex-grow: 1; flex-shrink: 1; }
+.component-comparison-scroll > .unity-scroll-view__content-and-vertical-scroll-container { flex-direction: row; flex-grow: 1; flex-shrink: 1; min-height: 0; }
+.component-comparison-scroll > .unity-scroll-view__content-and-vertical-scroll-container > .unity-scroll-view__content-viewport { flex-grow: 1; flex-shrink: 1; min-width: 0; min-height: 0; overflow: hidden; }
+.component-comparison-scroll > .unity-scroll-view__content-and-vertical-scroll-container > .unity-scroll-view__content-viewport > .unity-scroll-view__content-container { flex-direction: row; flex-grow: 1; flex-shrink: 1; min-width: 0; min-height: 0; height: 100%; }
+.component-comparison-scroll > .unity-scroller--horizontal,
+.component-comparison-scroll > .unity-scroll-view__content-and-vertical-scroll-container > .unity-scroller--vertical { display: none; }
+
+/* A small live specimen makes the workbench values visible without adding another screen. */
+.component-workbench .component-panel { width: 960px; padding: var(--of-space-6); }
+.component-gallery { width: 1200px; max-width: 100%; flex-direction: row; align-items: flex-start; margin: var(--of-space-4) 0 var(--of-space-8) 0; flex-shrink: 0; }
+.component-workbench .component-gallery-panel { width: auto; flex-grow: 1; flex-basis: 0; min-width: 0; margin: 0; padding: var(--of-window-padding); }
+.component-gallery-notices { width: 360px; max-width: 34%; margin-left: var(--of-space-6); flex-shrink: 0; }
+.component-gallery-notices > .notice-card { width: 100%; max-width: 100%; margin: 0 0 var(--of-action-gap) 0; }
+.component-gallery-page { min-height: 232px; flex-shrink: 0; padding: var(--of-space-2) 0 var(--of-space-2) 0; }
+.component-gallery-actions, .component-gallery-fields { flex-direction: row; }
+.component-gallery-actions { flex-wrap: wrap; }
+.component-gallery-actions > .button { flex-grow: 0; margin-right: var(--of-action-gap); }
+.component-gallery-half { flex-grow: 1; flex-basis: 0; min-width: 0; margin-right: var(--of-space-6); margin-bottom: var(--of-space-4); }
+.component-gallery-fields-last > .component-gallery-half { margin-bottom: var(--of-space-2); }
+.component-gallery-panel .component-group-title { font-size: var(--of-context-size); margin-bottom: var(--of-space-3); }
+.component-gallery-half .toggle { margin-top: 0; margin-bottom: var(--of-space-2); }
+.component-gallery-volume { flex-direction: row; align-items: center; }
+.component-gallery-volume > .ui-icon { margin-right: var(--of-icon-label-gap); }
+.component-gallery-volume > .slider { flex-grow: 1; flex-basis: 0; min-width: 0; margin-bottom: 0; }
+.component-gallery-examples { flex-direction: row; flex-wrap: wrap; }
+.component-gallery-examples > .button { flex-grow: 1; flex-basis: 0; margin: 0 var(--of-space-2) var(--of-space-2) 0; }
+.component-workbench-stacked .component-gallery { flex-direction: column; }
+.component-workbench-stacked .component-gallery-panel { width: 100%; flex-basis: auto; }
+.component-workbench-stacked .component-gallery-notices { width: 100%; max-width: 100%; margin: var(--of-space-6) 0 0 0; }
+.component-workbench-stacked .component-gallery-fields { flex-direction: column; }
+.component-workbench-stacked .component-gallery-half { flex-basis: auto; flex-grow: 0; flex-shrink: 0; margin-right: 0; }
+.component-workbench-stacked .component-gallery-page { min-height: 0; }
+.component-appearance-choices, .component-appearance-toggles { flex-direction: row; }
+.component-appearance-choices > .choice-group { flex-grow: 1; flex-basis: 0; min-width: 0; margin-right: var(--of-space-4); margin-bottom: var(--of-space-2); }
+.component-appearance-toggles > .toggle { flex-grow: 1; flex-basis: 0; min-width: 0; margin-right: var(--of-space-4); margin-bottom: var(--of-space-2); }
+.component-appearance > .button { align-self: flex-start; }
+.component-preview-layout { flex-direction: row-reverse; align-items: flex-start; }
+.component-preview-fields { flex-grow: 1; flex-basis: 0; min-width: 0; }
+.component-marker-specimen { width: 290px; flex-shrink: 0; margin-left: var(--of-space-6); border-width: 1px; border-color: var(--of-material-edge); border-radius: var(--of-radius-surface); overflow: hidden; background-color: var(--of-surface-panel); }
+.component-marker-scene {
+    height: var(--of-marker-scene-height);
+    flex-shrink: 0;
+    background-color: var(--of-surface-base);
+}
+.component-marker-art, .component-marker-shade, .component-marker-anchor { position: absolute; left: 0; right: 0; top: 0; bottom: 0; }
+.component-marker-anchor { align-items: center; justify-content: center; }
+.component-marker-glyph { width: 54px; height: 62px; color: var(--of-accent); }
+.component-marker-caption { padding: var(--of-space-4); }
+.component-marker-caption .notice-title { font-size: var(--of-body-size); color: var(--of-text); margin-bottom: var(--of-space-2); }
+.component-specimen-detail, .component-progress-caption { font-size: var(--of-small-size); color: var(--of-muted); margin-bottom: var(--of-space-1); }
+.component-waypoints { flex-direction: row; margin-top: var(--of-space-2); margin-bottom: var(--of-space-3); }
+.component-waypoint { width: 28px; height: 28px; margin-right: var(--of-space-2); border-width: 1px; border-color: var(--of-material-edge); border-radius: 14px; color: var(--of-muted); font-size: var(--of-small-size); -unity-text-align: middle-center; }
+.component-waypoint-active { background-color: var(--of-selected-face); color: var(--of-on-selected); }
+.component-marker-caption .progress, .component-comparison-column .progress { margin-top: 0; }
+.component-workbench-stacked .component-appearance-choices, .component-workbench-stacked .component-appearance-toggles { flex-direction: column; }
+.component-workbench-stacked .component-appearance-choices > .choice-group, .component-workbench-stacked .component-appearance-toggles > .toggle { flex-basis: auto; flex-grow: 0; margin-right: 0; }
+.component-workbench-stacked .component-preview-layout { flex-direction: column; align-items: stretch; }
+.component-workbench-stacked .component-preview-fields { flex-basis: auto; flex-grow: 0; }
+.component-workbench-stacked .component-marker-specimen { width: 100%; max-width: 560px; align-self: center; margin-left: 0; margin-bottom: var(--of-space-4); }
+.component-marker-art, .component-marker-shade { display: var(--of-decorative-display); }
+
+/* Native range readouts stay non-editable and out of the focus order. */
+.component-range-header { flex-direction: row; align-items: flex-start; margin-bottom: var(--of-space-2); }
+.component-root .component-range-header > .unity-base-field__label { flex-grow: 1; flex-shrink: 1; flex-basis: 0; min-width: 0; min-height: 32px; margin: 0 var(--of-space-2) 0 0; font-size: var(--of-body-size); color: var(--of-text); white-space: normal; -unity-text-align: middle-left; }
+.component-root .component-range-readout { flex-grow: 0; flex-shrink: 0; width: auto; min-width: 80px; height: 32px; margin: 0; padding: 0; }
+.component-root .component-range-readout > .unity-base-field__input { padding: 0; min-width: 0; min-height: 0; border-width: 0; background-color: transparent; justify-content: center; }
+.component-root .component-range-readout .unity-text-element { color: var(--of-muted); font-size: var(--of-body-size); -unity-text-align: middle-right; }
+.component-root .slider:disabled .component-range-header > .unity-base-field__label,
+.component-root .toggle:disabled > .unity-toggle__label,
+.component-root .choice-group:disabled > .unity-base-field__label,
+.component-root .choice-group:disabled .unity-radio-button__text,
+.component-root .slider:disabled .component-range-readout .unity-text-element { color: var(--of-button-disabled-text); }
+
+/* One shared instruction; local palette chips describe the surfaces being compared. */
+.component-comparison-help { font-size: var(--of-small-size); color: var(--of-muted); white-space: normal; margin: var(--of-space-1) var(--of-space-2); flex-shrink: 0; }
+.component-palette-heading { flex-direction: row; align-items: center; margin-bottom: var(--of-space-3); }
+.component-palette-heading > .heading { flex-grow: 1; min-width: 0; margin-bottom: 0; }
+.component-palette-swatches { flex-direction: row; flex-shrink: 0; margin-left: var(--of-space-2); }
+.component-palette-swatch { width: 16px; height: 16px; margin-left: var(--of-space-1); border-radius: 8px; border-width: 1px; border-color: var(--of-material-edge); }
+.component-swatch-base { background-color: var(--of-surface-base); }
+.component-swatch-raised { background-color: var(--of-surface-raised); }
+.component-swatch-accent { background-color: var(--of-accent); }
+
+/* A disclosure is not a binary switch. Keep Unity's native foldout behavior and draw a small chevron. */
+.odd-foldout { min-width: 0; flex-shrink: 0; margin: 0 0 var(--of-space-3) 0; }
+.odd-foldout > .unity-foldout__toggle {
+    min-height: 44px; margin: 0; padding: var(--of-space-2) var(--of-space-3);
+    background-color: transparent; border-width: 1px; border-color: var(--of-material-edge);
+    border-radius: var(--of-radius-control); color: var(--of-text); font-size: var(--of-body-size);
+}
+.odd-foldout > .unity-foldout__toggle > .unity-toggle__input {
+    flex-direction: row; align-items: center; flex-grow: 1; flex-shrink: 1; min-width: 0;
+    margin: 0; padding: 0; background-color: transparent; border-width: 0;
+}
+.odd-foldout > .unity-foldout__toggle > .unity-toggle__input > .unity-toggle__checkmark {
+    display: flex; width: 9px; height: 9px; flex-shrink: 0; margin: 0 var(--of-space-4) 0 var(--of-space-1);
+    background-image: none; background-color: transparent; border-width: 0;
+    border-right-width: 2px; border-bottom-width: 2px; border-color: var(--of-text); border-radius: 0; rotate: -45deg;
+}
+.odd-foldout > .unity-foldout__toggle:checked .unity-toggle__checkmark { rotate: 45deg; }
+.odd-foldout > .unity-foldout__toggle .unity-toggle__text,
+.odd-foldout > .unity-foldout__toggle .unity-toggle__label {
+    flex-grow: 1; flex-shrink: 1; min-width: 0; margin: 0; white-space: normal;
+    font-size: var(--of-body-size); color: var(--of-text); -unity-text-align: middle-left;
+}
+.odd-foldout > .unity-foldout__toggle:hover { background-color: var(--of-button-hover); }
+.odd-foldout > .unity-foldout__toggle:active { background-color: var(--of-button-face); border-color: var(--of-focus); }
+.odd-keyboard-navigation .odd-foldout > .unity-foldout__toggle:focus { border-color: var(--of-focus); }
+.odd-foldout > .unity-foldout__toggle:disabled { background-color: var(--of-button-disabled); }
+.odd-foldout > .unity-foldout__toggle:disabled .unity-toggle__text,
+.odd-foldout > .unity-foldout__toggle:disabled .unity-toggle__label { color: var(--of-button-disabled-text); }
+.odd-foldout > .unity-foldout__toggle:disabled .unity-toggle__checkmark { border-color: var(--of-button-disabled-text); }
+.odd-foldout > .unity-foldout__content { margin-left: 0; padding-top: var(--of-space-2); }
+.component-appearance-actions { flex-direction: row; flex-wrap: wrap; }
+.component-appearance-actions > .button { flex-grow: 0; margin: 0 var(--of-space-3) var(--of-space-2) 0; }

@@ -26,6 +26,22 @@ namespace EchoesOfTheFog.Editor
         private static Material ground, wood, metal, sign;
         private static VillageRoute route;
         private static System.Random random;
+
+        public static void ApplyEntranceSpawn()
+        {
+            ProjectBackups.PreserveAsset(GameScenes.Village, "BeforeVillageEntranceSpawn");
+            var scene = EditorSceneManager.OpenScene(GameScenes.Village);
+            var village = UnityEngine.Object.FindFirstObjectByType<VillageRoute>();
+            var arch = GameObject.Find("Blackwood Village Environment").transform.Find("Struct_Fence1_Gate_A");
+            var point = arch.position + Vector3.forward * 4f;
+            int mask = ~LayerMask.GetMask("Player", "Enemy", "Interactable");
+            if (!Physics.Raycast(point + Vector3.up * 3f, Vector3.down, out var floor, 6f, mask, QueryTriggerInteraction.Ignore))
+                throw new InvalidOperationException("Missing road surface inside the village gate.");
+            village.player.transform.SetPositionAndRotation(floor.point + Vector3.up * .05f, Quaternion.identity);
+            PrefabUtility.RecordPrefabInstancePropertyModifications(village.player.transform);
+            EditorSceneManager.SaveScene(scene);
+        }
+
         public static void Build()
         {
             if (!Application.isBatchMode) throw new InvalidOperationException("Use batch mode with Unity closed.");
@@ -41,7 +57,7 @@ namespace EchoesOfTheFog.Editor
             route = new GameObject("Village route - generator to clinic").AddComponent<VillageRoute>();
             Bridge(); Generator(); Clinic();
             var player = (GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Game/Prefabs/Player/PlayerCapsule.prefab"));
-            player.transform.SetPositionAndRotation(new Vector3(0, .05f, -15), Quaternion.identity); route.player = player.GetComponent<PlayerInputReader>();
+            player.transform.SetPositionAndRotation(new Vector3(0, .05f, -5), Quaternion.identity); route.player = player.GetComponent<PlayerInputReader>();
             var camera = new GameObject("Main Camera", typeof(Camera), typeof(AudioListener), typeof(CinemachineBrain)); camera.tag = "MainCamera";
             camera.GetComponent<Camera>().nearClipPlane = .1f; camera.GetComponent<Camera>().farClipPlane = 220; camera.GetComponent<Camera>().fieldOfView = 58;
             camera.transform.position = new Vector3(.4f, 2, -18.5f); camera.transform.LookAt(player.transform.position + Vector3.up * 1.3f);
@@ -64,7 +80,7 @@ namespace EchoesOfTheFog.Editor
         { var renderers = go.GetComponentsInChildren<Renderer>(); var result = renderers[0].bounds; foreach (var renderer in renderers) result.Encapsulate(renderer.bounds); return result; }
         private static GameObject Place(string path, Vector3 position, float yaw, float scale, Transform parent = null)
         {
-            var prefab = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Flooded_Grounds/Prefabs/" + path + ".prefab");
+            var prefab = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Game/ThirdParty/Flooded_Grounds/Prefabs/" + path + ".prefab");
             if (prefab == null) throw new InvalidOperationException("Missing prefab " + path);
             var item = (GameObject)PrefabUtility.InstantiatePrefab(prefab, parent == null ? environment : parent);
             item.transform.SetPositionAndRotation(Vector3.zero, Quaternion.Euler(0, yaw, 0)); item.transform.localScale = Vector3.one * scale;
@@ -152,7 +168,7 @@ namespace EchoesOfTheFog.Editor
             var button = Box("Power switch - F", new Vector3(-17.9f, 1.15f, 24.35f), new Vector3(.35f, .25f, .15f), sign, group);
             button.layer = LayerMask.NameToLayer("Interactable"); button.GetComponent<BoxCollider>().isTrigger = true;
             button.AddComponent<VillagePowerSwitch>().route = route; route.generatorTarget = button.transform;
-            Sign("NGUỒN ĐIỆN CẦU", new Vector3(-18, 2.1f, 25), 0, 1.4f);
+            Sign("MÁY PHÁT ĐIỆN", new Vector3(-18, 2.1f, 25), 0, 1.4f);
             Lamp(new Vector3(-17, 2.5f, 24), new Color(1, .74f, .35f), true);
             var marker = new GameObject("Future Tanker encounter area"); marker.transform.SetParent(environment); marker.transform.position = new Vector3(-10, 0, 29);
         }
@@ -186,7 +202,7 @@ namespace EchoesOfTheFog.Editor
                 if (z > 35 && z < 45) continue;
                 string path = "Assets/Game/Prefabs/Environment/Tree/" + trees[i % 3] + ".prefab";
                 var prefab = AssetDatabase.LoadAssetAtPath<GameObject>(path);
-                if (prefab == null) prefab = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Flooded_Grounds/Prefabs/Nature/Trees/" + trees[i % 3] + ".prefab");
+                if (prefab == null) prefab = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Game/ThirdParty/Flooded_Grounds/Prefabs/Nature/Trees/" + trees[i % 3] + ".prefab");
                 if (prefab == null) throw new InvalidOperationException("Missing tree " + path);
                 var tree = (GameObject)PrefabUtility.InstantiatePrefab(prefab, environment); tree.transform.SetPositionAndRotation(Vector3.zero, Quaternion.Euler(0, i * 71, 0));
                 foreach (var renderer in tree.GetComponentsInChildren<Renderer>())

@@ -1,0 +1,205 @@
+/* Native expedition layouts share the painted window, button, type and theme tokens. */
+.expedition-root {
+    padding: var(--of-space-3) var(--of-space-8);
+    background-color: var(--of-deep);
+    --of-text: var(--of-hud-text);
+    --of-muted: var(--of-hud-muted);
+    --of-focus: var(--of-hud-focus);
+    --of-expedition-reading: var(--of-hud-surface);
+    --of-expedition-frame-width: 1120px;
+    --of-expedition-frame-height: 760px;
+    --of-expedition-column-gap: 32px;
+    --of-expedition-slot-gap: 16px;
+    --of-expedition-slot-art-size: 80px;
+    --of-expedition-detail-art-size: 160px;
+    --of-expedition-detail-width: 320px;
+    --of-expedition-portrait-width: 280px;
+    --of-expedition-portrait-height: 380px;
+    --of-expedition-marker-size: 56px;
+    --of-expedition-marker-caption-width: 176px;
+    --of-expedition-nav-ink: var(--of-button-text);
+}
+.expedition-backdrop { position: absolute; top: 0; right: 0; bottom: 0; left: 0; opacity: var(--of-expedition-backdrop-opacity); }
+.expedition-scroll { flex-grow: 1; flex-shrink: 1; height: auto; min-height: 0; }
+.odd-root .expedition-scroll .unity-scroll-view__content-container { align-items: center; padding-top: var(--of-space-2); padding-bottom: var(--of-space-4); }
+.expedition-preview.expedition-reading-zone { width: var(--of-expedition-frame-width); max-width: 100%; margin-bottom: var(--of-space-2); padding: 0; flex-shrink: 0; background-color: transparent; }
+.expedition-preview > .expedition-preview-toggle { align-self: flex-start; margin: 0; --of-subtle-button-face: var(--of-surface-raised); --of-subtle-button-hover: var(--of-surface-popup); }
+.expedition-preview-controls { margin-top: var(--of-space-3); background-color: var(--of-expedition-reading); padding: var(--of-card-padding); border-radius: var(--of-radius-surface); }
+.expedition-game-frame { width: var(--of-expedition-frame-width); max-width: 100%; flex-shrink: 0; }
+.expedition-preview-row { flex-direction: row; flex-wrap: wrap; }
+.expedition-preview-world { flex-grow: 3; flex-basis: 540px; min-width: 0; }
+.expedition-preview-language { flex-grow: 1; flex-basis: 230px; min-width: 0; }
+.expedition-presentation-options { margin-top: var(--of-space-2); }
+.expedition-preview .button { min-height: var(--of-button-compact-height); font-size: var(--of-button-compact-label-size); padding: var(--of-button-compact-padding-y) var(--of-button-compact-padding-x); }
+.expedition-preview .expedition-small { margin-bottom: var(--of-space-2); }
+.expedition-root .expedition-panel { border-width: 0; background-color: transparent; width: 100%; height: 100%; max-width: 100%; max-height: 100%; padding: var(--of-space-8) var(--of-window-padding); flex-shrink: 0; }
+.expedition-page-scroll { flex-grow: 1; flex-shrink: 1; flex-basis: 0; min-height: 64px; }
+.odd-root .expedition-page-scroll .unity-scroll-view__content-container { align-items: stretch; padding: var(--of-space-1) var(--of-space-5) var(--of-space-2) var(--of-space-1); }
+.expedition-page-scroll .unity-scroller--vertical:disabled { opacity: 0; }
+.expedition-root .expedition-panel, .expedition-root .expedition-preview { --of-text: var(--of-hud-text); --of-muted: var(--of-hud-muted); --of-focus: var(--of-hud-focus); color: var(--of-text); }
+.expedition-reading-zone { background-color: var(--of-expedition-reading); padding: var(--of-card-padding); }
+.expedition-window-chrome { flex-direction: row; flex-shrink: 0; align-items: center; margin-bottom: var(--of-space-4); }
+.expedition-window-emblem { margin-right: var(--of-space-6); }
+.expedition-window-heading { flex-grow: 1; flex-basis: 240px; min-width: 0; margin-right: var(--of-space-6); }
+.expedition-window-heading .expedition-title { margin-bottom: 0; }
+.expedition-window-heading .expedition-small { margin-bottom: var(--of-space-1); }
+.expedition-root .expedition-window-close { width: var(--of-button-height); min-width: var(--of-button-height); height: var(--of-button-height); min-height: var(--of-button-height); padding: 0; margin: 0; flex-shrink: 0; align-items: center; justify-content: center; }
+.expedition-header-divider { margin: var(--of-space-1) 0 var(--of-space-2) 0; }
+.expedition-detail-divider, .expedition-dialogue-divider { margin: var(--of-space-1) 0 var(--of-space-3) 0; }
+.expedition-summary { flex-grow: 1; flex-shrink: 1; flex-basis: 440px; min-width: 0; margin-right: var(--of-space-6); }
+.expedition-summary > .expedition-copy { margin-bottom: var(--of-space-1); }
+.expedition-summary > .progress { width: 100%; height: 6px; min-height: 6px; margin-top: 0; margin-bottom: var(--of-space-1); }
+.expedition-summary-meta { flex-direction: row; flex-wrap: wrap; }
+.expedition-summary-meta > .expedition-small { margin-right: var(--of-space-6); margin-bottom: 0; }
+.expedition-row { flex-direction: row; flex-wrap: wrap; align-items: stretch; }
+.expedition-row > .button { flex-grow: 1; flex-basis: 160px; margin-right: var(--of-space-2); }
+.expedition-preview-language .expedition-row > .button { flex-basis: 80px; }
+
+/* Each navigation target uses the same material and spacing contract as other buttons. */
+.expedition-hud-navigation { flex-direction: row; flex-wrap: nowrap; flex-shrink: 0; align-items: stretch; align-self: stretch; min-width: 0; margin-bottom: 0; }
+.expedition-hud-action { flex-direction: row; flex-basis: 0; flex-grow: 1; flex-shrink: 1; min-width: 0; margin: 0 var(--of-action-gap) 0 0; align-items: center; justify-content: center; }
+.expedition-hud-action-last { margin-right: 0; }
+.expedition-hud-action.is-current { --of-expedition-nav-ink: var(--of-on-selected); }
+.expedition-hud-emblem { width: var(--of-button-icon-size); height: var(--of-button-icon-size); flex-shrink: 0; align-items: center; justify-content: center; }
+.expedition-hud-icon { width: var(--of-button-icon-size); height: var(--of-button-icon-size); flex-shrink: 0; color: var(--of-expedition-nav-ink); }
+.expedition-hud-label { min-width: 0; flex-shrink: 1; margin: 0 0 0 var(--of-icon-label-gap); color: var(--of-expedition-nav-ink); font-size: var(--of-button-label-size); white-space: normal; -unity-text-align: middle-center; }
+.expedition-hud-label-short { display: none; }
+.expedition-narrow .expedition-hud-label-full { display: none; }
+.expedition-narrow .expedition-hud-label-short { display: flex; }
+.expedition-hud-action:disabled { opacity: 0.5; }
+.expedition-copy { font-size: var(--of-body-size); white-space: normal; color: var(--of-text); margin-bottom: var(--of-space-4); }
+.expedition-small { font-size: var(--of-small-size); color: var(--of-muted); white-space: normal; margin-bottom: var(--of-space-3); }
+.expedition-title { color: var(--of-text); font-size: var(--of-heading-size); white-space: normal; margin-bottom: var(--of-space-3); }
+.expedition-section { min-width: 0; flex-shrink: 0; }
+.expedition-action-list { flex-direction: column; align-items: stretch; }
+.expedition-action-list > .button { flex-grow: 0; flex-shrink: 0; margin: 0 0 var(--of-action-gap) 0; white-space: normal; }
+
+/* Inventory is one 3 x 2 collection with a separate art/description column. */
+.expedition-inventory { flex-direction: row; flex-wrap: nowrap; align-items: flex-start; }
+.expedition-grid { flex-direction: column; flex-grow: 1; flex-shrink: 1; flex-basis: 0; min-width: 0; }
+.expedition-inventory-row { flex-direction: row; flex-wrap: nowrap; flex-shrink: 0; align-items: stretch; margin-bottom: var(--of-expedition-slot-gap); }
+.expedition-inventory-row-last { margin-bottom: 0; }
+.expedition-inventory-row > .expedition-slot { flex-direction: column; flex-basis: 0; min-width: 0; flex-grow: 1; flex-shrink: 1; margin: 0 var(--of-expedition-slot-gap) 0 0; padding: var(--of-card-padding); align-items: center; justify-content: flex-start; }
+.expedition-inventory-row > .expedition-slot-last { margin-right: 0; }
+.expedition-inventory-stacked { flex-direction: column; align-items: stretch; }
+.expedition-inventory-stacked > .expedition-grid { flex-grow: 0; flex-shrink: 0; flex-basis: auto; }
+.expedition-slot .expedition-slot-text, .expedition-slot .expedition-slot-kind { color: var(--of-card-ink); -unity-text-align: middle-center; font-size: var(--of-button-compact-label-size); white-space: normal; max-width: 100%; margin: 0; }
+.expedition-slot .expedition-slot-kind { align-self: stretch; margin-bottom: var(--of-space-1); -unity-text-align: upper-left; }
+.expedition-slot .expedition-slot-name { font-size: var(--of-button-label-size); }
+.expedition-slot .expedition-slot-count { margin-top: var(--of-space-1); }
+.expedition-slot.is-equipped .expedition-slot-count { border-bottom-width: 1px; border-bottom-color: var(--of-card-selection-edge); padding-bottom: var(--of-space-1); }
+.expedition-art { width: var(--of-expedition-slot-art-size); height: var(--of-expedition-slot-art-size); flex-shrink: 0; margin-bottom: var(--of-space-1); background-color: transparent; }
+.expedition-art-unowned { opacity: var(--of-unowned-art-opacity); }
+.expedition-art-fallback { width: var(--of-expedition-slot-art-size); height: var(--of-expedition-slot-art-size); flex-shrink: 0; margin-bottom: var(--of-space-1); color: var(--of-card-ink); -unity-text-align: middle-center; font-size: var(--of-heading-size); }
+.expedition-detail { width: var(--of-expedition-detail-width); max-width: 100%; flex-shrink: 0; min-width: 0; margin-left: var(--of-expedition-column-gap); }
+.expedition-inventory-stacked > .expedition-detail { width: auto; margin-left: 0; margin-top: var(--of-expedition-column-gap); }
+.expedition-detail-art { width: var(--of-expedition-detail-art-size); height: var(--of-expedition-detail-art-size); align-self: center; flex-shrink: 0; margin-bottom: var(--of-space-2); }
+.expedition-detail-copy { min-width: 0; }
+.expedition-detail-copy > .expedition-title { margin-bottom: var(--of-space-1); }
+.expedition-detail-copy > .expedition-small { font-size: var(--of-button-compact-label-size); margin-bottom: var(--of-space-2); }
+.expedition-detail-copy > .expedition-copy { margin-bottom: var(--of-space-2); }
+.expedition-detail .expedition-action-list > .button { margin-bottom: 0; }
+
+/* The atlas owns only imagery. Every marker, caption and access state is native UI. */
+.expedition-map { flex-direction: row; align-items: flex-start; }
+.expedition-map-atlas { flex-grow: 1; flex-shrink: 1; flex-basis: 0; min-width: 0; }
+.expedition-map-route { flex-direction: column; align-items: stretch; min-width: 0; flex-shrink: 0; }
+.expedition-map-canvas { position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
+.expedition-map-node { flex-direction: row; align-items: center; justify-content: flex-start; min-width: var(--of-expedition-marker-size); min-height: var(--of-expedition-marker-size); margin: 0; padding: var(--of-space-4); background-color: var(--of-card-face); border-width: 1px; border-color: var(--of-shape-edge); border-radius: var(--of-radius-control); color: var(--of-text); white-space: normal; }
+.expedition-map-node:hover { background-color: var(--of-card-hover); }
+.expedition-map-node:active { background-color: var(--of-card-selected-hover); }
+.expedition-map-visual { width: var(--of-expedition-marker-size); height: var(--of-expedition-marker-size); flex-shrink: 0; margin-right: var(--of-space-4); align-items: center; justify-content: center; border-width: 2px; border-color: var(--of-shape-edge); border-radius: 28px; background-color: var(--of-expedition-reading); }
+.expedition-map-art { width: 44px; height: 44px; flex-shrink: 0; }
+.expedition-map-number { position: absolute; right: -8px; bottom: 0; width: 24px; height: 24px; color: var(--of-text); font-size: var(--of-button-compact-label-size); -unity-text-align: middle-center; background-color: var(--of-expedition-reading); border-width: 1px; border-color: var(--of-shape-edge); border-radius: 12px; }
+.expedition-map-node.is-current .expedition-map-visual { border-width: 3px; border-color: var(--of-map-current-edge); }
+.expedition-map-node.is-selected .expedition-map-visual { border-color: var(--of-map-selected-edge); background-color: var(--of-map-selected-face); }
+.expedition-map-node.is-locked .expedition-map-visual { border-radius: 12px; }
+.expedition-map-node.is-locked .expedition-map-art { opacity: var(--of-map-locked-opacity); }
+.expedition-map-node:hover .expedition-map-visual { border-color: var(--of-focus); }
+.odd-keyboard-navigation .expedition-map-node:focus .expedition-map-visual { border-width: 3px; border-color: var(--of-focus); }
+.expedition-map-copy { flex-grow: 1; flex-basis: 0; min-width: 0; background-color: var(--of-map-copy-face); }
+.expedition-map-name, .expedition-map-status, .expedition-map-action { color: var(--of-text); white-space: normal; -unity-text-align: upper-left; margin: 0; }
+.expedition-map-name { font-size: var(--of-button-label-size); }
+.expedition-map-status { font-size: var(--of-button-compact-label-size); color: var(--of-muted); margin-top: var(--of-space-1); }
+.expedition-map-action { font-size: var(--of-button-compact-label-size); margin-top: var(--of-space-2); }
+.expedition-map-has-art .expedition-map-node { position: absolute; width: var(--of-expedition-marker-caption-width); flex-direction: column; padding: 0; translate: -50% -28px; background-color: transparent; border-width: 0; border-radius: 0; }
+.expedition-map-has-art .expedition-map-node-keeper { left: 18%; top: 62%; }
+.expedition-map-has-art .expedition-map-node-resource { left: 55%; top: 37%; }
+.expedition-map-has-art .expedition-map-node-goal { left: 83%; top: 22%; }
+.expedition-map-has-art .expedition-map-visual { margin-right: 0; }
+/* The shared painted material owns the face and corners. A flat background here
+   would remain visible outside the artwork's transparent brush edges. */
+.expedition-map-has-art .expedition-map-copy { flex-basis: auto; flex-grow: 0; align-self: stretch; margin-top: var(--of-space-2); padding: var(--of-card-padding); }
+.expedition-map-has-art .expedition-map-name, .expedition-map-has-art .expedition-map-status { -unity-text-align: middle-center; }
+.expedition-map-has-art .expedition-map-action { display: none; }
+.expedition-map-has-art .expedition-map-connector { display: none; }
+.expedition-map-detail { width: var(--of-expedition-detail-width); max-width: 100%; flex-shrink: 0; min-width: 0; margin-left: var(--of-expedition-column-gap); }
+.expedition-landmark-art { width: 100%; height: 184px; flex-shrink: 0; margin-bottom: var(--of-space-6); }
+.expedition-map-stacked .expedition-map { flex-direction: column; align-items: stretch; }
+.expedition-map-stacked .expedition-map-atlas { flex-grow: 0; flex-shrink: 0; flex-basis: auto; }
+.expedition-map-stacked .expedition-map-detail { width: auto; margin-left: 0; margin-top: var(--of-expedition-column-gap); }
+.expedition-map-stacked .expedition-landmark-art { height: 208px; }
+/* The atlas composition fits inside the shared window without changing its frame. */
+.expedition-map-first-view { --of-expedition-marker-caption-width: 160px; }
+.expedition-map-first-view .expedition-map-atlas { flex-basis: 608px; flex-grow: 0; max-width: 608px; }
+.expedition-map-first-view .expedition-map-detail { flex-grow: 1; }
+.expedition-map-first-view .expedition-landmark-art { height: 128px; margin-bottom: var(--of-space-4); }
+.expedition-map-legend { display: none; margin-top: var(--of-space-4); }
+.expedition-map-compact .expedition-map-node { width: 72px; }
+.expedition-map-compact .expedition-map-node .expedition-map-copy { display: none; }
+.expedition-map-compact .expedition-map-legend { display: flex; }
+.expedition-map-legend-row { flex-direction: row; align-items: center; min-width: 0; margin-bottom: var(--of-space-3); padding-left: var(--of-space-3); border-left-width: 2px; border-left-color: transparent; }
+.expedition-map-legend-row.is-selected { border-left-color: var(--of-accent); }
+.expedition-map-legend-number { width: 32px; flex-shrink: 0; margin-right: var(--of-space-3); color: var(--of-muted); font-size: var(--of-button-compact-label-size); }
+.expedition-map-legend-copy { flex-grow: 1; min-width: 0; }
+.expedition-map-compact .expedition-map-legend .expedition-map-name, .expedition-map-compact .expedition-map-legend .expedition-map-status { -unity-text-align: upper-left; }
+/* Missing optional art remains an inspectable, readable route with the same three actions. */
+.expedition-map-connector { flex-direction: column; align-items: center; align-self: center; width: 10px; height: 24px; flex-shrink: 0; }
+.expedition-route-segment { flex-grow: 1; width: 2px; background-color: var(--of-shape-edge); }
+.expedition-route-joint { width: 6px; height: 6px; flex-shrink: 0; border-width: 1px; border-color: var(--of-shape-edge); background-color: var(--of-shape-edge); border-radius: 3px; }
+.expedition-map-connector.is-locked .expedition-route-joint { background-color: var(--of-deep); border-radius: 1px; }
+.expedition-map-connector.is-locked .expedition-route-segment { opacity: 0.55; }
+.expedition-map-connector.is-visited .expedition-route-segment, .expedition-map-connector.is-visited .expedition-route-joint { background-color: var(--of-card-selection-edge); }
+
+/* Portrait and words are two columns on one surface; responses form one vertical reading order. */
+.expedition-dialogue { flex-direction: row; flex-wrap: nowrap; align-items: flex-start; }
+.expedition-speaker-name { margin-bottom: var(--of-space-1); }
+.expedition-speaker-role { margin-bottom: var(--of-space-2); }
+.expedition-portrait { width: var(--of-expedition-portrait-width); height: var(--of-expedition-portrait-height); margin-right: var(--of-window-padding); flex-shrink: 0; }
+.expedition-speech { flex-grow: 1; flex-basis: 0; min-width: 0; }
+.expedition-speech > .expedition-copy { margin-bottom: var(--of-space-6); }
+.expedition-dialogue-actions > .button { -unity-text-align: middle-left; }
+.expedition-dialogue-actions > .expedition-final-answer { margin-bottom: 0; }
+.expedition-scene-stage { height: 200px; flex-shrink: 0; align-items: center; justify-content: flex-end; }
+.expedition-scene-actor { position: absolute; left: 26%; bottom: 8px; width: 160px; height: 92%; margin-left: -80px; align-items: center; }
+.expedition-garden .expedition-scene-actor { left: 83%; bottom: 8px; }
+.expedition-causeway .expedition-scene-actor { left: 64%; }
+.expedition-scene-contact { position: absolute; bottom: -4px; width: 100px; height: 10px; border-radius: 50%; background-color: rgba(0, 0, 0, 0.24); }
+.expedition-scene-keeper { width: 100%; height: 100%; flex-shrink: 0; }
+.expedition-scene-fallback { color: var(--of-text); background-color: var(--of-expedition-reading); padding: var(--of-space-3); white-space: normal; }
+.expedition-scene-dialogue .expedition-dialogue { margin-top: var(--of-space-4); }
+.expedition-feedback { margin-top: var(--of-space-6); padding-top: var(--of-space-4); border-top-width: 1px; border-top-color: var(--of-divider); color: var(--of-text); }
+.expedition-feedback.expedition-error { color: var(--of-notice-error); }
+.expedition-preview-footer { flex-direction: row; flex-wrap: wrap; align-items: center; margin-top: var(--of-space-2); }
+.expedition-preview-footer > .expedition-small { flex-grow: 1; flex-basis: 320px; }
+.expedition-preview-footer > .button { flex-grow: 0; margin-left: var(--of-space-3); }
+.expedition-reset { border-top-width: 1px; border-top-color: var(--of-divider); margin-top: var(--of-space-3); }
+.expedition-short { --of-expedition-slot-art-size: 72px; --of-expedition-detail-art-size: 128px; --of-expedition-portrait-height: 340px; }
+.expedition-narrow { padding: var(--of-space-4); --of-window-padding: 24px; --of-expedition-column-gap: 24px; --of-expedition-portrait-width: 208px; --of-expedition-portrait-height: 280px; }
+.expedition-narrow .expedition-window-emblem { width: 48px; height: 48px; margin-right: var(--of-space-4); }
+.expedition-narrow .expedition-window-chrome { flex-wrap: wrap; }
+.expedition-narrow .expedition-window-heading { flex-basis: 0; }
+.expedition-narrow .expedition-summary { flex-grow: 0; flex-shrink: 0; flex-basis: auto; margin-right: 0; margin-bottom: var(--of-space-3); }
+.expedition-narrow .expedition-hud-action { padding-left: var(--of-button-compact-padding-x); padding-right: var(--of-button-compact-padding-x); }
+.expedition-compact-navigation .expedition-hud-action { flex-direction: column; padding: var(--of-button-compact-padding-y) var(--of-space-2); }
+.expedition-compact-navigation .expedition-hud-label { max-width: 100%; margin: var(--of-space-2) 0 0 0; }
+.expedition-narrow .expedition-dialogue { flex-direction: column; }
+.expedition-narrow .expedition-portrait { align-self: center; margin: 0 0 var(--of-space-6) 0; }
+.expedition-narrow .expedition-speech { align-self: stretch; flex-basis: auto; }
+.expedition-narrow .expedition-scene-stage { height: 160px; }
+.expedition-narrow .expedition-scene-actor { width: 128px; margin-left: -64px; bottom: 8px; }
+.expedition-narrow.expedition-woods .expedition-scene-actor { left: 38%; }
+.expedition-narrow.expedition-garden .expedition-scene-actor { left: 70%; }
+.expedition-narrow.expedition-causeway .expedition-scene-actor { left: 68%; }
+/* Contrast changes reading surfaces, never removes the item, portrait or atlas illustrations. */
+.expedition-hidden { display: none; }

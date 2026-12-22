@@ -33,6 +33,7 @@ namespace EchoesOfTheFog.Tests
             actor.GetComponent<Rigidbody>().rotation = Quaternion.identity;
             actor.GetComponent<PlayerCameraRig>().SetViewAngles(0, 0);
             camera = new GameObject("Rifle test camera", typeof(Camera)).GetComponent<Camera>();
+            camera.gameObject.AddComponent<AudioListener>();
             camera.transform.SetParent(arena.transform); camera.tag = "MainCamera";
             camera.transform.position = new Vector3(300, 1.3f, -4); camera.transform.rotation = Quaternion.identity;
             target = Box("Damageable target", new Vector3(300, 1.5f, 10), new Vector3(4, 3, 1)).AddComponent<Health>();
@@ -74,17 +75,34 @@ namespace EchoesOfTheFog.Tests
         {
             yield return CreateArena();
             Assert.That(rifle.TryFire(), Is.True); Assert.That(target.CurrentHealth, Is.EqualTo(75));
+            var shotAudio = actor.transform.Find("Player effects").GetComponent<AudioSource>();
+            Assert.That(shotAudio.isPlaying, Is.True, "A shot should play its weapon sound.");
+            var tracer = actor.GetComponentInChildren<LineRenderer>();
+            var particles = actor.transform.Find("Rifle shot particles").GetComponent<ParticleSystem>();
+            Assert.That(tracer.enabled, Is.True);
+            Assert.That(Vector3.Distance(tracer.GetPosition(0), tracer.GetPosition(1)), Is.LessThan(2.6f));
+            Assert.That(particles.particleCount, Is.EqualTo(3));
+            Capture("Shot_effect");
             Assert.That(rifle.TryFire(), Is.False, "Fire rate must limit shots within the same frame.");
             yield return new WaitForSeconds(0.25f);
+            Assert.That(tracer.enabled, Is.False);
             var cover = Box("Cover", new Vector3(300, 1.5f, 4), new Vector3(4, 3, 0.3f)); Physics.SyncTransforms();
             Assert.That(rifle.TryFire(), Is.True); Assert.That(target.CurrentHealth, Is.EqualTo(75), "Cover must stop damage.");
+            Assert.That(tracer.enabled, Is.False, "A burst should not draw a tracer for every shot.");
+            var burst = new ParticleSystem.Particle[32];
+            int count = particles.GetParticles(burst);
+            Assert.That(burst.Take(count).Any(particle => Mathf.Abs(particle.position.z - 3.85f) < .15f), Is.True);
+            Capture("Shot_impact");
             Assert.That(rifle.Loaded, Is.EqualTo(28)); Assert.That(rifle.TryStartReload(), Is.True);
             yield return new WaitForSeconds(0.3f);
             Assert.That(rifle.Loaded, Is.EqualTo(28)); Assert.That(rifle.TryFire(), Is.False);
+            var actionAudio = actor.transform.Find("Player action").GetComponent<AudioSource>();
+            Assert.That(actionAudio.clip.name, Is.EqualTo("RifleReload"));
             Assert.That(actor.GetComponentInChildren<Animator>().GetCurrentAnimatorStateInfo(1).IsName("Reload"), Is.True);
             Capture("Reload");
             yield return new WaitForSeconds(3.3f);
             Assert.That(rifle.IsReloading, Is.False); Assert.That(rifle.Loaded, Is.EqualTo(30)); Assert.That(rifle.Reserve, Is.EqualTo(88));
+            Assert.That(actionAudio.isPlaying, Is.False);
             Assert.That(rifle.TryStartReload(), Is.False, "A full magazine must not start a reload.");
             cover.SetActive(false);
         }
@@ -152,9 +170,11 @@ namespace EchoesOfTheFog.Tests
             var weapon = actor.GetComponentInChildren<RifleView>();
             Assert.That(weapon.transform.Find("Gun31_Visual"), Is.Not.Null, "The shared weapon wrapper must use Gun_31.");
             yield return CheckJump("Rifle Jump", "RifleJump");
-            rifle.enabled = false; weapon.gameObject.SetActive(false);
+            Press(keyboard.digit1Key); yield return null;
+            Release(keyboard.digit1Key); yield return null;
+            Assert.That(rifle.IsEquipped, Is.False);
             yield return new WaitForSeconds(0.2f);
-            yield return CheckJump("Jump", "UnarmedJump");
+            yield return CheckJump("Jump_new2", "UnarmedJump");
         }
 
         private IEnumerator CheckJump(string clipName, string capture)

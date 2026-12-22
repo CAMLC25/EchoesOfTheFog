@@ -1,0 +1,61 @@
+{
+  "kind": "Generated fictional customization artwork",
+  "assets": [
+    {
+      "file": "MossBackground.png",
+      "sha256": "cbb4f171953eda7a1690e3fe6aaf21e5f6cf601786a980dd17d39649f1dadccf",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "prompt": "Use case: stylized-concept.\nAsset type: production landscape title-screen background for a painterly fantasy exploration game, fictional title Moss & Copper. Background illustration only; the game UI is rendered separately.\nPrimary request: a lush overgrown botanical sanctuary with an ancient copper mechanism, a large weathered gear-ring partly reclaimed by ferns and vines on the RIGHT side of the image. A delicate mint-green seed-light rests within the mechanism. Quiet mysterious discovery, inviting and handmade.\nStyle/medium: richly textured hand-painted gouache game environment; confident broad brush shapes, layered atmospheric silhouettes, tactile pigment, soft irregular painted edges. Artistic game key art, not a website, not photorealism, not a polished 3D render.\nComposition/framing: wide 16:9 landscape, ideally 2048x1152 or wider. Preserve the LEFT 40 percent as calm low-detail dark teal fern silhouettes and forest atmosphere for a title menu overlay, with no bright focal points there. Dominant readable object in right third; foreground ferns at lower corners; depth into a misty forgotten garden. Keep subject visible when cropped slightly top and bottom.\nLighting/mood: luminous muted mint filtered light and cool fog, sparse warm aged-copper highlights. Darkness behind the future menu must feel part of the painted environment, never a rectangular empty panel.\nColor palette: verdigris, dark moss, desaturated teal, pale mint, restrained warm copper. No purple or gold-dominant palette.\nConstraints: one complete seamless landscape illustration. Absolutely no words, letters, typography, logo, UI, menu, borders, watermarks, tiled panels or collage. No characters.",
+      "transparent_background": false,
+      "generator": "Built-in Codex image_gen",
+      "date": "2026-10-20",
+      "transformations": "Byte-identical copy of generated original. Unity import only."
+    },
+    {
+      "file": "MossEmblem.png",
+      "sha256": "1d50730edf32b31451030dce8dea3589c5c04d8ad25356106c1a60d99a707b14",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "prompt": "Use case: logo-brand.\nAsset type: single production game emblem for fictional painterly exploration game Moss & Copper, used above a native game-menu title. Transparent PNG asset, square.\nPrimary request: one compact readable botanical mechanism emblem: a pale mint sprouting seed with two generous leaves, cradled inside a restrained aged-copper partial gear ring. A clear single silhouette and balanced slightly organic symmetry. The sprout is the main shape; the gear has only a few large readable teeth.\nStyle/medium: beautiful hand-painted gouache game insignia with subtle pigment texture and softly irregular brush edges. Elegant and handmade, not glossy 3D, not a flat web-app icon. Keep details broad enough to read when reduced to 40-64 pixels.\nComposition/framing: centered standalone emblem with generous transparent margins, artwork occupies about 65 percent of a square canvas. The mint leaf shape stays bright against a dark teal game panel, and copper is a small secondary accent.\nColor palette: pale mint / warm ivory-mint highlights, muted verdigris, restrained warm copper. No purple, no bright yellow, no black outline.\nConstraints: genuinely transparent background and transparent holes inside the ring; no backdrop, no paper square, no colored plaque, no badge disc, no cast shadow outside the emblem, no glow field. No words, letters, numbers, title, watermark, UI, decorative frame around the canvas, or multiple icons. One complete icon only.",
+      "transparent_background": true,
+      "generator": "Built-in Codex image_gen",
+      "date": "2026-10-20",
+      "transformations": "Byte-identical copy of generated original. Unity import only."
+    },
+    {
+      "file": "MoonBackground.png",
+      "sha256": "2d6ef35f60e5cd0cc5ed0077c28bba8f94620f323e9361e5182a5d1292092823",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "prompt": "Use case: stylized-concept.\nAsset type: full-bleed landscape background for a painterly fantasy game's native Unity main menu. This is background artwork only.\nPrimary request: Moonwake, a tranquil lunar observatory on pale chalk cliffs above a violet sea at dusk. A beautiful old observatory with an ivory stone tower, weathered brass astrolabe rings and a dome forms the strong focal point on the RIGHT HALF. The observatory feels handmade, ancient, mysterious and inviting. A crescent moon and a few small drifting star motes glow above the horizon. Distant dark island silhouettes and soft sea haze add depth.\nStyle/medium: premium hand-painted storybook fantasy environment, rich opaque gouache and visible oil-brush texture, beautifully composed shapes and edges, detailed painterly concept art, polished game illustration. Keep the art organic rather than photographic or 3D-rendered.\nComposition/framing: wide 16:9 horizontal landscape. LEFT 40 percent is calm, low-detail, low-contrast indigo and lavender sea/sky negative space behind a native menu. Observatory and architectural storytelling stay to the right; foreground chalk grass and gentle rocks frame only the bottom/right. No hard vertical boundary in the negative space. Overall image fills the canvas edge to edge.\nLighting/mood: silver-blue moonlight, soft lavender twilight, small warm antique-brass glints; quiet wonder, lunar exploration and star mysteries.\nColor palette: indigo, lilac, muted blue, violet sea, chalk ivory and silver, tiny subdued antique brass accents. No dominant gold/orange sunset.\nConstraints: No text, letters, words, logos, watermark, UI, window frame, border, panels, buttons, menu, collage or characters. Produce one coherent scene with painterly depth.",
+      "transparent_background": false,
+      "generator": "Built-in Codex image_gen",
+      "date": "2026-10-20",
+      "transformations": "Byte-identical copy of generated original. Unity import only."
+    },
+    {
+      "file": "MoonEmblem.png",
+      "sha256": "d9665345a3f72479673134d65a232737d74b9f454f019b66e3300beedb1649d2",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "prompt": "Use case: logo-brand.\nAsset type: square transparent game emblem for Moonwake, used above a native Unity game's title and as a small header ornament.\nPrimary request: a simple elegant crescent moon embracing a single astrolabe star. The moon is a thick flowing crescent, with a four-point navigational star nestled inside its open arc and one very small orbital tick. A compact unified mark, beautiful readable silhouette at 32 to 80 pixels, centered on the canvas with generous transparent padding.\nStyle/medium: hand-painted fantasy game emblem in opaque gouache, organic brush edges and restrained subtle silver pigment texture. Match a lilac lunar observatory world. Keep it clean, clear and emblematic, not a complex illustration or a photograph of jewelry.\nColor palette: pale lilac and cool silver-white, tiny darker lavender variation within the pigment. No gold, no black drop shadow.\nComposition: one isolated emblem, straight-on flat mark, no perspective. Simple thick strokes rather than fine linework. The star and crescent belong to one readable symbol.\nConstraints: genuinely transparent alpha background, including the open crescent and gaps. No background color, no glow cloud, no outer badge disc, no rectangle, no frame, no wordmark, letters, text, watermark, extra icon, UI or sheet of variations. Produce one emblem only.",
+      "transparent_background": true,
+      "generator": "Built-in Codex image_gen",
+      "date": "2026-10-20",
+      "transformations": "Byte-identical copy of generated original. Unity import only."
+    }
+  ]
+}

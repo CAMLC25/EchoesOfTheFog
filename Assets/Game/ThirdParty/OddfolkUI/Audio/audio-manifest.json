@@ -1,0 +1,106 @@
+{
+  "origin": "Original deterministic additive sine synthesis created for Oddfolk UI, 2026-10-12. No third-party recordings or sampled music.",
+  "generation_record": "Tools/generate_demo_audio.py in the original rc5 source archive; development generator is not required or included in the buyer package.",
+  "clips": [
+    {
+      "cue": "hover",
+      "file": "hover.wav",
+      "duration_seconds": 0.065,
+      "sample_rate": 44100,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.0696432386242256,
+      "sha256": "e88da9c918445178fdaf954e94f3767d40062dc2f6e8e1eda9275271cc766f39"
+    },
+    {
+      "cue": "click",
+      "file": "click.wav",
+      "duration_seconds": 0.085,
+      "sample_rate": 44100,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.13858455153050325,
+      "sha256": "974f177743529157083a1de3b1d4ddb82785e79f69ea23f0b17acc188c007774"
+    },
+    {
+      "cue": "confirm",
+      "file": "confirm.wav",
+      "duration_seconds": 0.2,
+      "sample_rate": 44100,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.15262306588946195,
+      "sha256": "ba4b077a44d83c50e9b446ab3ab4f9f04530d0c3ce502b4e9b2df4c342c14704"
+    },
+    {
+      "cue": "back",
+      "file": "back.wav",
+      "duration_seconds": 0.16,
+      "sample_rate": 44100,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.13080233161412397,
+      "sha256": "a80feefd1399dee3bbc2711c810692722550b3d4e1641f242e44f841966289e1"
+    },
+    {
+      "cue": "toggleOn",
+      "file": "toggleOn.wav",
+      "duration_seconds": 0.12,
+      "sample_rate": 44100,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.11819818720053712,
+      "sha256": "9588fa9ed95ba0f1f86ba56ce68989e261386ca7978738ed20fea524790f5c8a"
+    },
+    {
+      "cue": "toggleOff",
+      "file": "toggleOff.wav",
+      "duration_seconds": 0.12,
+      "sample_rate": 44100,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.11951048310800501,
+      "sha256": "57a3803648f90723681a092991d7d38c43333077210bc4f7f54f55069b599a3b"
+    },
+    {
+      "cue": "adjust",
+      "file": "adjust.wav",
+      "duration_seconds": 0.045,
+      "sample_rate": 44100,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.047791985839411605,
+      "sha256": "ac4fce3a526f63c6601f838b513b655d1b2c888d328d2ca3eab4d2395d921699"
+    },
+    {
+      "cue": "success",
+      "file": "success.wav",
+      "duration_seconds": 0.25,
+      "sample_rate": 44100,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.14078188421277504,
+      "sha256": "898926b3adb92abf7e8e3e8be85ca88808e3d3c4fbe940bb962a3c7c16c0d5cc"
+    },
+    {
+      "cue": "warning",
+      "file": "warning.wav",
+      "duration_seconds": 0.19,
+      "sample_rate": 44100,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.12295907467879269,
+      "sha256": "5e202741414c71ad8395e7e27898c75a55f90d3754f48336e04491d4be254e30"
+    },
+    {
+      "cue": "error",
+      "file": "error.wav",
+      "duration_seconds": 0.2,
+      "sample_rate": 44100,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.1130100405896176,
+      "sha256": "6dcc23b4ceda92106bd0bd9f799af245f8e3085a9baee680e4cc7e2f80c32bf9"
+    }
+  ]
+}

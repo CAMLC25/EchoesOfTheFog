@@ -25,6 +25,28 @@ namespace EchoesOfTheFog.Editor
         private const string PickupPath = "Assets/Game/Prefabs/Items/WeaponPickup.prefab";
         private static TMP_FontAsset font;
         private static readonly Color Ink = new Color(0.04f, 0.07f, 0.075f, 0.96f), Paper = new Color(0.91f, 0.93f, 0.87f), Muted = new Color(0.73f, 0.81f, 0.76f);
+        private const string ForestStory = "Trước mắt là bìa rừng. Lần theo ánh đèn, qua cầu gỗ và tìm đường vào làng Blackwood để tìm người sống sót.";
+
+        public static void UpdateForestObjective()
+        {
+            ProjectBackups.PreserveAsset(GameScenes.Forest, "BeforeForestRouteObjective");
+            ProjectBackups.PreserveAsset(GameScenes.MainMenu, "BeforeForestRouteObjective");
+            var forest = EditorSceneManager.OpenScene(GameScenes.Forest);
+            Set(UnityEngine.Object.FindFirstObjectByType<ForestMission>(), "crossingTarget", GameObject.Find("Crossing").transform);
+            var forestHud = UnityEngine.Object.FindFirstObjectByType<ForestMissionHUD>();
+            var labels = new SerializedObject(forestHud);
+            ((TMP_Text)labels.FindProperty("objectiveLabel").objectReferenceValue).text = ForestMission.OpeningObjective;
+            ((TMP_Text)labels.FindProperty("detailLabel").objectReferenceValue).text = "Lần theo ánh đèn tới cầu gỗ";
+            EditorSceneManager.SaveScene(forest);
+
+            var menu = EditorSceneManager.OpenScene(GameScenes.MainMenu);
+            var storyLabels = UnityEngine.Object.FindObjectsByType<TMP_Text>(FindObjectsInactive.Include, FindObjectsSortMode.None);
+            storyLabels.Single(label => label.name == "First objective description").text = ForestMission.OpeningObjective;
+            var story = storyLabels.Single(label => label.name == "Story body");
+            int lastParagraph = story.text.LastIndexOf("\n\n", StringComparison.Ordinal);
+            story.text = lastParagraph >= 0 ? story.text.Substring(0, lastParagraph + 2) + ForestStory : ForestStory;
+            EditorSceneManager.SaveScene(menu);
+        }
 
         public static void Apply()
         {
@@ -33,7 +55,7 @@ namespace EchoesOfTheFog.Editor
             int layer = InteractionLayer();
             ConfigurePlayer(layer); ConfigureAnimator(); CreatePickup(layer); ConfigureMenuIntro(); ConfigureForest(layer);
             AssetDatabase.SaveAssets(); EditorSceneManager.OpenScene(GameScenes.MainMenu);
-            File.WriteAllText("Logs/OpeningFlow/setup.txt", "Story intro + unarmed Forest start + F weapon pickup + find-weapon/reach-village objectives configured. Test scenes retain their equipped Player.\n");
+            UpdateForestObjective();
         }
         private static int InteractionLayer()
         {
@@ -116,19 +138,19 @@ namespace EchoesOfTheFog.Editor
                 Label("Story role", panel, "Elena  /  Chuyên viên quân y", 60, 162, 1000, 42, 27, Muted);
                 string narrative = "Blackwood bị phong tỏa sau đợt bùng phát bào tử. Những người dân nhiễm bệnh đã trở thành những kẻ mộng du, và quân đội chuẩn bị phá hủy khu vực.\n\n"
                     + "Elena, một chuyên viên quân y, tiến vào thung lũng để tìm mẫu dịch chiết bào tử, cứu em gái và những người sống sót. Chiếc xe tải cũ là hy vọng đưa mọi người thoát khỏi Blackwood.\n\n"
-                    + "Trước mắt là bìa rừng. Hãy tìm vũ khí và vượt qua những kẻ mộng du để tới cổng làng.";
+                    + ForestStory;
                 Label("Story body", panel, narrative, 60, 224, 1000, 334, 26, Paper);
                 var objective = Rect("First objective", panel, 60, 580, 1000, 76); objective.gameObject.AddComponent<Image>().color = new Color(0.13f, 0.2f, 0.17f, 0.95f);
                 Label("First objective heading", objective, "NHIỆM VỤ MỞ ĐẦU", 18, 8, 964, 27, 20, Muted);
-                Label("First objective description", objective, "Tìm khẩu súng ức chế sinh học", 18, 37, 964, 32, 26, Paper, true);
+                Label("First objective description", objective, ForestMission.OpeningObjective, 18, 37, 964, 32, 26, Paper, true);
                 Button("ContinueStoryButton", panel, "VÀO BLACKWOOD", 60, 690, 360, 64, true);
-                Button("SkipStoryButton", panel, "BỎ QUA", 446, 690, 220, 64, false);
+                Button("StoryBackButton", panel, "TRỞ VỀ", 446, 690, 220, 64, false);
                 Label("Story cancel hint", panel, "Esc để trở về menu", 60, 786, 1000, 30, 20, Muted);
                 story.gameObject.SetActive(false);
             }
             Set(controller, "storyPanel", story.gameObject);
             Set(controller, "continueButton", story.GetComponentsInChildren<Button>(true).First(button => button.name == "ContinueStoryButton"));
-            Set(controller, "skipButton", story.GetComponentsInChildren<Button>(true).First(button => button.name == "SkipStoryButton"));
+            Set(controller, "storyBackButton", story.GetComponentsInChildren<Button>(true).First(button => button.name == "StoryBackButton"));
             AddInteractionGuide(canvas);
             EditorSceneManager.SaveScene(scene, GameScenes.MainMenu);
         }
@@ -158,7 +180,7 @@ namespace EchoesOfTheFog.Editor
             if (mission == null)
             {
                 var group = new GameObject("Forest opening objective").transform;
-                var table = (GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Flooded_Grounds/Prefabs/Props/Prop_SmallTable_A.prefab"), group);
+                var table = (GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Game/ThirdParty/Flooded_Grounds/Prefabs/Props/Prop_SmallTable_A.prefab"), group);
                 table.name = "Supply table"; table.transform.SetPositionAndRotation(Vector3.zero, Quaternion.Euler(0, 20, 0)); table.transform.localScale = Vector3.one;
                 var bounds = Bounds(table); table.transform.localScale = Vector3.one * (0.7f / bounds.size.y); bounds = Bounds(table);
                 Vector3 ground = Floor(player.transform.position + new Vector3(-2, 0, 3.2f), layer);
@@ -172,7 +194,7 @@ namespace EchoesOfTheFog.Editor
                 obstacle.transform.position = bounds.center; obstacle.shape = NavMeshObstacleShape.Box; obstacle.size = bounds.size; obstacle.carving = true;
                 var pickup = (GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>(PickupPath), group);
                 pickup.transform.SetPositionAndRotation(new Vector3(bounds.center.x, bounds.max.y + 0.02f, bounds.center.z), Quaternion.Euler(0, -15, 0));
-                mission = group.gameObject.AddComponent<ForestMission>(); Set(mission, "player", player); Set(mission, "weaponTarget", pickup.transform);
+                mission = group.gameObject.AddComponent<ForestMission>(); Set(mission, "player", player); Set(mission, "crossingTarget", GameObject.Find("Crossing").transform);
                 var gate = new GameObject("Village entry goal"); gate.transform.SetParent(group, false);
                 Vector3 entrance = GameObject.Find("VillageEntrance").transform.position + Vector3.forward * 3;
                 gate.transform.position = Floor(entrance, layer) + Vector3.up * 1.5f;
@@ -192,7 +214,7 @@ namespace EchoesOfTheFog.Editor
             var card = Rect("Current objective", root, 0, 0, 600, 146); card.anchorMin = card.anchorMax = card.pivot = Vector2.one; card.anchoredPosition = new Vector2(-32, -24);
             var image = card.gameObject.AddComponent<Image>(); image.color = Ink; image.raycastTarget = false;
             Label("Objective heading", card, "BÌA RỪNG BLACKWOOD", 20, 14, 560, 28, 20, Muted);
-            var objective = Label("Objective", card, "Tìm khẩu súng ức chế sinh học", 20, 48, 560, 56, 27, Paper, true);
+            var objective = Label("Objective", card, ForestMission.OpeningObjective, 20, 48, 560, 56, 27, Paper, true);
             var detail = Label("Objective distance", card, "", 20, 111, 560, 28, 21, Muted);
             var prompt = Rect("Interaction prompt", root, 0, 0, 690, 58); prompt.anchorMin = prompt.anchorMax = new Vector2(0.5f, 0); prompt.pivot = new Vector2(0.5f, 0); prompt.anchoredPosition = new Vector2(0, 96);
             prompt.gameObject.AddComponent<Image>().color = Ink;

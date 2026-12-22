@@ -12,24 +12,32 @@ namespace EchoesOfTheFog.Player
         private bool controlsEnabled = true;
         private bool jumpQueued;
         private bool suppressFireUntilRelease;
+        private PlayerSupplies supplies;
 
         public bool CursorCaptured { get; private set; }
         public event System.Action PauseRequested;
         public bool HasPauseMenu => PauseRequested != null;
         public bool CanControl => isActiveAndEnabled && controlsEnabled && CursorCaptured;
-        public Vector2 Move => CanControl ? Vector2.ClampMagnitude(move.ReadValue<Vector2>(), 1f) : Vector2.zero;
+        public Transform RepairTarget { get; private set; }
+        public bool IsRepairing => RepairTarget != null;
+        public bool IsBandaging => supplies != null && supplies.HealingRemaining > 0;
+        private bool HandsBusy => IsRepairing || IsBandaging;
+        public bool IsDriving { get; set; }
+        public Vector2 Move => CanControl && !HandsBusy ? Vector2.ClampMagnitude(move.ReadValue<Vector2>(), 1f) : Vector2.zero;
         public Vector2 Look => CanControl ? look.ReadValue<Vector2>() : Vector2.zero;
         public bool LookUsesPointer => look?.activeControl?.device is Pointer;
-        public bool SprintHeld => CanControl && sprint.IsPressed();
-        public bool AimHeld => CanControl && aim.IsPressed();
-        public bool FireHeld => CanControl && !suppressFireUntilRelease && captureCursor.IsPressed();
-        public bool ReloadPressed => CanControl && reload != null && reload.WasPressedThisFrame();
-        public bool InteractPressed => CanControl && interact != null && interact.WasPressedThisFrame();
-        public bool UseMedkitPressed => CanControl && useMedkit != null && useMedkit.WasPressedThisFrame();
-        private InputAction useMedkit;
+        public bool SprintHeld => CanControl && !HandsBusy && sprint.IsPressed();
+        public bool AimHeld => CanControl && !HandsBusy && aim.IsPressed();
+        public bool FireHeld => CanControl && !HandsBusy && !IsDriving && !suppressFireUntilRelease && captureCursor.IsPressed();
+        public bool FirePressed => FireHeld && captureCursor.WasPressedThisFrame();
+        public bool ReloadPressed => CanControl && !HandsBusy && reload != null && reload.WasPressedThisFrame();
+        public bool InteractPressed => CanControl && !IsBandaging && interact != null && interact.WasPressedThisFrame();
+        public bool UseMedkitPressed => CanControl && !IsRepairing && !IsDriving && useMedkit != null && useMedkit.WasPressedThisFrame();
+        private InputAction useMedkit, toggleWeapon;
 
         private void Awake()
         {
+            supplies = GetComponent<PlayerSupplies>();
             if (actions == null)
             {
                 Debug.LogError("PlayerInputReader needs an InputActionAsset.", this);
@@ -46,6 +54,7 @@ namespace EchoesOfTheFog.Player
             jump = map.FindAction("Jump", true);
             reload = map.FindAction("Reload", false);
             interact = map.FindAction("Interact", false);
+            toggleWeapon = map.FindAction("ToggleWeapon") ?? map.AddAction("ToggleWeapon", InputActionType.Button, "<Keyboard>/1");
             useMedkit = map.FindAction("UseMedkit", false);
             if (useMedkit == null)
             {
@@ -68,7 +77,9 @@ namespace EchoesOfTheFog.Player
         private void Update()
         {
             if (instance == null) return;
-            if (!captureCursor.IsPressed()) suppressFireUntilRelease = false;
+            if (IsBandaging) SuppressFireUntilRelease();
+            else if (!captureCursor.IsPressed()) suppressFireUntilRelease = false;
+            if (CanControl && !HandsBusy && !IsDriving && toggleWeapon.WasPressedThisFrame()) GetComponent<PlayerEquipment>()?.ToggleWeapon();
             if (releaseCursor.WasPressedThisFrame())
             {
                 if (PauseRequested != null) PauseRequested.Invoke();
@@ -88,15 +99,24 @@ namespace EchoesOfTheFog.Player
 
         private void OnJump(InputAction.CallbackContext context)
         {
-            if (CanControl) jumpQueued = true;
+            if (CanControl && !HandsBusy) jumpQueued = true;
         }
 
         // Latch a press across Update/FixedUpdate, then consume it once even if airborne.
         public bool ConsumeJump()
         {
-            bool requested = CanControl && jumpQueued;
+            bool requested = CanControl && !HandsBusy && jumpQueued;
             jumpQueued = false;
             return requested;
+        }
+
+        public void SetRepairTarget(Transform target)
+        {
+            RepairTarget = target;
+            jumpQueued = false;
+            SuppressFireUntilRelease();
+            GetComponent<PlayerEquipment>()?.UpdateWeaponVisibility();
+            if (target != null) GetComponent<Combat.HitscanRifle>()?.CancelWeaponActions();
         }
 
         public void SetControlsEnabled(bool value)

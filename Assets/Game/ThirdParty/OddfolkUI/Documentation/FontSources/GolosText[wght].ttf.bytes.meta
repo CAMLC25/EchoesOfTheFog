@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7fb6ad0d2d7b59a8b916a3235cc3c630
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423478
+  packageName: "Oddfolk UI \u2014 Illustrated Menus for Unity UI Toolkit"
+  packageVersion: 1.1.0
+  assetPath: Assets/OddfolkUI/Documentation/FontSources/GolosText[wght].ttf.bytes
+  uploadId: 1092022

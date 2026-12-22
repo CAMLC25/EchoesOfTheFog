@@ -8,7 +8,7 @@ namespace EchoesOfTheFog.Interaction
     {
         [SerializeField, Min(0.1f)] private float pickupRange = 2.2f;
         private bool taken;
-        public string InteractionPrompt => "Nhấn F để nhặt súng ức chế";
+        public string InteractionPrompt => "[F] Nhặt súng trường";
         public bool CanInteract(GameObject interactor)
         {
             if (taken || !isActiveAndEnabled || interactor == null) return false;

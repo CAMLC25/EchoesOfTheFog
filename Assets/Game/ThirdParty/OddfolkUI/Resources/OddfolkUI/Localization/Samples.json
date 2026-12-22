@@ -1,0 +1,741 @@
+{
+  "entries": [
+    {
+      "key": "sample.launcher.title",
+      "values": [
+        "Stories and small trades",
+        "Истории и маленькие сделки",
+        "Historias y pequeños tratos",
+        "Histórias e pequenas trocas",
+        "Histoires et petits échanges",
+        "Geschichten und kleine Geschäfte"
+      ]
+    },
+    {
+      "key": "sample.journal.title",
+      "values": [
+        "Quest journal",
+        "Журнал заданий",
+        "Diario de misiones",
+        "Diário de missões",
+        "Journal des quêtes",
+        "Questtagebuch"
+      ]
+    },
+    {
+      "key": "sample.journal.active",
+      "values": [
+        "Active",
+        "Активные",
+        "Activas",
+        "Ativas",
+        "En cours",
+        "Aktiv"
+      ]
+    },
+    {
+      "key": "sample.journal.completed",
+      "values": [
+        "Completed",
+        "Завершённые",
+        "Completadas",
+        "Concluídas",
+        "Terminées",
+        "Abgeschlossen"
+      ]
+    },
+    {
+      "key": "sample.journal.tracked",
+      "values": [
+        "Tracked",
+        "Отслеживается",
+        "En seguimiento",
+        "Em acompanhamento",
+        "Suivie",
+        "Verfolgt"
+      ]
+    },
+    {
+      "key": "sample.journal.track",
+      "values": [
+        "Track quest",
+        "Отслеживать задание",
+        "Seguir misión",
+        "Acompanhar missão",
+        "Suivre la quête",
+        "Quest verfolgen"
+      ]
+    },
+    {
+      "key": "sample.journal.empty.active",
+      "values": [
+        "No active quests. Return to the sample list or view completed stories.",
+        "Нет активных заданий. Вернитесь к примерам или откройте завершённые истории.",
+        "No hay misiones activas. Vuelve a los ejemplos o consulta las historias completadas.",
+        "Nenhuma missão ativa. Volte aos exemplos ou veja as histórias concluídas.",
+        "Aucune quête en cours. Revenez aux exemples ou consultez les histoires terminées.",
+        "Keine aktiven Quests. Kehre zu den Beispielen zurück oder lies abgeschlossene Geschichten."
+      ]
+    },
+    {
+      "key": "sample.journal.empty.completed",
+      "values": [
+        "No completed stories yet. Your active quests are on the other tab.",
+        "Завершённых историй пока нет. Активные задания находятся на соседней вкладке.",
+        "Aún no hay historias completadas. Las misiones activas están en la otra pestaña.",
+        "Ainda não há histórias concluídas. As missões ativas estão na outra aba.",
+        "Aucune histoire terminée. Vos quêtes en cours sont dans l’autre onglet.",
+        "Noch keine abgeschlossenen Geschichten. Aktive Quests findest du im anderen Reiter."
+      ]
+    },
+    {
+      "key": "sample.journal.success",
+      "values": [
+        "Quest marked on your trail.",
+        "Задание отмечено на пути.",
+        "Misión marcada en tu ruta.",
+        "Missão marcada na sua trilha.",
+        "Quête indiquée sur votre chemin.",
+        "Quest auf deinem Weg markiert."
+      ]
+    },
+    {
+      "key": "sample.pending",
+      "values": [
+        "Please wait…",
+        "Подождите…",
+        "Un momento…",
+        "Aguarde…",
+        "Un instant…",
+        "Einen Moment…"
+      ]
+    },
+    {
+      "key": "sample.confirmed",
+      "values": [
+        "Done.",
+        "Готово.",
+        "Listo.",
+        "Pronto.",
+        "C’est fait.",
+        "Erledigt."
+      ]
+    },
+    {
+      "key": "sample.failed",
+      "values": [
+        "Could not complete this action. Try again.",
+        "Не удалось выполнить действие. Попробуйте ещё раз.",
+        "No se pudo completar la acción. Inténtalo de nuevo.",
+        "Não foi possível concluir a ação. Tente novamente.",
+        "Impossible de terminer cette action. Réessayez.",
+        "Die Aktion konnte nicht abgeschlossen werden. Versuche es erneut."
+      ]
+    },
+    {
+      "key": "sample.cancelled",
+      "values": [
+        "The request was cancelled. You can try again.",
+        "Запрос отменён. Можно повторить попытку.",
+        "La solicitud se canceló. Puedes intentarlo de nuevo.",
+        "A solicitação foi cancelada. Você pode tentar novamente.",
+        "La demande a été annulée. Vous pouvez réessayer.",
+        "Die Anfrage wurde abgebrochen. Du kannst es erneut versuchen."
+      ]
+    },
+    {
+      "key": "sample.retry",
+      "values": [
+        "Try again",
+        "Повторить попытку",
+        "Reintentar",
+        "Tentar novamente",
+        "Réessayer",
+        "Erneut versuchen"
+      ]
+    },
+    {
+      "key": "sample.dismiss",
+      "values": [
+        "Dismiss",
+        "Скрыть",
+        "Cerrar",
+        "Fechar",
+        "Fermer",
+        "Schließen"
+      ]
+    },
+    {
+      "key": "sample.notice.error",
+      "values": [
+        "Action not confirmed",
+        "Действие не подтверждено",
+        "Acción no confirmada",
+        "Ação não confirmada",
+        "Action non confirmée",
+        "Aktion nicht bestätigt"
+      ]
+    },
+    {
+      "key": "sample.notice.success",
+      "values": [
+        "Action confirmed",
+        "Действие подтверждено",
+        "Acción confirmada",
+        "Ação confirmada",
+        "Action confirmée",
+        "Aktion bestätigt"
+      ]
+    },
+    {
+      "key": "sample.demo.hint",
+      "values": [
+        "Local demo adapter • sample data • no real payments or game saves",
+        "Локальный демоадаптер • тестовые данные • без платежей и игровых сохранений",
+        "Adaptador local de demostración • datos de ejemplo • sin pagos ni partidas guardadas",
+        "Adaptador local de demonstração • dados de exemplo • sem pagamentos nem jogos salvos",
+        "Adaptateur local de démonstration • données fictives • aucun paiement ni sauvegarde de jeu",
+        "Lokaler Demo-Adapter • Beispieldaten • keine echten Zahlungen oder Spielstände"
+      ]
+    },
+    {
+      "key": "sample.adapter.hint",
+      "values": [
+        "Actions are confirmed by the connected game adapter.",
+        "Действия подтверждает подключённый игровой адаптер.",
+        "El adaptador del juego conectado confirma las acciones.",
+        "O adaptador de jogo conectado confirma as ações.",
+        "Les actions sont confirmées par l’adaptateur de jeu connecté.",
+        "Aktionen werden vom verbundenen Spieladapter bestätigt."
+      ]
+    },
+    {
+      "key": "sample.appearance",
+      "values": [
+        "Appearance",
+        "Оформление",
+        "Aspecto",
+        "Aparência",
+        "Apparence",
+        "Darstellung"
+      ]
+    },
+    {
+      "key": "sample.language",
+      "values": [
+        "Language",
+        "Язык",
+        "Idioma",
+        "Idioma",
+        "Langue",
+        "Sprache"
+      ]
+    },
+    {
+      "key": "sample.theme",
+      "values": [
+        "Theme",
+        "Тема",
+        "Tema",
+        "Tema",
+        "Thème",
+        "Farbschema"
+      ]
+    },
+    {
+      "key": "sample.text.size",
+      "values": [
+        "Text size",
+        "Размер текста",
+        "Tamaño del texto",
+        "Tamanho do texto",
+        "Taille du texte",
+        "Textgröße"
+      ]
+    },
+    {
+      "key": "sample.contrast",
+      "values": [
+        "High contrast",
+        "Высокий контраст",
+        "Alto contraste",
+        "Alto contraste",
+        "Contraste élevé",
+        "Hoher Kontrast"
+      ]
+    },
+    {
+      "key": "sample.fail.next",
+      "values": [
+        "Fail next demo request",
+        "Отклонить следующий демозапрос",
+        "Rechazar la próxima solicitud de ejemplo",
+        "Recusar a próxima solicitação de demonstração",
+        "Faire échouer la prochaine demande de démonstration",
+        "Nächste Demo-Anfrage fehlschlagen lassen"
+      ]
+    },
+    {
+      "key": "sample.demo.empty",
+      "values": [
+        "Load empty demo",
+        "Загрузить пустой пример",
+        "Cargar ejemplo vacío",
+        "Carregar exemplo vazio",
+        "Charger un exemple vide",
+        "Leeres Beispiel laden"
+      ]
+    },
+    {
+      "key": "sample.demo.restore",
+      "values": [
+        "Restore demo data",
+        "Вернуть демоданные",
+        "Restaurar datos de ejemplo",
+        "Restaurar dados de exemplo",
+        "Rétablir les données de démonstration",
+        "Demodaten wiederherstellen"
+      ]
+    },
+    {
+      "key": "sample.demo.failure",
+      "values": [
+        "Intentional demo failure. Nothing changed. Retry to ask the adapter again.",
+        "Намеренная ошибка деморежима. Ничего не изменено. Повторите запрос адаптеру.",
+        "Fallo de demostración intencionado. Nada cambió. Reintenta para consultar al adaptador.",
+        "Falha intencional de demonstração. Nada mudou. Tente consultar o adaptador novamente.",
+        "Échec volontaire de démonstration. Rien n’a changé. Réessayez auprès de l’adaptateur.",
+        "Absichtlicher Demo-Fehler. Nichts wurde geändert. Frage den Adapter erneut an."
+      ]
+    },
+    {
+      "key": "sample.back",
+      "values": [
+        "Back to examples",
+        "К списку примеров",
+        "Volver a los ejemplos",
+        "Voltar aos exemplos",
+        "Retour aux exemples",
+        "Zurück zu den Beispielen"
+      ]
+    },
+    {
+      "key": "sample.quest.garden.title",
+      "values": [
+        "The garden beyond the station where trains no longer stop",
+        "Сад за станцией, где давно не останавливаются поезда",
+        "El jardín tras la estación donde ya no paran los trenes",
+        "O jardim além da estação onde os trens não param mais",
+        "Le jardin derrière la gare où les trains ne s’arrêtent plus",
+        "Der Garten hinter dem Bahnhof, an dem keine Züge mehr halten"
+      ]
+    },
+    {
+      "key": "sample.quest.garden.body",
+      "values": [
+        "A caretaker left a note beneath the station clock. Follow the wind chimes past the locked waiting room. The path is longer than it first appears, so read the whole note before leaving.",
+        "Смотритель оставил записку под станционными часами. Идите на звук колокольчиков мимо закрытого зала ожидания. Дорога длиннее, чем кажется: прежде чем уходить, прочитайте записку целиком.",
+        "Un jardinero dejó una nota bajo el reloj de la estación. Sigue las campanillas junto a la sala de espera cerrada. El camino es más largo de lo que parece; lee toda la nota antes de salir.",
+        "Um zelador deixou um bilhete sob o relógio da estação. Siga os sinos de vento além da sala de espera trancada. O caminho é mais longo do que parece; leia o bilhete inteiro antes de partir.",
+        "Un gardien a laissé un mot sous l’horloge de la gare. Suivez les carillons au-delà de la salle d’attente fermée. Le chemin est plus long qu’il n’y paraît : lisez tout le mot avant de partir.",
+        "Ein Gärtner hat einen Zettel unter der Bahnhofsuhr hinterlassen. Folge dem Windspiel am verschlossenen Wartesaal vorbei. Der Weg ist länger als gedacht. Lies zuerst die ganze Nachricht."
+      ]
+    },
+    {
+      "key": "sample.quest.garden.objective",
+      "values": [
+        "Next step: find the garden gate and speak with the caretaker.",
+        "Следующий шаг: найдите калитку и поговорите со смотрителем.",
+        "Siguiente paso: encuentra la verja del jardín y habla con el jardinero.",
+        "Próximo passo: encontre o portão do jardim e fale com o zelador.",
+        "Prochaine étape : trouvez le portail du jardin et parlez au gardien.",
+        "Nächster Schritt: Finde das Gartentor und sprich mit dem Gärtner."
+      ]
+    },
+    {
+      "key": "sample.quest.lantern.title",
+      "values": [
+        "A light for the returning traveller",
+        "Огонёк для возвращающегося путника",
+        "Una luz para quien regresa",
+        "Uma luz para o viajante que retorna",
+        "Une lumière pour le voyageur de retour",
+        "Ein Licht für den heimkehrenden Wanderer"
+      ]
+    },
+    {
+      "key": "sample.quest.lantern.body",
+      "values": [
+        "The bridge keeper needs a lantern before dusk. The old path is quiet, but the river will not wait for morning.",
+        "Смотрителю моста нужен фонарь до сумерек. Старая тропа тиха, но река не станет ждать утра.",
+        "El guardián del puente necesita una linterna antes del anochecer. El viejo camino está tranquilo, pero el río no esperará hasta mañana.",
+        "O guardião da ponte precisa de uma lanterna antes do anoitecer. A velha trilha está calma, mas o rio não esperará até amanhã.",
+        "Le gardien du pont a besoin d’une lanterne avant la nuit. Le vieux sentier est calme, mais la rivière n’attendra pas le matin.",
+        "Der Brückenwärter braucht vor Einbruch der Dunkelheit eine Laterne. Der alte Pfad ist still, doch der Fluss wartet nicht bis morgen."
+      ]
+    },
+    {
+      "key": "sample.quest.lantern.objective",
+      "values": [
+        "Next step: bring the lantern to the bridge.",
+        "Следующий шаг: отнесите фонарь к мосту.",
+        "Siguiente paso: lleva la linterna al puente.",
+        "Próximo passo: leve a lanterna até a ponte.",
+        "Prochaine étape : apportez la lanterne au pont.",
+        "Nächster Schritt: Bringe die Laterne zur Brücke."
+      ]
+    },
+    {
+      "key": "sample.quest.parcel.title",
+      "values": [
+        "A parcel found its way",
+        "Посылка нашла дорогу",
+        "Un paquete llegó a su destino",
+        "Uma encomenda encontrou seu caminho",
+        "Un colis a trouvé son chemin",
+        "Ein Paket hat seinen Weg gefunden"
+      ]
+    },
+    {
+      "key": "sample.quest.parcel.body",
+      "values": [
+        "The baker’s parcel waited at the wrong doorstep. It is with its owner now.",
+        "Посылка пекаря лежала у чужого порога. Теперь она у хозяина.",
+        "El paquete del panadero esperaba en una puerta equivocada. Ya está con su dueño.",
+        "A encomenda do padeiro esperava na porta errada. Agora está com seu dono.",
+        "Le colis du boulanger attendait devant la mauvaise porte. Il est maintenant chez son destinataire.",
+        "Das Paket des Bäckers lag vor der falschen Tür. Jetzt ist es bei seinem Besitzer."
+      ]
+    },
+    {
+      "key": "sample.quest.parcel.objective",
+      "values": [
+        "Outcome: the bakery window is bright again.",
+        "Итог: окно пекарни снова светится.",
+        "Resultado: la ventana de la panadería vuelve a brillar.",
+        "Resultado: a janela da padaria voltou a brilhar.",
+        "Résultat : la vitrine de la boulangerie brille à nouveau.",
+        "Ergebnis: Das Fenster der Bäckerei leuchtet wieder."
+      ]
+    },
+    {
+      "key": "sample.shop.title",
+      "values": [
+        "The wayside shop",
+        "Придорожная лавка",
+        "La tienda del camino",
+        "A loja à beira da estrada",
+        "La boutique du chemin",
+        "Der Laden am Wegesrand"
+      ]
+    },
+    {
+      "key": "sample.shop.balance",
+      "values": [
+        "Coins: {0}",
+        "Монеты: {0}",
+        "Monedas: {0}",
+        "Moedas: {0}",
+        "Pièces : {0}",
+        "Münzen: {0}"
+      ]
+    },
+    {
+      "key": "sample.shop.price.stock",
+      "values": [
+        "Price (coins): {0} · In stock: {1}",
+        "Цена (монеты): {0} · В наличии: {1}",
+        "Precio (monedas): {0} · Existencias: {1}",
+        "Preço (moedas): {0} · Em estoque: {1}",
+        "Prix (pièces) : {0} · Stock : {1}",
+        "Preis (Münzen): {0} · Vorrat: {1}"
+      ]
+    },
+    {
+      "key": "sample.shop.quantity",
+      "values": [
+        "Quantity: {0}",
+        "Количество: {0}",
+        "Cantidad: {0}",
+        "Quantidade: {0}",
+        "Quantité : {0}",
+        "Anzahl: {0}"
+      ]
+    },
+    {
+      "key": "sample.shop.total",
+      "values": [
+        "Total (coins): {0}",
+        "Итого (монеты): {0}",
+        "Total (monedas): {0}",
+        "Total (moedas): {0}",
+        "Total (pièces) : {0}",
+        "Gesamt (Münzen): {0}"
+      ]
+    },
+    {
+      "key": "sample.shop.less",
+      "values": [
+        "Less",
+        "Меньше",
+        "Menos",
+        "Menos",
+        "Moins",
+        "Weniger"
+      ]
+    },
+    {
+      "key": "sample.shop.more",
+      "values": [
+        "More",
+        "Больше",
+        "Más",
+        "Mais",
+        "Plus",
+        "Mehr"
+      ]
+    },
+    {
+      "key": "sample.shop.buy",
+      "values": [
+        "Buy",
+        "Купить",
+        "Comprar",
+        "Comprar",
+        "Acheter",
+        "Kaufen"
+      ]
+    },
+    {
+      "key": "sample.shop.empty",
+      "values": [
+        "The shelves are empty. Return to the example list or restore the local demo data.",
+        "Полки пусты. Вернитесь к списку примеров или восстановите локальные демоданные.",
+        "Los estantes están vacíos. Vuelve a los ejemplos o restaura los datos de demostración.",
+        "As prateleiras estão vazias. Volte aos exemplos ou restaure os dados de demonstração.",
+        "Les étagères sont vides. Revenez aux exemples ou rétablissez les données de démonstration.",
+        "Die Regale sind leer. Kehre zur Beispielsammlung zurück oder stelle die Demodaten wieder her."
+      ]
+    },
+    {
+      "key": "sample.shop.sold.out",
+      "values": [
+        "Sold out. Choose another item.",
+        "Распродано. Выберите другой товар.",
+        "Agotado. Elige otro artículo.",
+        "Esgotado. Escolha outro item.",
+        "Épuisé. Choisissez un autre article.",
+        "Ausverkauft. Wähle einen anderen Artikel."
+      ]
+    },
+    {
+      "key": "sample.shop.unaffordable",
+      "values": [
+        "Not enough coins or stock for this quantity. Choose less or select another item.",
+        "Не хватает монет или товара для этого количества. Уменьшите количество или выберите другой товар.",
+        "No hay suficientes monedas o existencias. Reduce la cantidad o elige otro artículo.",
+        "Não há moedas ou estoque suficientes. Reduza a quantidade ou escolha outro item.",
+        "Pièces ou stock insuffisants. Réduisez la quantité ou choisissez un autre article.",
+        "Nicht genug Münzen oder Vorrat. Verringere die Anzahl oder wähle einen anderen Artikel."
+      ]
+    },
+    {
+      "key": "sample.shop.request.hint",
+      "values": [
+        "The adapter checks stock and funds before confirming.",
+        "Адаптер проверит наличие и средства перед подтверждением.",
+        "El adaptador comprueba las existencias y los fondos antes de confirmar.",
+        "O adaptador verifica o estoque e o saldo antes de confirmar.",
+        "L’adaptateur vérifie le stock et les fonds avant de confirmer.",
+        "Der Adapter prüft Vorrat und Guthaben vor der Bestätigung."
+      ]
+    },
+    {
+      "key": "sample.shop.success",
+      "values": [
+        "Purchase complete. Your coins and stock are up to date.",
+        "Покупка завершена. Монеты и запас обновлены.",
+        "Compra completada. Las monedas y existencias están actualizadas.",
+        "Compra concluída. As moedas e o estoque foram atualizados.",
+        "Achat effectué. Les pièces et le stock sont à jour.",
+        "Kauf abgeschlossen. Münzen und Vorrat sind aktualisiert."
+      ]
+    },
+    {
+      "key": "sample.item.tonic.title",
+      "values": [
+        "Garden tonic",
+        "Садовый тоник",
+        "Tónico del jardín",
+        "Tônico do jardim",
+        "Tonique du jardin",
+        "Gartentonikum"
+      ]
+    },
+    {
+      "key": "sample.item.tonic.body",
+      "values": [
+        "A small bottle from the caretaker’s shelf. A cool blue glow shines through the glass.",
+        "Маленький флакон с полки смотрителя. Сквозь стекло струится прохладный голубой свет.",
+        "Una botellita del estante del jardinero. Un resplandor azul y frío atraviesa el cristal.",
+        "Um frasco da prateleira do zelador. Um brilho azul e frio atravessa o vidro.",
+        "Un petit flacon de l’étagère du gardien. Une lueur bleue et froide traverse le verre.",
+        "Eine kleine Flasche aus dem Regal des Gärtners. Ein kühles blaues Licht schimmert durch das Glas."
+      ]
+    },
+    {
+      "key": "sample.item.seed.title",
+      "values": [
+        "Seeds for a quieter tomorrow",
+        "Семена для более тихого завтра",
+        "Semillas para un mañana más tranquilo",
+        "Sementes para um amanhã mais tranquilo",
+        "Des graines pour un lendemain plus paisible",
+        "Samen für ein ruhigeres Morgen"
+      ]
+    },
+    {
+      "key": "sample.item.seed.body",
+      "values": [
+        "A soft pouch of golden seeds, gathered for the garden beyond the station. Plant them where the morning light falls.",
+        "Мягкий мешочек золотистых семян для сада за станцией. Посадите их там, куда падает утренний свет.",
+        "Una suave bolsita de semillas doradas para el jardín tras la estación. Plántalas donde llegue la luz de la mañana.",
+        "Uma bolsinha macia de sementes douradas para o jardim além da estação. Plante-as onde bate a luz da manhã.",
+        "Un sachet souple de graines dorées pour le jardin derrière la gare. Semez-les là où tombe la lumière du matin.",
+        "Ein weicher Beutel mit goldenen Samen für den Garten hinter dem Bahnhof. Pflanze sie dort, wo das Morgenlicht hinfällt."
+      ]
+    },
+    {
+      "key": "sample.item.relic.title",
+      "values": [
+        "The bridge keeper’s violet crystal",
+        "Фиолетовый кристалл смотрителя моста",
+        "El cristal violeta del guardián del puente",
+        "O cristal violeta do guardião da ponte",
+        "Le cristal violet du gardien du pont",
+        "Der violette Kristall des Brückenwärters"
+      ]
+    },
+    {
+      "key": "sample.item.relic.body",
+      "values": [
+        "An old violet crystal in a bronze stand. The bridge keeper says it remembers every traveller who crossed at dusk.",
+        "Старинный фиолетовый кристалл на бронзовой подставке. Смотритель моста говорит, что он помнит всех, кто переходил мост в сумерках.",
+        "Un viejo cristal violeta en un soporte de bronce. El guardián dice que recuerda a cada viajero que cruzó el puente al anochecer.",
+        "Um antigo cristal violeta em um suporte de bronze. O guardião diz que ele se lembra de cada viajante que cruzou a ponte ao anoitecer.",
+        "Un vieux cristal violet sur un socle de bronze. Le gardien dit qu’il se souvient de chaque voyageur ayant traversé le pont au crépuscule.",
+        "Ein alter violetter Kristall auf einem Bronzesockel. Der Brückenwärter sagt, er erinnere sich an alle Reisenden, die in der Dämmerung die Brücke überquert haben."
+      ]
+    },
+    {
+      "key": "sample.cancel",
+      "values": [
+        "Cancel",
+        "Отмена",
+        "Cancelar",
+        "Cancelar",
+        "Annuler",
+        "Abbrechen"
+      ]
+    },
+    {
+      "key": "sample.abandon.title",
+      "values": [
+        "Abandon a quest?",
+        "Отказаться от задания?",
+        "¿Abandonar una misión?",
+        "Abandonar uma missão?",
+        "Abandonner une quête ?",
+        "Eine Quest aufgeben?"
+      ]
+    },
+    {
+      "key": "sample.abandon.open",
+      "values": [
+        "Abandon quest…",
+        "Отказаться от задания…",
+        "Abandonar misión…",
+        "Abandonar missão…",
+        "Abandonner la quête…",
+        "Quest aufgeben…"
+      ]
+    },
+    {
+      "key": "sample.abandon.confirm",
+      "values": [
+        "Abandon quest",
+        "Отказаться от задания",
+        "Abandonar misión",
+        "Abandonar missão",
+        "Abandonner la quête",
+        "Quest aufgeben"
+      ]
+    },
+    {
+      "key": "sample.abandon.close.pending",
+      "values": [
+        "Close; request continues",
+        "Закрыть; запрос продолжается",
+        "Cerrar; la solicitud continúa",
+        "Fechar; solicitação em andamento",
+        "Fermer ; la demande continue",
+        "Schließen; Anfrage läuft weiter"
+      ]
+    },
+    {
+      "key": "sample.abandon.before.confirm",
+      "values": [
+        "Cancel to keep the quest.",
+        "Отмена сохранит задание.",
+        "Cancela para conservar la misión.",
+        "Cancele para manter a missão.",
+        "Annulez pour garder la quête.",
+        "Abbrechen, um die Quest zu behalten."
+      ]
+    },
+    {
+      "key": "sample.abandon.success",
+      "values": [
+        "Quest removed from the journal.",
+        "Задание удалено из журнала.",
+        "Misión eliminada del diario.",
+        "Missão removida do diário.",
+        "Quête retirée du journal.",
+        "Quest aus dem Tagebuch entfernt."
+      ]
+    },
+    {
+      "key": "sample.abandon.long.body",
+      "values": [
+        "You are reviewing “{0}”.\n\nLeaving a promise unfinished deserves a moment of thought. Read the whole description before deciding. In this local example, a confirmed request removes the selected quest from the demonstration list and clears its tracking marker if it had one. It does not alter a real game, save file, reward or payment.\n\nIn your game, the external quest adapter must explain and enforce its own consequences. It should validate the quest again when the request arrives and return an authoritative result. The interface must not assume that pressing Confirm succeeded. If the adapter reports an error, the dialog stays available so you can retry or cancel.\n\nCancel or Escape before confirmation returns to the same selected quest without sending a request. If a request is already pending, closing this dialog only closes the window: the adapter continues, and its result will appear when available. Closing is not a promise of rollback.\n\nYou can take your time. Scroll to read this entire message, then choose Cancel or Confirm abandonment.",
+        "Вы рассматриваете отказ от задания «{0}».\n\nПрежде чем оставить обещание невыполненным, стоит немного подумать. Прочитайте описание целиком. В этом локальном примере подтверждённый запрос удаляет выбранное задание из демонстрационного списка и снимает его метку отслеживания, если она была. Настоящая игра, сохранения, награды и платежи не изменяются.\n\nВ вашей игре внешний адаптер заданий должен объяснять и обеспечивать собственные последствия отказа. Он повторно проверяет задание при получении запроса и возвращает достоверный результат. Интерфейс не считает нажатие кнопки подтверждением успеха. Если адаптер сообщит об ошибке, окно останется доступным для повторной попытки или отмены.\n\nОтмена или Escape до подтверждения возвращают к тому же выбранному заданию, не отправляя запрос. Если запрос уже выполняется, закрытие этого окна убирает только окно: адаптер продолжает работу, а результат появится после ответа. Закрытие не гарантирует откат операции.\n\nНе торопитесь. Прокрутите сообщение до конца, затем выберите отмену или подтверждение отказа.",
+        "Estás revisando «{0}».\n\nAntes de dejar una promesa sin cumplir, tómate un momento. Lee toda la descripción. En este ejemplo local, una solicitud confirmada elimina la misión seleccionada de la lista de demostración y quita su marcador de seguimiento. No modifica un juego real, una partida guardada, una recompensa ni un pago.\n\nEn tu juego, el adaptador externo debe explicar y aplicar sus propias consecuencias. Debe validar de nuevo la misión al recibir la solicitud y devolver un resultado definitivo. La interfaz no da por hecho que pulsar Confirmar haya funcionado. Si el adaptador informa de un error, el diálogo permite reintentar o cancelar.\n\nCancelar o pulsar Escape antes de confirmar vuelve a la misma misión sin enviar una solicitud. Si la solicitud ya está pendiente, cerrar el diálogo solo cierra la ventana: el adaptador continúa y mostrará el resultado cuando esté disponible. Cerrar no garantiza deshacer la operación.\n\nNo hay prisa. Desplázate para leer todo el mensaje y elige «Cancelar» o «Abandonar misión».",
+        "Você está revisando “{0}”.\n\nAntes de deixar uma promessa por cumprir, pense um pouco. Leia toda a descrição. Neste exemplo local, uma solicitação confirmada remove a missão selecionada da lista de demonstração e limpa seu marcador de acompanhamento. Ela não altera um jogo real, arquivo salvo, recompensa ou pagamento.\n\nNo seu jogo, o adaptador externo de missões deve explicar e aplicar suas próprias consequências. Ele deve validar a missão novamente ao receber a solicitação e retornar um resultado oficial. A interface não presume sucesso ao pressionar Confirmar. Se o adaptador informar um erro, o diálogo continua disponível para tentar novamente ou cancelar.\n\nCancelar ou pressionar Escape antes da confirmação retorna à mesma missão sem enviar uma solicitação. Se uma solicitação já estiver em andamento, fechar este diálogo apenas fecha a janela: o adaptador continua e o resultado aparece quando estiver disponível. Fechar não garante desfazer a operação.\n\nSem pressa. Role para ler a mensagem inteira e escolha “Cancelar” ou “Abandonar missão”.",
+        "Vous examinez « {0} ».\n\nAvant de laisser une promesse inachevée, prenez un instant. Lisez toute la description. Dans cet exemple local, une demande confirmée retire la quête choisie de la liste de démonstration et efface son marqueur de suivi. Elle ne modifie aucun jeu réel, fichier de sauvegarde, récompense ou paiement.\n\nDans votre jeu, l’adaptateur externe doit expliquer et appliquer ses propres conséquences. Il doit vérifier à nouveau la quête à la réception de la demande et renvoyer un résultat faisant autorité. L’interface ne suppose pas qu’un clic sur Confirmer a réussi. Si l’adaptateur signale une erreur, la boîte de dialogue reste disponible pour réessayer ou annuler.\n\nAnnuler ou appuyer sur Échap avant la confirmation revient à la même quête sans envoyer de demande. Si une demande est déjà en cours, fermer cette boîte ne ferme que la fenêtre : l’adaptateur continue et son résultat apparaîtra dès qu’il sera disponible. Fermer ne garantit pas l’annulation de l’opération.\n\nPrenez votre temps. Faites défiler le message entier, puis choisissez « Annuler » ou « Abandonner la quête ».",
+        "Du prüfst „{0}“.\n\nBevor du ein Versprechen unerfüllt lässt, nimm dir einen Moment. Lies die ganze Beschreibung. In diesem lokalen Beispiel entfernt eine bestätigte Anfrage die ausgewählte Quest aus der Demoliste und löscht ihre Verfolgungsmarkierung. Ein echtes Spiel, ein Spielstand, eine Belohnung oder Zahlung wird dadurch nicht verändert.\n\nIn deinem Spiel muss der externe Questadapter seine eigenen Folgen erklären und umsetzen. Er sollte die Quest beim Eingang der Anfrage erneut prüfen und ein verbindliches Ergebnis zurückgeben. Die Oberfläche nimmt nach einem Klick auf Bestätigen keinen Erfolg an. Meldet der Adapter einen Fehler, bleibt der Dialog zum Wiederholen oder Abbrechen verfügbar.\n\nAbbrechen oder Escape vor der Bestätigung kehrt ohne Anfrage zur gleichen Quest zurück. Läuft die Anfrage bereits, schließt das Schließen dieses Dialogs nur das Fenster: Der Adapter arbeitet weiter und zeigt das Ergebnis an, sobald es vorliegt. Schließen garantiert keine Rücknahme.\n\nLass dir Zeit. Scrolle durch die ganze Nachricht und wähle dann „Abbrechen“ oder „Quest aufgeben“."
+      ]
+    },
+    {
+      "key": "sample.abandon.body",
+      "values": [
+        "Abandon “{0}”?\n\nThe quest and its tracking marker will leave your journal. After confirmation, closing this window will not stop the request.",
+        "Отказаться от задания «{0}»?\n\nЗадание и его метка исчезнут из журнала. После подтверждения закрытие окна не остановит запрос.",
+        "¿Abandonar «{0}»?\n\nLa misión y su marcador desaparecerán del diario. Tras confirmar, cerrar esta ventana no detendrá la solicitud.",
+        "Abandonar “{0}”?\n\nA missão e seu marcador sairão do diário. Após confirmar, fechar esta janela não interromperá a solicitação.",
+        "Abandonner « {0} » ?\n\nLa quête et son repère seront retirés du journal. Après confirmation, fermer cette fenêtre n’arrêtera pas la demande.",
+        "„{0}“ aufgeben?\n\nDie Quest und ihre Markierung werden aus dem Tagebuch entfernt. Nach der Bestätigung stoppt das Schließen dieses Fensters die Anfrage nicht."
+      ]
+    },
+    {
+      "key": "sample.demo.long.confirmation",
+      "values": [
+        "Long confirmation text (test)",
+        "Длинный текст подтверждения (тест)",
+        "Confirmación con texto largo (prueba)",
+        "Confirmação com texto longo (teste)",
+        "Texte de confirmation long (test)",
+        "Langer Bestätigungstext (Test)"
+      ]
+    }
+  ]
+}

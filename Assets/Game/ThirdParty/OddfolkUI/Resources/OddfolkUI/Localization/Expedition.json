@@ -1,0 +1,2237 @@
+{
+  "entries": [
+    {
+      "key": "expedition.copy.saved.progress.could.not.be.read.this.session.will.not.overwrite.it.reset.can.ex",
+      "values": [
+        "Saved progress could not be read. This session will not overwrite it. Reset can explicitly replace the unreadable save.",
+        "Не удалось прочитать прогресс. Эта сессия не заменит его. Явно заменить сохранение можно через сброс.",
+        "No se ha podido leer el progreso guardado. Esta sesión no lo sobrescribirá. Puedes restablecerlo para sustituir expresamente la partida ilegible.",
+        "Não foi possível ler o progresso salvo. Esta sessão não o substituirá. A opção de reiniciar permite substituir explicitamente o arquivo salvo ilegível.",
+        "La progression sauvegardée est illisible. Cette session ne l’écrasera pas. Une réinitialisation permet de remplacer volontairement la sauvegarde illisible.",
+        "Der gespeicherte Fortschritt konnte nicht gelesen werden. Diese Sitzung überschreibt ihn nicht. Durch Zurücksetzen kannst du den unlesbaren Spielstand ausdrücklich ersetzen."
+      ]
+    },
+    {
+      "key": "expedition.copy.replace.the.unreadable.save",
+      "values": [
+        "Replace the unreadable save?",
+        "Заменить нечитаемое сохранение?",
+        "¿Sustituir la partida ilegible?",
+        "Substituir o arquivo salvo ilegível?",
+        "Remplacer la sauvegarde illisible ?",
+        "Unlesbaren Spielstand ersetzen?"
+      ]
+    },
+    {
+      "key": "expedition.copy.this.replaces.saved.sample.progress.for.all.three.worlds.with.this.session.cance",
+      "values": [
+        "This replaces saved sample progress for all three worlds with this session. Cancel keeps the existing unreadable save.",
+        "Прогресс всех трёх миров будет заменён этой сессией. Отмена сохранит исходные данные.",
+        "Se sustituirá el progreso guardado de los tres mundos de la demo por el de esta sesión. Si cancelas, se conservará la partida ilegible.",
+        "O progresso salvo dos três mundos da demonstração será substituído pelo desta sessão. Cancelar mantém o arquivo salvo ilegível existente.",
+        "La progression sauvegardée des trois mondes de la démo sera remplacée par celle de cette session. Annuler conserve la sauvegarde illisible existante.",
+        "Der gespeicherte Demofortschritt aller drei Welten wird durch den Fortschritt dieser Sitzung ersetzt. Abbrechen behält den vorhandenen unlesbaren Spielstand bei."
+      ]
+    },
+    {
+      "key": "expedition.copy.replace.saved.sample",
+      "values": [
+        "Replace saved sample",
+        "Заменить сохранение",
+        "Sustituir progreso guardado",
+        "Substituir progresso salvo",
+        "Remplacer la sauvegarde",
+        "Spielstand ersetzen"
+      ]
+    },
+    {
+      "key": "expedition.copy.inventory",
+      "values": [
+        "Inventory",
+        "Инвентарь",
+        "Inventario",
+        "Inventário",
+        "Inventaire",
+        "Inventar"
+      ]
+    },
+    {
+      "key": "expedition.copy.local.map",
+      "values": [
+        "Local map",
+        "Карта местности",
+        "Mapa local",
+        "Mapa local",
+        "Carte locale",
+        "Umgebungskarte"
+      ]
+    },
+    {
+      "key": "expedition.copy.conversation",
+      "values": [
+        "Conversation",
+        "Разговор",
+        "Conversación",
+        "Conversa",
+        "Conversation",
+        "Gespräch"
+      ]
+    },
+    {
+      "key": "expedition.copy.bag",
+      "values": [
+        "Bag",
+        "Рюкзак",
+        "Mochila",
+        "Mochila",
+        "Sac",
+        "Tasche"
+      ]
+    },
+    {
+      "key": "expedition.copy.map",
+      "values": [
+        "Map",
+        "Карта",
+        "Mapa",
+        "Mapa",
+        "Carte",
+        "Karte"
+      ]
+    },
+    {
+      "key": "expedition.copy.talk",
+      "values": [
+        "Talk",
+        "Диалог",
+        "Diálogo",
+        "Diálogo",
+        "Dialogue",
+        "Dialog"
+      ]
+    },
+    {
+      "key": "expedition.copy.expedition",
+      "values": [
+        "Expedition",
+        "Путешествие",
+        "Expedición",
+        "Expedição",
+        "Expédition",
+        "Expedition"
+      ]
+    },
+    {
+      "key": "expedition.copy.close",
+      "values": [
+        "Close",
+        "Закрыть",
+        "Cerrar",
+        "Fechar",
+        "Fermer",
+        "Schließen"
+      ]
+    },
+    {
+      "key": "expedition.copy.back.to.kit",
+      "values": [
+        "Back to kit",
+        "К набору UI",
+        "Volver al kit",
+        "Voltar ao kit",
+        "Retour au kit",
+        "Zurück zum Kit"
+      ]
+    },
+    {
+      "key": "expedition.copy.world",
+      "values": [
+        "World",
+        "Мир",
+        "Mundo",
+        "Mundo",
+        "Monde",
+        "Welt"
+      ]
+    },
+    {
+      "key": "expedition.copy.preview.controls.outside.the.game.window",
+      "values": [
+        "Preview controls · outside the game window",
+        "Управление предпросмотром · вне игрового окна",
+        "Controles de vista previa · fuera de la ventana del juego",
+        "Controles de prévia · fora da janela do jogo",
+        "Commandes d’aperçu · hors de la fenêtre de jeu",
+        "Vorschausteuerung · außerhalb des Spielfensters"
+      ]
+    },
+    {
+      "key": "expedition.copy.show.preview.controls",
+      "values": [
+        "Show preview controls",
+        "Настройки предпросмотра",
+        "Mostrar controles de vista previa",
+        "Mostrar controles de prévia",
+        "Afficher les commandes d’aperçu",
+        "Vorschausteuerung anzeigen"
+      ]
+    },
+    {
+      "key": "expedition.copy.hide.preview.controls",
+      "values": [
+        "Hide preview controls",
+        "Скрыть настройки предпросмотра",
+        "Ocultar controles de vista previa",
+        "Ocultar controles de prévia",
+        "Masquer les commandes d’aperçu",
+        "Vorschausteuerung ausblenden"
+      ]
+    },
+    {
+      "key": "expedition.copy.conversation.presentation",
+      "values": [
+        "Conversation presentation",
+        "Вид разговора",
+        "Presentación de la conversación",
+        "Apresentação da conversa",
+        "Présentation de la conversation",
+        "Gesprächsdarstellung"
+      ]
+    },
+    {
+      "key": "expedition.copy.in.scene",
+      "values": [
+        "In scene",
+        "В сцене",
+        "En la escena",
+        "Na cena",
+        "Dans la scène",
+        "In der Szene"
+      ]
+    },
+    {
+      "key": "expedition.copy.portrait.window",
+      "values": [
+        "Portrait window",
+        "Окно с портретом",
+        "Ventana con retrato",
+        "Janela com retrato",
+        "Fenêtre avec portrait",
+        "Porträtfenster"
+      ]
+    },
+    {
+      "key": "expedition.copy.reset.this.world",
+      "values": [
+        "Reset this world",
+        "Сбросить этот мир",
+        "Reiniciar este mundo",
+        "Reiniciar este mundo",
+        "Réinitialiser ce monde",
+        "Diese Welt zurücksetzen"
+      ]
+    },
+    {
+      "key": "expedition.copy.start.this.world.again",
+      "values": [
+        "Start this world again?",
+        "Начать этот мир заново?",
+        "¿Empezar este mundo de nuevo?",
+        "Recomeçar este mundo?",
+        "Recommencer ce monde ?",
+        "Diese Welt neu beginnen?"
+      ]
+    },
+    {
+      "key": "expedition.copy.this.clears.only.this.world.s.sample.progress.the.other.worlds.are.kept",
+      "values": [
+        "This clears only this world’s sample progress. The other worlds are kept.",
+        "Сбросится только прогресс этого мира. Другие миры сохранятся.",
+        "Solo se borrará el progreso de este mundo en la demo. Los demás mundos se conservarán.",
+        "Isso apaga apenas o progresso deste mundo na demonstração. Os outros mundos serão mantidos.",
+        "Seule la progression de ce monde dans la démo sera effacée. Les autres mondes seront conservés.",
+        "Nur der Demofortschritt dieser Welt wird gelöscht. Die anderen Welten bleiben erhalten."
+      ]
+    },
+    {
+      "key": "expedition.copy.keep.progress",
+      "values": [
+        "Keep progress",
+        "Оставить прогресс",
+        "Conservar progreso",
+        "Manter progresso",
+        "Garder la progression",
+        "Fortschritt behalten"
+      ]
+    },
+    {
+      "key": "expedition.copy.reset.progress",
+      "values": [
+        "Reset progress",
+        "Сбросить прогресс",
+        "Restablecer progreso",
+        "Reiniciar progresso",
+        "Réinitialiser la progression",
+        "Fortschritt zurücksetzen"
+      ]
+    },
+    {
+      "key": "expedition.copy.ui.sample.three.independent.worlds",
+      "values": [
+        "UI sample · three independent worlds",
+        "UI-пример · три независимых мира",
+        "Demo de interfaz · tres mundos independientes",
+        "Demonstração de interface · três mundos independentes",
+        "Démo d’interface · trois mondes indépendants",
+        "UI-Demo · drei unabhängige Welten"
+      ]
+    },
+    {
+      "key": "expedition.copy.one.interface.three.worlds",
+      "values": [
+        "One interface · three worlds",
+        "Один интерфейс · три мира",
+        "Una interfaz · tres mundos",
+        "Uma interface · três mundos",
+        "Une interface · trois mondes",
+        "Eine Oberfläche · drei Welten"
+      ]
+    },
+    {
+      "key": "expedition.copy.item.details",
+      "values": [
+        "Item details",
+        "Описание предмета",
+        "Detalles del objeto",
+        "Detalhes do item",
+        "Détails de l’objet",
+        "Gegenstandsdetails"
+      ]
+    },
+    {
+      "key": "expedition.copy.equipment",
+      "values": [
+        "Equipment",
+        "Снаряжение",
+        "Equipo",
+        "Equipamento",
+        "Équipement",
+        "Ausrüstung"
+      ]
+    },
+    {
+      "key": "expedition.copy.key.item",
+      "values": [
+        "Key item",
+        "Ключевой предмет",
+        "Objeto clave",
+        "Item-chave",
+        "Objet clé",
+        "Schlüsselgegenstand"
+      ]
+    },
+    {
+      "key": "expedition.copy.quest.material",
+      "values": [
+        "Quest material",
+        "Материал задания",
+        "Material de misión",
+        "Material de missão",
+        "Matériau de quête",
+        "Questmaterial"
+      ]
+    },
+    {
+      "key": "expedition.copy.consumable",
+      "values": [
+        "Consumable",
+        "Расходный предмет",
+        "Consumible",
+        "Consumível",
+        "Consommable",
+        "Verbrauchsgegenstand"
+      ]
+    },
+    {
+      "key": "expedition.copy.keepsake",
+      "values": [
+        "Keepsake",
+        "Памятный предмет",
+        "Recuerdo",
+        "Lembrança",
+        "Souvenir",
+        "Andenken"
+      ]
+    },
+    {
+      "key": "expedition.copy.empty",
+      "values": [
+        "Empty",
+        "Пусто",
+        "Vacío",
+        "Vazio",
+        "Vide",
+        "Leer"
+      ]
+    },
+    {
+      "key": "expedition.copy.equipped",
+      "values": [
+        "Equipped",
+        "В руках",
+        "Equipado",
+        "Equipado",
+        "Équipé",
+        "Ausgerüstet"
+      ]
+    },
+    {
+      "key": "expedition.copy.selected",
+      "values": [
+        "Selected",
+        "Выбрано",
+        "Seleccionado",
+        "Selecionado",
+        "Sélectionné",
+        "Ausgewählt"
+      ]
+    },
+    {
+      "key": "expedition.copy.quantity",
+      "values": [
+        "Quantity",
+        "Количество",
+        "Cantidad",
+        "Quantidade",
+        "Quantité",
+        "Anzahl"
+      ]
+    },
+    {
+      "key": "expedition.copy.equip",
+      "values": [
+        "Equip",
+        "Взять в руки",
+        "Equipar",
+        "Equipar",
+        "Équiper",
+        "Ausrüsten"
+      ]
+    },
+    {
+      "key": "expedition.copy.put.away",
+      "values": [
+        "Put away",
+        "Убрать",
+        "Guardar",
+        "Guardar",
+        "Ranger",
+        "Wegstecken"
+      ]
+    },
+    {
+      "key": "expedition.copy.use",
+      "values": [
+        "Use",
+        "Использовать",
+        "Usar",
+        "Usar",
+        "Utiliser",
+        "Benutzen"
+      ]
+    },
+    {
+      "key": "expedition.copy.find.on.map",
+      "values": [
+        "Find on map",
+        "Найти на карте",
+        "Buscar en el mapa",
+        "Encontrar no mapa",
+        "Trouver sur la carte",
+        "Auf der Karte finden"
+      ]
+    },
+    {
+      "key": "expedition.copy.return.to.the.keeper.to.earn.this",
+      "values": [
+        "Return to the keeper to earn this.",
+        "Вернитесь к хранителю за наградой.",
+        "Vuelve con el guardián para conseguirlo.",
+        "Volte ao guardião para receber isto.",
+        "Retourne voir le gardien pour l’obtenir.",
+        "Kehre zum Hüter zurück, um dies zu erhalten."
+      ]
+    },
+    {
+      "key": "expedition.copy.energy.is.already.full",
+      "values": [
+        "Energy is already full.",
+        "Энергия уже полная.",
+        "Ya tienes la energía al máximo.",
+        "A energia já está no máximo.",
+        "L’énergie est déjà au maximum.",
+        "Die Energie ist bereits voll."
+      ]
+    },
+    {
+      "key": "expedition.copy.no.uses.left",
+      "values": [
+        "No uses left.",
+        "Больше не осталось.",
+        "No quedan usos.",
+        "Não há usos restantes.",
+        "Il ne reste plus d’utilisations.",
+        "Keine Anwendungen mehr übrig."
+      ]
+    },
+    {
+      "key": "expedition.copy.gather.at.the.resource.waypoint",
+      "values": [
+        "Gather at the resource waypoint.",
+        "Собирайте у отмеченного места.",
+        "Recoge recursos en el punto de recolección.",
+        "Colete no ponto de coleta.",
+        "Récupère les ressources au lieu de récolte.",
+        "Sammle an der Sammelstelle."
+      ]
+    },
+    {
+      "key": "expedition.copy.key.is.kept.after.use",
+      "values": [
+        "Key is kept after use",
+        "Ключ останется после использования",
+        "La llave se conserva tras usarla",
+        "A chave é mantida após o uso",
+        "La clé est conservée après utilisation",
+        "Der Schlüssel bleibt nach Gebrauch erhalten"
+      ]
+    },
+    {
+      "key": "expedition.copy.choose.an.item.to.inspect.or.use.it",
+      "values": [
+        "Choose an item to inspect or use it.",
+        "Выберите предмет для осмотра или использования.",
+        "Elige un objeto para inspeccionarlo o usarlo.",
+        "Escolha um item para inspecioná-lo ou usá-lo.",
+        "Choisis un objet pour l’examiner ou l’utiliser.",
+        "Wähle einen Gegenstand zum Untersuchen oder Benutzen."
+      ]
+    },
+    {
+      "key": "expedition.copy.nothing.here.yet",
+      "values": [
+        "Nothing here yet",
+        "Здесь пока пусто",
+        "Aquí no hay nada todavía",
+        "Ainda não há nada aqui",
+        "Rien ici pour l’instant",
+        "Hier ist noch nichts"
+      ]
+    },
+    {
+      "key": "expedition.copy.inventory.slots",
+      "values": [
+        "Inventory slots",
+        "Ячейки инвентаря",
+        "Espacios del inventario",
+        "Espaços do inventário",
+        "Emplacements d’inventaire",
+        "Inventarplätze"
+      ]
+    },
+    {
+      "key": "expedition.copy.current.task",
+      "values": [
+        "Current task",
+        "Текущее задание",
+        "Tarea actual",
+        "Tarefa atual",
+        "Tâche actuelle",
+        "Aktuelle Aufgabe"
+      ]
+    },
+    {
+      "key": "expedition.copy.meet.the.keeper",
+      "values": [
+        "Meet the keeper",
+        "Встретьте хранителя",
+        "Conoce al guardián",
+        "Encontre o guardião",
+        "Rencontre le gardien",
+        "Triff den Hüter"
+      ]
+    },
+    {
+      "key": "expedition.copy.gathering",
+      "values": [
+        "Gathering",
+        "Сбор припасов",
+        "Recolección",
+        "Coleta",
+        "Récolte",
+        "Sammeln"
+      ]
+    },
+    {
+      "key": "expedition.copy.supplies.ready",
+      "values": [
+        "Supplies ready",
+        "Всё собрано",
+        "Provisiones listas",
+        "Suprimentos prontos",
+        "Provisions prêtes",
+        "Vorräte bereit"
+      ]
+    },
+    {
+      "key": "expedition.copy.return.to.keeper",
+      "values": [
+        "Return to keeper",
+        "Вернитесь к хранителю",
+        "Vuelve con el guardián",
+        "Volte ao guardião",
+        "Retourne voir le gardien",
+        "Kehre zum Hüter zurück"
+      ]
+    },
+    {
+      "key": "expedition.copy.completed",
+      "values": [
+        "Completed",
+        "Завершено",
+        "Completado",
+        "Concluído",
+        "Terminé",
+        "Abgeschlossen"
+      ]
+    },
+    {
+      "key": "expedition.copy.landmarks",
+      "values": [
+        "Landmarks",
+        "Места",
+        "Lugares de interés",
+        "Pontos de interesse",
+        "Lieux remarquables",
+        "Orientierungspunkte"
+      ]
+    },
+    {
+      "key": "expedition.copy.locked",
+      "values": [
+        "Locked",
+        "Закрыто",
+        "Bloqueado",
+        "Bloqueado",
+        "Verrouillé",
+        "Gesperrt"
+      ]
+    },
+    {
+      "key": "expedition.copy.visited",
+      "values": [
+        "Visited",
+        "Посещено",
+        "Visitado",
+        "Visitado",
+        "Visité",
+        "Besucht"
+      ]
+    },
+    {
+      "key": "expedition.copy.you.are.here",
+      "values": [
+        "You are here",
+        "Вы здесь",
+        "Estás aquí",
+        "Você está aqui",
+        "Tu es ici",
+        "Du bist hier"
+      ]
+    },
+    {
+      "key": "expedition.copy.available",
+      "values": [
+        "Available",
+        "Доступно",
+        "Disponible",
+        "Disponível",
+        "Disponible",
+        "Verfügbar"
+      ]
+    },
+    {
+      "key": "expedition.copy.travel",
+      "values": [
+        "Travel",
+        "Перейти",
+        "Viajar",
+        "Viajar",
+        "Voyager",
+        "Reisen"
+      ]
+    },
+    {
+      "key": "expedition.copy.collect",
+      "values": [
+        "Collect",
+        "Собрать",
+        "Recoger",
+        "Coletar",
+        "Ramasser",
+        "Einsammeln"
+      ]
+    },
+    {
+      "key": "expedition.copy.i.ll.help",
+      "values": [
+        "I’ll help.",
+        "Я помогу.",
+        "Te ayudaré.",
+        "Eu vou ajudar.",
+        "Je vais t’aider.",
+        "Ich helfe dir."
+      ]
+    },
+    {
+      "key": "expedition.copy.how.do.i.do.that",
+      "values": [
+        "How do I do that?",
+        "Что нужно сделать?",
+        "¿Cómo lo hago?",
+        "Como faço isso?",
+        "Comment faire ?",
+        "Wie mache ich das?"
+      ]
+    },
+    {
+      "key": "expedition.copy.i.ll.come.back",
+      "values": [
+        "I’ll come back.",
+        "Я вернусь позже.",
+        "Volveré.",
+        "Eu voltarei.",
+        "Je reviendrai.",
+        "Ich komme wieder."
+      ]
+    },
+    {
+      "key": "expedition.copy.it.s.done",
+      "values": [
+        "It’s done.",
+        "Всё готово.",
+        "Ya está.",
+        "Está feito.",
+        "C’est fait.",
+        "Es ist vollbracht."
+      ]
+    },
+    {
+      "key": "expedition.copy.safe.travels",
+      "values": [
+        "Safe travels.",
+        "Счастливого пути.",
+        "Buen viaje.",
+        "Boa viagem.",
+        "Bonne route.",
+        "Gute Reise."
+      ]
+    },
+    {
+      "key": "expedition.copy.i.m.still.looking",
+      "values": [
+        "I’m still looking.",
+        "Я ещё ищу.",
+        "Sigo buscando.",
+        "Ainda estou procurando.",
+        "Je cherche encore.",
+        "Ich suche noch."
+      ]
+    },
+    {
+      "key": "expedition.copy.tell.me.again",
+      "values": [
+        "Tell me again.",
+        "Напомните мне.",
+        "Recuérdamelo.",
+        "Pode me lembrar?",
+        "Rappelle-moi ce qu’il faut faire.",
+        "Sag es mir noch einmal."
+      ]
+    },
+    {
+      "key": "expedition.copy.speak.to.the.keeper.to.open.the.trail",
+      "values": [
+        "Speak to the keeper to open the trail.",
+        "Поговорите с хранителем, чтобы открыть тропу.",
+        "Habla con el guardián para abrir el sendero.",
+        "Fale com o guardião para abrir a trilha.",
+        "Parle au gardien pour ouvrir le sentier.",
+        "Sprich mit dem Hüter, um den Pfad zu öffnen."
+      ]
+    },
+    {
+      "key": "expedition.copy.gather.three.supplies.to.unlock.this.waypoint",
+      "values": [
+        "Gather three supplies to unlock this waypoint.",
+        "Соберите три припаса, чтобы открыть это место.",
+        "Reúne tres provisiones para desbloquear este punto de ruta.",
+        "Reúna três suprimentos para desbloquear este ponto de passagem.",
+        "Réunis trois provisions pour débloquer cette étape.",
+        "Sammle drei Vorräte, um diesen Wegpunkt freizuschalten."
+      ]
+    },
+    {
+      "key": "expedition.copy.everything.is.ready.visit.the.goal.with.your.key",
+      "values": [
+        "Everything is ready. Visit the goal with your key.",
+        "Всё готово. Отправляйтесь к цели с ключом.",
+        "Todo está listo. Dirígete al objetivo con tu llave.",
+        "Está tudo pronto. Vá até o objetivo com sua chave.",
+        "Tout est prêt. Rejoins l’objectif avec ta clé.",
+        "Alles ist bereit. Begib dich mit deinem Schlüssel zum Zielort."
+      ]
+    },
+    {
+      "key": "expedition.copy.you.are.here.use.the.supplies.and.key.to.open.the.way",
+      "values": [
+        "You are here. Use the supplies and key to open the way.",
+        "Вы на месте. Используйте припасы и ключ, чтобы открыть путь.",
+        "Ya estás aquí. Usa las provisiones y la llave para abrir el camino.",
+        "Você chegou. Use os suprimentos e a chave para abrir o caminho.",
+        "Tu es sur place. Utilise les provisions et la clé pour ouvrir le passage.",
+        "Du bist hier. Nutze die Vorräte und den Schlüssel, um den Weg zu öffnen."
+      ]
+    },
+    {
+      "key": "expedition.copy.talk.to.the.keeper",
+      "values": [
+        "Talk to the keeper",
+        "К хранителю",
+        "Hablar con el guardián",
+        "Falar com o guardião",
+        "Parler au gardien",
+        "Mit dem Hüter reden"
+      ]
+    },
+    {
+      "key": "expedition.copy.the.way.is.open.return.to.the.keeper",
+      "values": [
+        "The way is open. Return to the keeper.",
+        "Путь открыт. Вернитесь к хранителю.",
+        "El camino está abierto. Vuelve con el guardián.",
+        "O caminho está aberto. Volte ao guardião.",
+        "Le passage est ouvert. Retourne voir le gardien.",
+        "Der Weg ist offen. Kehre zum Hüter zurück."
+      ]
+    },
+    {
+      "key": "expedition.copy.a.promise.kept.your.reward.is.in.your.inventory",
+      "values": [
+        "A promise kept. Your reward is in your inventory.",
+        "Обещание выполнено. Награда в инвентаре.",
+        "Promesa cumplida. Tu recompensa está en el inventario.",
+        "Promessa cumprida. Sua recompensa está no inventário.",
+        "Promesse tenue. Ta récompense est dans ton inventaire.",
+        "Ein Versprechen ist erfüllt. Deine Belohnung liegt im Inventar."
+      ]
+    },
+    {
+      "key": "expedition.copy.visit.the.resource.waypoint.keep.your.tool.equipped.to.gather",
+      "values": [
+        "Visit the resource waypoint. Keep your tool equipped to gather.",
+        "Посетите место сбора. Держите инструмент в руках.",
+        "Visita el punto de recolección. Mantén equipada tu herramienta para recoger recursos.",
+        "Vá ao ponto de coleta. Mantenha sua ferramenta equipada para coletar.",
+        "Rends-toi au lieu de récolte. Garde ton outil équipé pour récolter.",
+        "Besuche die Sammelstelle. Lass dein Werkzeug zum Sammeln ausgerüstet."
+      ]
+    },
+    {
+      "key": "expedition.copy.schematic.route.sample.transitions.no.character.movement",
+      "values": [
+        "Schematic route · sample transitions, no character movement",
+        "Схема пути · переходы примера, без движения персонажа",
+        "Ruta esquemática · transiciones de la demo, sin movimiento del personaje",
+        "Rota esquemática · transições da demonstração, sem movimentação do personagem",
+        "Itinéraire schématique · transitions de la démo, sans déplacement du personnage",
+        "Schematische Route · Demo-Übergänge, keine Figurenbewegung"
+      ]
+    },
+    {
+      "key": "expedition.copy.current.place",
+      "values": [
+        "Current place",
+        "Текущее место",
+        "Lugar actual",
+        "Local atual",
+        "Lieu actuel",
+        "Aktueller Ort"
+      ]
+    },
+    {
+      "key": "expedition.copy.10.energy",
+      "values": [
+        "10 energy",
+        "10 энергии",
+        "10 de energía",
+        "10 de energia",
+        "10 d’énergie",
+        "10 Energie"
+      ]
+    },
+    {
+      "key": "expedition.copy.3.supplies.key",
+      "values": [
+        "3 supplies + key",
+        "3 припаса + ключ",
+        "3 provisiones + llave",
+        "3 suprimentos + chave",
+        "3 provisions + clé",
+        "3 Vorräte + Schlüssel"
+      ]
+    },
+    {
+      "key": "expedition.copy.visit.the.resource.waypoint.first",
+      "values": [
+        "Visit the resource waypoint first.",
+        "Сначала посетите место сбора.",
+        "Visita primero el punto de recolección.",
+        "Vá primeiro ao ponto de coleta.",
+        "Rends-toi d’abord au lieu de récolte.",
+        "Besuche zuerst die Sammelstelle."
+      ]
+    },
+    {
+      "key": "expedition.copy.ready.to.gather",
+      "values": [
+        "Ready to gather.",
+        "Можно собрать ресурс.",
+        "Ya puedes recoger recursos.",
+        "Tudo pronto para coletar.",
+        "La récolte peut commencer.",
+        "Bereit zum Sammeln."
+      ]
+    },
+    {
+      "key": "expedition.copy.equip.your.tool.to.gather",
+      "values": [
+        "Equip your tool to gather.",
+        "Возьмите инструмент для сбора.",
+        "Equipa tu herramienta para recoger recursos.",
+        "Equipe sua ferramenta para coletar.",
+        "Équipe ton outil pour récolter.",
+        "Rüste dein Werkzeug zum Sammeln aus."
+      ]
+    },
+    {
+      "key": "expedition.copy.not.enough.energy.use.the.restore.item.in.your.inventory",
+      "values": [
+        "Not enough energy. Use the restore item in your inventory.",
+        "Недостаточно энергии. Используйте восстанавливающий предмет.",
+        "No tienes suficiente energía. Usa el objeto restaurador de tu inventario.",
+        "Energia insuficiente. Use o item de recuperação do inventário.",
+        "Énergie insuffisante. Utilise l’objet de récupération dans ton inventaire.",
+        "Nicht genug Energie. Benutze den Wiederherstellungsgegenstand in deinem Inventar."
+      ]
+    },
+    {
+      "key": "expedition.copy.you.have.all.three.supplies",
+      "values": [
+        "You have all three supplies.",
+        "Все три припаса уже собраны.",
+        "Ya tienes las tres provisiones.",
+        "Você já tem os três suprimentos.",
+        "Tu as les trois provisions.",
+        "Du hast alle drei Vorräte."
+      ]
+    },
+    {
+      "key": "expedition.copy.already.completed",
+      "values": [
+        "Already completed.",
+        "Уже завершено.",
+        "Ya está completado.",
+        "Já concluído.",
+        "Déjà terminé.",
+        "Bereits abgeschlossen."
+      ]
+    },
+    {
+      "key": "expedition.copy.supply.gathered",
+      "values": [
+        "Supply gathered.",
+        "Припас собран.",
+        "Provisión recogida.",
+        "Suprimento coletado.",
+        "Provision récoltée.",
+        "Vorrat gesammelt."
+      ]
+    },
+    {
+      "key": "expedition.copy.all.three.supplies.are.ready",
+      "values": [
+        "All three supplies are ready.",
+        "Все три припаса собраны.",
+        "Las tres provisiones están listas.",
+        "Os três suprimentos estão prontos.",
+        "Les trois provisions sont prêtes.",
+        "Alle drei Vorräte sind bereit."
+      ]
+    },
+    {
+      "key": "expedition.copy.task.accepted.the.resource.waypoint.is.open",
+      "values": [
+        "Task accepted. The resource waypoint is open.",
+        "Задание принято. Место сбора открыто.",
+        "Tarea aceptada. El punto de recolección está abierto.",
+        "Tarefa aceita. O ponto de coleta está aberto.",
+        "Tâche acceptée. Le lieu de récolte est accessible.",
+        "Aufgabe angenommen. Die Sammelstelle ist zugänglich."
+      ]
+    },
+    {
+      "key": "expedition.copy.the.goal.is.restored.return.to.the.keeper",
+      "values": [
+        "The goal is restored. Return to the keeper.",
+        "Цель восстановлена. Вернитесь к хранителю.",
+        "Restauración completada. Vuelve con el guardián.",
+        "Restauração concluída. Volte ao guardião.",
+        "La restauration est terminée. Retourne voir le gardien.",
+        "Der Zielort ist wiederhergestellt. Kehre zum Hüter zurück."
+      ]
+    },
+    {
+      "key": "expedition.copy.task.complete.your.keepsake.is.in.the.inventory",
+      "values": [
+        "Task complete. Your keepsake is in the inventory.",
+        "Задание завершено. Награда в инвентаре.",
+        "Tarea completada. Tu recuerdo está en el inventario.",
+        "Tarefa concluída. Sua lembrança está no inventário.",
+        "Tâche terminée. Ton souvenir est dans l’inventaire.",
+        "Aufgabe abgeschlossen. Dein Andenken liegt im Inventar."
+      ]
+    },
+    {
+      "key": "expedition.copy.restored.40.energy.up.to.100",
+      "values": [
+        "Restored 40 energy, up to 100.",
+        "Восстановлено до 40 энергии, максимум 100.",
+        "Se han restaurado 40 de energía, hasta un máximo de 100.",
+        "Recuperou 40 de energia, até o máximo de 100.",
+        "40 points d’énergie restaurés, jusqu’à un maximum de 100.",
+        "40 Energie wiederhergestellt, bis maximal 100."
+      ]
+    },
+    {
+      "key": "expedition.copy.tool.put.away",
+      "values": [
+        "Tool put away.",
+        "Инструмент убран.",
+        "Herramienta guardada.",
+        "Ferramenta guardada.",
+        "Outil rangé.",
+        "Werkzeug weggesteckt."
+      ]
+    },
+    {
+      "key": "expedition.copy.tool.equipped",
+      "values": [
+        "Tool equipped.",
+        "Инструмент в руках.",
+        "Herramienta equipada.",
+        "Ferramenta equipada.",
+        "Outil équipé.",
+        "Werkzeug ausgerüstet."
+      ]
+    },
+    {
+      "key": "expedition.copy.this.world.has.been.reset",
+      "values": [
+        "This world has been reset.",
+        "Этот мир сброшен.",
+        "Se ha reiniciado este mundo.",
+        "Este mundo foi reiniciado.",
+        "Ce monde a été réinitialisé.",
+        "Diese Welt wurde zurückgesetzt."
+      ]
+    },
+    {
+      "key": "expedition.copy.arrived",
+      "values": [
+        "Arrived.",
+        "Вы на месте.",
+        "Has llegado.",
+        "Você chegou.",
+        "Te voilà sur place.",
+        "Angekommen."
+      ]
+    },
+    {
+      "key": "expedition.copy.that.action.is.not.available",
+      "values": [
+        "That action is not available.",
+        "Это действие недоступно.",
+        "Esa acción no está disponible.",
+        "Essa ação não está disponível.",
+        "Cette action n’est pas disponible.",
+        "Diese Aktion ist nicht verfügbar."
+      ]
+    },
+    {
+      "key": "expedition.copy.language",
+      "values": [
+        "Language",
+        "Язык",
+        "Idioma",
+        "Idioma",
+        "Langue",
+        "Sprache"
+      ]
+    },
+    {
+      "key": "expedition.copy.high.contrast",
+      "values": [
+        "High contrast",
+        "Высокий контраст",
+        "Alto contraste",
+        "Alto contraste",
+        "Contraste élevé",
+        "Hoher Kontrast"
+      ]
+    },
+    {
+      "key": "expedition.copy.large.text",
+      "values": [
+        "Large text",
+        "Крупный текст",
+        "Texto grande",
+        "Texto grande",
+        "Texte agrandi",
+        "Große Schrift"
+      ]
+    },
+    {
+      "key": "expedition.copy.reduce.motion",
+      "values": [
+        "Reduce motion",
+        "Меньше движения",
+        "Reducir movimiento",
+        "Reduzir movimento",
+        "Réduire les animations",
+        "Bewegung reduzieren"
+      ]
+    },
+    {
+      "key": "expedition.copy.view.options",
+      "values": [
+        "View options",
+        "Вид интерфейса",
+        "Opciones de visualización",
+        "Opções de exibição",
+        "Options d’affichage",
+        "Anzeigeoptionen"
+      ]
+    },
+    {
+      "key": "expedition.copy.these.options.apply.to.this.sample",
+      "values": [
+        "These options apply to this sample.",
+        "Настройки применяются к этому примеру.",
+        "Estas opciones se aplican a esta demo.",
+        "Estas opções se aplicam a esta demonstração.",
+        "Ces options s’appliquent à cette démo.",
+        "Diese Optionen gelten für diese Demo."
+      ]
+    },
+    {
+      "key": "expedition.copy.empty.inventory.slot",
+      "values": [
+        "Empty inventory slot",
+        "Пустая ячейка инвентаря",
+        "Espacio del inventario vacío",
+        "Espaço vazio do inventário",
+        "Emplacement d’inventaire vide",
+        "Leerer Inventarplatz"
+      ]
+    },
+    {
+      "key": "expedition.copy.inspect",
+      "values": [
+        "Inspect",
+        "Осмотреть",
+        "Inspeccionar",
+        "Inspecionar",
+        "Examiner",
+        "Untersuchen"
+      ]
+    },
+    {
+      "key": "expedition.copy.thank.you.gather.three.supplies.at.the.marked.waypoint.then.bring.them.to.the.go",
+      "values": [
+        "Thank you. Gather three supplies at the marked waypoint, then bring them to the goal.",
+        "Спасибо. Соберите три припаса в отмеченном месте и отнесите их к цели.",
+        "Gracias. Reúne tres provisiones en el punto de ruta marcado y llévalas al objetivo.",
+        "Agradeço. Reúna três suprimentos no ponto de passagem marcado e leve-os até o objetivo.",
+        "Merci. Réunis trois provisions à l’étape indiquée, puis apporte-les à l’objectif.",
+        "Danke. Sammle drei Vorräte am markierten Wegpunkt und bring sie dann zum Zielort."
+      ]
+    },
+    {
+      "key": "expedition.copy.the.marked.waypoint.has.what.you.need.come.back.when.the.route.is.restored",
+      "values": [
+        "The marked waypoint has what you need. Come back when the route is restored.",
+        "В отмеченном месте есть всё нужное. Возвращайтесь, когда восстановите путь.",
+        "Encontrarás lo que necesitas en el punto de ruta marcado. Vuelve cuando restaures la ruta.",
+        "No ponto de passagem marcado, você encontrará o que precisa. Volte quando a rota estiver restaurada.",
+        "L’étape indiquée contient ce qu’il te faut. Reviens quand l’itinéraire sera rétabli.",
+        "Am markierten Wegpunkt findest du alles Nötige. Komm zurück, wenn die Route wiederhergestellt ist."
+      ]
+    },
+    {
+      "key": "expedition.copy.you.have.enough.the.goal.is.marked.on.your.map",
+      "values": [
+        "You have enough. The goal is marked on your map.",
+        "Припасов достаточно. Цель отмечена на карте.",
+        "Ya tienes suficiente. El objetivo está marcado en el mapa.",
+        "Você já tem o suficiente. O objetivo está marcado no mapa.",
+        "Tu en as assez. L’objectif est indiqué sur ta carte.",
+        "Du hast genug. Der Zielort ist auf deiner Karte markiert."
+      ]
+    },
+    {
+      "key": "expedition.copy.you.found.the.way.tell.me.when.you.are.ready.to.finish",
+      "values": [
+        "You found the way. Tell me when you are ready to finish.",
+        "Вы нашли путь. Скажите, когда будете готовы закончить.",
+        "Has encontrado el camino. Avísame cuando quieras terminar.",
+        "Você encontrou o caminho. Avise quando quiser concluir.",
+        "Tu as trouvé le passage. Dis-moi quand tu voudras terminer.",
+        "Du hast den Weg gefunden. Sag mir Bescheid, wenn du abschließen möchtest."
+      ]
+    },
+    {
+      "key": "expedition.copy.the.route.is.open.you.can.keep.exploring.this.interface",
+      "values": [
+        "The route is open. You can keep exploring this interface.",
+        "Путь открыт. Можно продолжать исследовать интерфейс.",
+        "La ruta está abierta. Puedes seguir explorando esta interfaz.",
+        "A rota está aberta. Você pode continuar explorando esta interface.",
+        "L’itinéraire est ouvert. Tu peux continuer à explorer cette interface.",
+        "Die Route ist offen. Du kannst diese Oberfläche weiter erkunden."
+      ]
+    },
+    {
+      "key": "expedition.copy.sample.actions",
+      "values": [
+        "Sample actions",
+        "Действия примера",
+        "Acciones de la demo",
+        "Ações da demonstração",
+        "Actions de la démo",
+        "Demo-Aktionen"
+      ]
+    },
+    {
+      "key": "expedition.copy.route",
+      "values": [
+        "Route",
+        "Маршрут",
+        "Ruta",
+        "Rota",
+        "Itinéraire",
+        "Route"
+      ]
+    },
+    {
+      "key": "expedition.copy.restores.40.energy",
+      "values": [
+        "Restores 40 energy",
+        "Восстановит 40 энергии",
+        "Restaura 40 de energía",
+        "Recupera 40 de energia",
+        "Restaure 40 points d’énergie",
+        "Stellt 40 Energie wieder her"
+      ]
+    },
+    {
+      "key": "expedition.copy.carried",
+      "values": [
+        "Carried",
+        "С собой",
+        "En la mochila",
+        "Na mochila",
+        "Dans le sac",
+        "Mitgeführt"
+      ]
+    },
+    {
+      "key": "expedition.copy.not.yet.earned",
+      "values": [
+        "Not yet earned",
+        "Ещё не получено",
+        "Aún sin conseguir",
+        "Ainda não obtido",
+        "Pas encore obtenu",
+        "Noch nicht verdient"
+      ]
+    },
+    {
+      "key": "expedition.copy.action.unavailable",
+      "values": [
+        "Action unavailable",
+        "Действие недоступно",
+        "Acción no disponible",
+        "Ação indisponível",
+        "Action indisponible",
+        "Aktion nicht verfügbar"
+      ]
+    },
+    {
+      "key": "expedition.copy.native.ui.sample.progress.stays.in.memory.only",
+      "values": [
+        "Native UI sample · progress stays in memory only",
+        "Нативный UI-пример · прогресс только в памяти",
+        "Demo de interfaz nativa · el progreso solo se conserva en memoria",
+        "Demonstração de interface nativa · o progresso fica apenas na memória",
+        "Démo d’interface native · progression conservée uniquement en mémoire",
+        "Native UI-Demo · Fortschritt bleibt nur im Arbeitsspeicher"
+      ]
+    },
+    {
+      "key": "expedition.copy.visit.the.keeper.in.the.sample.to.continue.this.conversation",
+      "values": [
+        "Visit the keeper in the sample to continue this conversation.",
+        "Посетите хранителя в примере, чтобы продолжить разговор.",
+        "Visita al guardián en la demo para continuar esta conversación.",
+        "Visite o guardião na demonstração para continuar esta conversa.",
+        "Rends visite au gardien dans la démo pour poursuivre cette conversation.",
+        "Besuche den Hüter in der Demo, um dieses Gespräch fortzusetzen."
+      ]
+    },
+    {
+      "key": "expedition.copy.i.ll.bring.the.light.back",
+      "values": [
+        "I’ll bring the light back.",
+        "Я верну свет.",
+        "Haré que vuelva la luz.",
+        "Vou trazer a luz de volta.",
+        "Je ramènerai la lumière.",
+        "Ich bringe das Licht zurück."
+      ]
+    },
+    {
+      "key": "expedition.copy.why.do.the.moths.gather.there",
+      "values": [
+        "Why do the moths gather there?",
+        "Почему там собираются мотыльки?",
+        "¿Por qué se reúnen allí las polillas?",
+        "Por que as mariposas se reúnem lá?",
+        "Pourquoi les papillons de nuit se rassemblent-ils là-bas ?",
+        "Warum sammeln sich dort die Motten?"
+      ]
+    },
+    {
+      "key": "expedition.copy.they.follow.the.seeds.after.dusk.look.beside.the.stream.take.only.what.the.lante",
+      "values": [
+        "They follow the seeds after dusk. Look beside the stream; take only what the lantern needs.",
+        "После заката они летят за семенами. Ищите у ручья; возьмите лишь столько, сколько нужно фонарю.",
+        "Siguen a las semillas al anochecer. Busca junto al arroyo y toma solo lo que necesite la linterna.",
+        "Elas seguem as sementes ao anoitecer. Procure perto do riacho; pegue só o necessário para a lanterna.",
+        "Ils suivent les graines à la tombée de la nuit. Cherche près du ruisseau ; ne prends que ce qu’il faut pour la lanterne.",
+        "Nach Einbruch der Dunkelheit folgen sie den Samen. Such am Bach und nimm nur so viel, wie die Laterne braucht."
+      ]
+    },
+    {
+      "key": "expedition.copy.the.quiet.woods",
+      "values": [
+        "The quiet woods",
+        "Тихий лес",
+        "El bosque tranquilo",
+        "A floresta tranquila",
+        "Le bois paisible",
+        "Der stille Wald"
+      ]
+    },
+    {
+      "key": "expedition.copy.a.lantern.lit.adventure",
+      "values": [
+        "A lantern-lit adventure",
+        "Приключение при свете фонаря",
+        "Una aventura a la luz de una linterna",
+        "Uma aventura à luz de uma lanterna",
+        "Une aventure à la lueur d’une lanterne",
+        "Ein Abenteuer im Laternenschein"
+      ]
+    },
+    {
+      "key": "expedition.copy.lantern.light",
+      "values": [
+        "Lantern light",
+        "Свет фонаря",
+        "Luz de la linterna",
+        "Luz da lanterna",
+        "Lumière de la lanterne",
+        "Laternenlicht"
+      ]
+    },
+    {
+      "key": "expedition.copy.mara",
+      "values": [
+        "Mara",
+        "Мара",
+        "Mara",
+        "Mara",
+        "Mara",
+        "Mara"
+      ]
+    },
+    {
+      "key": "expedition.copy.trail.keeper",
+      "values": [
+        "Trail keeper",
+        "Хранительница тропы",
+        "Guardiana del sendero",
+        "Guardiã da trilha",
+        "Gardienne du sentier",
+        "Hüterin des Pfades"
+      ]
+    },
+    {
+      "key": "expedition.copy.light.the.trail.beacon",
+      "values": [
+        "Light the trail beacon",
+        "Зажгите путевой маяк",
+        "Enciende la baliza del sendero",
+        "Acenda o sinal da trilha",
+        "Allume la balise du sentier",
+        "Entzünde das Wegfeuer"
+      ]
+    },
+    {
+      "key": "expedition.copy.light.beacon",
+      "values": [
+        "Light beacon",
+        "Зажечь маяк",
+        "Encender baliza",
+        "Acender sinal",
+        "Allumer la balise",
+        "Wegfeuer entzünden"
+      ]
+    },
+    {
+      "key": "expedition.copy.gather.seed",
+      "values": [
+        "Gather seed",
+        "Собрать семя",
+        "Recoger semilla",
+        "Coletar semente",
+        "Récolter une graine",
+        "Samen sammeln"
+      ]
+    },
+    {
+      "key": "expedition.copy.the.beacon.went.dark.before.the.mist.arrived.will.you.bring.three.glow.seeds.fro",
+      "values": [
+        "The beacon went dark before the mist arrived. Will you bring three glow seeds from the grove? I’ll lend you its key.",
+        "Маяк погас перед самым туманом. Принесёте три светосемени из рощи? Ключ я вам одолжу.",
+        "La baliza se apagó antes de que llegara la niebla. ¿Puedes traer tres semillas luminosas de la arboleda? Te prestaré su llave.",
+        "O sinal se apagou antes de a névoa chegar. Pode trazer três sementes luminosas do bosque? Vou emprestar a chave dele.",
+        "La balise s’est éteinte avant l’arrivée de la brume. Peux-tu rapporter trois graines lumineuses du bosquet ? Je te prêterai sa clé.",
+        "Das Wegfeuer erlosch, bevor der Nebel kam. Bringst du drei Leuchtsamen aus dem Hain? Ich leihe dir den Schlüssel."
+      ]
+    },
+    {
+      "key": "expedition.copy.keep.your.lantern.equipped.gather.in.the.grove.then.take.three.seeds.to.the.beac",
+      "values": [
+        "Keep your lantern equipped. Gather in the grove, then take three seeds to the beacon. The old key will open its door.",
+        "Держите фонарь в руках. Соберите в роще три семени и отнесите их к маяку. Старый ключ откроет дверцу.",
+        "Mantén equipada la linterna. Recoge tres semillas en la arboleda y llévalas a la baliza. La llave vieja abrirá su puerta.",
+        "Mantenha a lanterna equipada. Colete três sementes no bosque e leve-as ao sinal. A chave antiga abrirá a porta dele.",
+        "Garde ta lanterne équipée. Récolte trois graines dans le bosquet, puis apporte-les à la balise. La vieille clé ouvrira sa porte.",
+        "Lass deine Laterne ausgerüstet. Sammle im Hain und bring dann drei Samen zum Wegfeuer. Der alte Schlüssel öffnet seine Tür."
+      ]
+    },
+    {
+      "key": "expedition.copy.there.it.is.a.light.for.everyone.walking.home.this.brooch.is.yours",
+      "values": [
+        "There it is. A light for everyone walking home. This brooch is yours.",
+        "Вот он. Свет для всех, кто возвращается домой. Возьмите эту брошь.",
+        "Ahí está. Una luz para quienes vuelven a casa. Este broche es tuyo.",
+        "Aí está. Uma luz para todos os que voltam para casa. Este broche é seu.",
+        "Voilà. Une lumière pour tous ceux qui rentrent chez eux. Cette broche est à toi.",
+        "Da ist es. Ein Licht für alle, die nach Hause gehen. Diese Brosche gehört dir."
+      ]
+    },
+    {
+      "key": "expedition.copy.lantern",
+      "values": [
+        "Lantern",
+        "Фонарь",
+        "Linterna",
+        "Lanterna",
+        "Lanterne",
+        "Laterne"
+      ]
+    },
+    {
+      "key": "expedition.copy.old.key",
+      "values": [
+        "Old key",
+        "Старый ключ",
+        "Llave vieja",
+        "Chave antiga",
+        "Vieille clé",
+        "Alter Schlüssel"
+      ]
+    },
+    {
+      "key": "expedition.copy.glow.seeds",
+      "values": [
+        "Glow seeds",
+        "Светосемена",
+        "Semillas luminosas",
+        "Sementes luminosas",
+        "Graines lumineuses",
+        "Leuchtsamen"
+      ]
+    },
+    {
+      "key": "expedition.copy.lantern.oil",
+      "values": [
+        "Lantern oil",
+        "Масло для фонаря",
+        "Aceite para linterna",
+        "Óleo de lanterna",
+        "Huile de lanterne",
+        "Laternenöl"
+      ]
+    },
+    {
+      "key": "expedition.copy.trail.brooch",
+      "values": [
+        "Trail brooch",
+        "Брошь хранителя",
+        "Broche del sendero",
+        "Broche da trilha",
+        "Broche du sentier",
+        "Pfadbrosche"
+      ]
+    },
+    {
+      "key": "expedition.copy.empty.slot",
+      "values": [
+        "Empty slot",
+        "Пустая ячейка",
+        "Espacio vacío",
+        "Espaço vazio",
+        "Emplacement vide",
+        "Leerer Platz"
+      ]
+    },
+    {
+      "key": "expedition.copy.a.little.warmth.to.carry.into.the.dark.equip.it.to.gather.glow.seeds",
+      "values": [
+        "A little warmth to carry into the dark. Equip it to gather glow seeds.",
+        "Немного тепла для тёмной тропы. Возьмите фонарь, чтобы собирать светосемена.",
+        "Un poco de calor para llevar a la oscuridad. Equípala para recoger semillas luminosas.",
+        "Um pouco de calor para levar à escuridão. Equipe a lanterna para coletar sementes luminosas.",
+        "Un peu de chaleur à emporter dans l’obscurité. Équipe-la pour récolter des graines lumineuses.",
+        "Ein wenig Wärme für die Dunkelheit. Rüste sie aus, um Leuchtsamen zu sammeln."
+      ]
+    },
+    {
+      "key": "expedition.copy.opens.the.beacon.s.old.iron.door.the.key.stays.with.you",
+      "values": [
+        "Opens the beacon’s old iron door. The key stays with you.",
+        "Открывает старую дверцу маяка. Ключ останется у вас.",
+        "Abre la vieja puerta de hierro de la baliza. Conservarás la llave.",
+        "Abre a velha porta de ferro do sinal. Você fica com a chave.",
+        "Ouvre la vieille porte en fer de la balise. Tu conserves la clé.",
+        "Öffnet die alte Eisentür des Wegfeuers. Du behältst den Schlüssel."
+      ]
+    },
+    {
+      "key": "expedition.copy.three.seeds.will.keep.the.trail.alight.until.morning",
+      "values": [
+        "Three seeds will keep the trail alight until morning.",
+        "Три семени будут освещать тропу до самого утра.",
+        "Tres semillas mantendrán el sendero iluminado hasta la mañana.",
+        "Três sementes manterão a trilha iluminada até de manhã.",
+        "Trois graines éclaireront le sentier jusqu’au matin.",
+        "Drei Samen halten den Pfad bis zum Morgen beleuchtet."
+      ]
+    },
+    {
+      "key": "expedition.copy.a.small.flask.of.clear.oil.restores.40.light.up.to.100",
+      "values": [
+        "A small flask of clear oil. Restores 40 light, up to 100.",
+        "Флакон чистого масла. Восстанавливает 40 света, максимум 100.",
+        "Un frasco pequeño de aceite transparente. Restaura 40 de luz, hasta un máximo de 100.",
+        "Um pequeno frasco de óleo límpido. Recupera 40 de luz, até o máximo de 100.",
+        "Un petit flacon d’huile limpide. Restaure 40 points de lumière, jusqu’à un maximum de 100.",
+        "Ein kleines Fläschchen mit klarem Öl. Stellt 40 Licht wieder her, bis maximal 100."
+      ]
+    },
+    {
+      "key": "expedition.copy.a.small.thank.you.from.the.keeper.earn.it.by.returning.after.the.beacon.is.lit",
+      "values": [
+        "A small thank-you from the keeper. Earn it by returning after the beacon is lit.",
+        "Подарок хранительницы. Вернитесь к ней, когда маяк зажжётся.",
+        "Un pequeño regalo de agradecimiento de la guardiana. Vuelve tras encender la baliza para conseguirlo.",
+        "Um pequeno agradecimento da guardiã. Volte após acender o sinal para recebê-lo.",
+        "Un petit cadeau de la gardienne. Retourne la voir une fois la balise allumée pour l’obtenir.",
+        "Ein kleines Dankeschön der Hüterin. Kehre zu ihr zurück, wenn das Wegfeuer brennt, um es zu erhalten."
+      ]
+    },
+    {
+      "key": "expedition.copy.a.little.room.for.what.you.find.next",
+      "values": [
+        "A little room for what you find next.",
+        "Место для следующей находки.",
+        "Un poco de espacio para tu próximo hallazgo.",
+        "Um pouco de espaço para sua próxima descoberta.",
+        "Un peu de place pour ta prochaine trouvaille.",
+        "Ein wenig Platz für deinen nächsten Fund."
+      ]
+    },
+    {
+      "key": "expedition.copy.keeper.s.clearing",
+      "values": [
+        "Keeper’s clearing",
+        "Поляна хранительницы",
+        "Claro de la guardiana",
+        "Clareira da guardiã",
+        "Clairière de la gardienne",
+        "Lichtung der Hüterin"
+      ]
+    },
+    {
+      "key": "expedition.copy.firefly.grove",
+      "values": [
+        "Firefly grove",
+        "Светляковая роща",
+        "Arboleda de las luciérnagas",
+        "Bosque dos vaga-lumes",
+        "Bosquet des lucioles",
+        "Glühwürmchenhain"
+      ]
+    },
+    {
+      "key": "expedition.copy.trail.beacon",
+      "values": [
+        "Trail beacon",
+        "Путевой маяк",
+        "Baliza del sendero",
+        "Sinal da trilha",
+        "Balise du sentier",
+        "Wegfeuer"
+      ]
+    },
+    {
+      "key": "expedition.copy.i.ll.bring.the.relay.online",
+      "values": [
+        "I’ll bring the relay online.",
+        "Я запущу реле.",
+        "Pondré el relé en marcha.",
+        "Vou ativar o relé.",
+        "Je remettrai le relais en marche.",
+        "Ich bringe das Relais wieder in Betrieb."
+      ]
+    },
+    {
+      "key": "expedition.copy.are.the.spores.safe.to.handle",
+      "values": [
+        "Are the spores safe to handle?",
+        "К спорам можно прикасаться?",
+        "¿Es seguro manipular las esporas?",
+        "É seguro manusear os esporos?",
+        "Peut-on manipuler les spores sans danger ?",
+        "Kann man die Sporen gefahrlos anfassen?"
+      ]
+    },
+    {
+      "key": "expedition.copy.keep.them.in.the.insulated.capsule.they.carry.a.charge.but.the.living.beds.will.",
+      "values": [
+        "Keep them in the insulated capsule. They carry a charge, but the living beds will grow them back.",
+        "Держите их в изолированной капсуле. Споры хранят заряд, а живые грядки вырастят новые.",
+        "Guárdalas en la cápsula aislante. Tienen carga eléctrica, pero los bancales vivos producirán más.",
+        "Mantenha-os na cápsula isolante. Eles têm carga elétrica, mas os canteiros vivos produzirão novos esporos.",
+        "Garde-les dans la capsule isolante. Elles portent une charge électrique, mais les parterres vivants en produiront de nouvelles.",
+        "Bewahre sie in der isolierten Kapsel auf. Sie tragen eine Ladung, aber in den lebenden Beeten wachsen neue nach."
+      ]
+    },
+    {
+      "key": "expedition.copy.the.glass.garden",
+      "values": [
+        "The glass garden",
+        "Стеклянный сад",
+        "El jardín de cristal",
+        "O jardim de vidro",
+        "Le jardin de verre",
+        "Der gläserne Garten"
+      ]
+    },
+    {
+      "key": "expedition.copy.a.quiet.science.fiction.journey",
+      "values": [
+        "A quiet science-fiction journey",
+        "Тихое научно-фантастическое путешествие",
+        "Un tranquilo viaje de ciencia ficción",
+        "Uma jornada tranquila de ficção científica",
+        "Un paisible voyage de science-fiction",
+        "Eine ruhige Science-Fiction-Reise"
+      ]
+    },
+    {
+      "key": "expedition.copy.cell.power",
+      "values": [
+        "Cell power",
+        "Заряд ячейки",
+        "Carga de la célula",
+        "Carga da célula",
+        "Charge de la cellule",
+        "Zellenladung"
+      ]
+    },
+    {
+      "key": "expedition.copy.iona",
+      "values": [
+        "Iona",
+        "Иона",
+        "Iona",
+        "Iona",
+        "Iona",
+        "Iona"
+      ]
+    },
+    {
+      "key": "expedition.copy.station.botanist",
+      "values": [
+        "Station botanist",
+        "Ботаник станции",
+        "Botánica de la estación",
+        "Botânica da estação",
+        "Botaniste de la station",
+        "Botanikerin der Station"
+      ]
+    },
+    {
+      "key": "expedition.copy.restore.the.garden.relay",
+      "values": [
+        "Restore the garden relay",
+        "Восстановите реле сада",
+        "Restaura el relé del jardín",
+        "Restaure o relé do jardim",
+        "Rétablis le relais du jardin",
+        "Stelle das Gartenrelais wieder her"
+      ]
+    },
+    {
+      "key": "expedition.copy.restore.relay",
+      "values": [
+        "Restore relay",
+        "Восстановить реле",
+        "Restaurar relé",
+        "Restaurar relé",
+        "Rétablir le relais",
+        "Relais wiederherstellen"
+      ]
+    },
+    {
+      "key": "expedition.copy.collect.spore",
+      "values": [
+        "Collect spore",
+        "Собрать спору",
+        "Recoger espora",
+        "Coletar esporo",
+        "Récolter une spore",
+        "Spore sammeln"
+      ]
+    },
+    {
+      "key": "expedition.copy.the.relay.is.silent.but.the.nursery.is.still.growing.bring.three.conductive.spor",
+      "values": [
+        "The relay is silent, but the nursery is still growing. Bring three conductive spores and we can wake the garden.",
+        "Реле молчит, но питомник ещё жив. Принесите три проводящие споры, и мы разбудим сад.",
+        "El relé está en silencio, pero en el vivero aún brota la vida. Trae tres esporas conductoras y podremos despertar el jardín.",
+        "O relé está em silêncio, mas os esporos continuam crescendo no viveiro. Traga três esporos condutores e poderemos despertar o jardim.",
+        "Le relais est silencieux, mais les spores poussent encore dans la pépinière. Rapporte trois spores conductrices et nous pourrons réveiller le jardin.",
+        "Das Relais schweigt, doch in der Aufzucht wachsen noch Sporen. Bring drei leitfähige Sporen, dann können wir den Garten wecken."
+      ]
+    },
+    {
+      "key": "expedition.copy.equip.the.power.cell.before.collecting.spores.bring.three.to.the.relay.your.serv",
+      "values": [
+        "Equip the power cell before collecting spores. Bring three to the relay. Your service key opens the hatch.",
+        "Возьмите энергоячейку перед сбором спор. Три споры нужны у реле. Сервисный ключ откроет люк.",
+        "Equipa la célula de energía antes de recoger esporas. Lleva tres al relé. Tu llave de mantenimiento abre la escotilla.",
+        "Equipe a célula de energia antes de coletar esporos. Leve três até o relé. Sua chave de manutenção abre a escotilha.",
+        "Équipe la cellule d’énergie avant de récolter des spores. Apportes-en trois au relais. Ta clé de maintenance ouvre la trappe.",
+        "Rüste die Energiezelle aus, bevor du Sporen sammelst. Bring drei zum Relais. Dein Wartungsschlüssel öffnet die Luke."
+      ]
+    },
+    {
+      "key": "expedition.copy.listen.the.garden.is.breathing.again.you.ve.earned.its.insignia",
+      "values": [
+        "Listen. The garden is breathing again. You’ve earned its insignia.",
+        "Послушайте. Сад снова дышит. Вы заслужили его знак.",
+        "Escucha. El jardín vuelve a respirar. Te has ganado su insignia.",
+        "Escute. O jardim está respirando de novo. Você mereceu sua insígnia.",
+        "Écoute. Le jardin respire à nouveau. Tu as mérité son insigne.",
+        "Hör zu. Der Garten atmet wieder. Du hast dir sein Abzeichen verdient."
+      ]
+    },
+    {
+      "key": "expedition.copy.power.cell",
+      "values": [
+        "Power cell",
+        "Энергоячейка",
+        "Célula de energía",
+        "Célula de energia",
+        "Cellule d’énergie",
+        "Energiezelle"
+      ]
+    },
+    {
+      "key": "expedition.copy.service.key",
+      "values": [
+        "Service key",
+        "Сервисный ключ",
+        "Llave de mantenimiento",
+        "Chave de manutenção",
+        "Clé de maintenance",
+        "Wartungsschlüssel"
+      ]
+    },
+    {
+      "key": "expedition.copy.conductive.spores",
+      "values": [
+        "Conductive spores",
+        "Проводящие споры",
+        "Esporas conductoras",
+        "Esporos condutores",
+        "Spores conductrices",
+        "Leitfähige Sporen"
+      ]
+    },
+    {
+      "key": "expedition.copy.coolant.vial",
+      "values": [
+        "Coolant vial",
+        "Флакон охладителя",
+        "Vial de refrigerante",
+        "Frasco de líquido refrigerante",
+        "Fiole de liquide réfrigérant",
+        "Kühlmittelfläschchen"
+      ]
+    },
+    {
+      "key": "expedition.copy.garden.insignia",
+      "values": [
+        "Garden insignia",
+        "Знак сада",
+        "Insignia del jardín",
+        "Insígnia do jardim",
+        "Insigne du jardin",
+        "Gartenabzeichen"
+      ]
+    },
+    {
+      "key": "expedition.copy.a.steady.cyan.pulse.equip.it.to.collect.conductive.spores",
+      "values": [
+        "A steady cyan pulse. Equip it to collect conductive spores.",
+        "Ровный голубой свет. Возьмите ячейку, чтобы собирать проводящие споры.",
+        "Un pulso cian constante. Equípala para recoger esporas conductoras.",
+        "Um pulso ciano constante. Equipe a célula para coletar esporos condutores.",
+        "Une pulsation cyan régulière. Équipe-la pour récolter des spores conductrices.",
+        "Ein stetiges Pulsieren in Cyan. Rüste sie aus, um leitfähige Sporen zu sammeln."
+      ]
+    },
+    {
+      "key": "expedition.copy.unlocks.the.relay.s.service.hatch.the.key.stays.with.you",
+      "values": [
+        "Unlocks the relay’s service hatch. The key stays with you.",
+        "Открывает люк реле. Ключ останется у вас.",
+        "Abre la escotilla de mantenimiento del relé. Conservarás la llave.",
+        "Destranca a escotilha de manutenção do relé. Você fica com a chave.",
+        "Déverrouille la trappe de maintenance du relais. Tu conserves la clé.",
+        "Öffnet die Wartungsluke des Relais. Du behältst den Schlüssel."
+      ]
+    },
+    {
+      "key": "expedition.copy.three.spores.will.bridge.the.relay.s.damaged.contacts",
+      "values": [
+        "Three spores will bridge the relay’s damaged contacts.",
+        "Три споры соединят повреждённые контакты реле.",
+        "Tres esporas conectarán los contactos dañados del relé.",
+        "Três esporos conectarão os contatos danificados do relé.",
+        "Trois spores relieront les contacts endommagés du relais.",
+        "Drei Sporen überbrücken die beschädigten Kontakte des Relais."
+      ]
+    },
+    {
+      "key": "expedition.copy.a.sealed.cooling.dose.restores.40.power.up.to.100",
+      "values": [
+        "A sealed cooling dose. Restores 40 power, up to 100.",
+        "Порция охладителя. Восстанавливает 40 заряда, максимум 100.",
+        "Una dosis sellada de refrigerante. Restaura 40 de carga, hasta un máximo de 100.",
+        "Uma dose lacrada de líquido refrigerante. Recupera 40 de carga, até o máximo de 100.",
+        "Une dose scellée de liquide réfrigérant. Restaure 40 points de charge, jusqu’à un maximum de 100.",
+        "Eine versiegelte Dosis Kühlmittel. Stellt 40 Ladung wieder her, bis maximal 100."
+      ]
+    },
+    {
+      "key": "expedition.copy.a.caretaker.s.thanks.earn.it.by.returning.after.the.relay.is.restored",
+      "values": [
+        "A caretaker’s thanks. Earn it by returning after the relay is restored.",
+        "Благодарность смотрителя. Вернитесь к ней после ремонта реле.",
+        "El agradecimiento de la cuidadora. Vuelve tras restaurar el relé para conseguirlo.",
+        "Um agradecimento da zeladora. Volte após restaurar o relé para recebê-lo.",
+        "Un remerciement de la gardienne. Retourne la voir une fois le relais rétabli pour l’obtenir.",
+        "Ein Dankeschön der Pflegerin. Kehre nach der Reparatur des Relais zu ihr zurück, um es zu erhalten."
+      ]
+    },
+    {
+      "key": "expedition.copy.caretaker.s.dome",
+      "values": [
+        "Caretaker’s dome",
+        "Купол смотрителя",
+        "Cúpula de la cuidadora",
+        "Cúpula da zeladora",
+        "Dôme de la gardienne",
+        "Kuppel der Pflegerin"
+      ]
+    },
+    {
+      "key": "expedition.copy.spore.nursery",
+      "values": [
+        "Spore nursery",
+        "Питомник спор",
+        "Vivero de esporas",
+        "Viveiro de esporos",
+        "Pépinière de spores",
+        "Sporenaufzucht"
+      ]
+    },
+    {
+      "key": "expedition.copy.garden.relay",
+      "values": [
+        "Garden relay",
+        "Реле сада",
+        "Relé del jardín",
+        "Relé do jardim",
+        "Relais du jardin",
+        "Gartenrelais"
+      ]
+    },
+    {
+      "key": "expedition.copy.i.ll.find.the.missing.echoes",
+      "values": [
+        "I’ll find the missing echoes.",
+        "Я найду исчезнувшие эхо.",
+        "Encontraré los ecos perdidos.",
+        "Vou encontrar os ecos perdidos.",
+        "Je retrouverai les échos disparus.",
+        "Ich finde die verschwundenen Echos."
+      ]
+    },
+    {
+      "key": "expedition.copy.what.happened.to.the.crossing",
+      "values": [
+        "What happened to the crossing?",
+        "Что случилось с переправой?",
+        "¿Qué ocurrió con el paso?",
+        "O que aconteceu com a travessia?",
+        "Qu’est-il arrivé au passage ?",
+        "Was ist mit dem Übergang geschehen?"
+      ]
+    },
+    {
+      "key": "expedition.copy.the.stone.forgot.the.names.of.those.it.carried.its.echoes.are.scattered.below.th",
+      "values": [
+        "The stone forgot the names of those it carried. Its echoes are scattered below the eastern arch.",
+        "Камень забыл имена тех, кого переносил. Его эхо рассеяны под восточной аркой.",
+        "La piedra olvidó los nombres de quienes la cruzaron. Sus ecos están esparcidos bajo el arco oriental.",
+        "A pedra esqueceu os nomes daqueles que carregou. Seus ecos estão espalhados sob o arco leste.",
+        "La pierre a oublié les noms de ceux qu’elle a portés. Ses échos sont dispersés sous l’arche orientale.",
+        "Der Stein hat die Namen jener vergessen, die er trug. Seine Echos sind unter dem östlichen Bogen verstreut."
+      ]
+    },
+    {
+      "key": "expedition.copy.the.hollow.causeway",
+      "values": [
+        "The hollow causeway",
+        "Полая переправа",
+        "La calzada hueca",
+        "A passagem oca",
+        "La chaussée creuse",
+        "Der hohle Dammweg"
+      ]
+    },
+    {
+      "key": "expedition.copy.a.journey.through.old.magic",
+      "values": [
+        "A journey through old magic",
+        "Путешествие по следам старой магии",
+        "Un viaje por la magia antigua",
+        "Uma jornada pela magia antiga",
+        "Un voyage au cœur d’une magie ancienne",
+        "Eine Reise durch alte Magie"
+      ]
+    },
+    {
+      "key": "expedition.copy.relic.focus",
+      "values": [
+        "Relic focus",
+        "Сила реликвии",
+        "Concentración de la reliquia",
+        "Concentração da relíquia",
+        "Concentration de la relique",
+        "Reliktfokus"
+      ]
+    },
+    {
+      "key": "expedition.copy.orin",
+      "values": [
+        "Orin",
+        "Орин",
+        "Orin",
+        "Orin",
+        "Orin",
+        "Orin"
+      ]
+    },
+    {
+      "key": "expedition.copy.crossing.archivist",
+      "values": [
+        "Crossing archivist",
+        "Архивариус переправы",
+        "Archivista del paso",
+        "Arquivista da travessia",
+        "Archiviste du passage",
+        "Archivar des Übergangs"
+      ]
+    },
+    {
+      "key": "expedition.copy.reveal.the.hidden.crossing",
+      "values": [
+        "Reveal the hidden crossing",
+        "Откройте скрытую переправу",
+        "Revela el paso oculto",
+        "Revele a travessia oculta",
+        "Révèle le passage caché",
+        "Enthülle den verborgenen Übergang"
+      ]
+    },
+    {
+      "key": "expedition.copy.reveal.crossing",
+      "values": [
+        "Reveal crossing",
+        "Открыть переправу",
+        "Revelar paso",
+        "Revelar travessia",
+        "Révéler le passage",
+        "Übergang enthüllen"
+      ]
+    },
+    {
+      "key": "expedition.copy.gather.echo",
+      "values": [
+        "Gather echo",
+        "Собрать эхо",
+        "Recoger eco",
+        "Coletar eco",
+        "Récolter un écho",
+        "Echo sammeln"
+      ]
+    },
+    {
+      "key": "expedition.copy.the.stones.remember.a.crossing.we.can.no.longer.see.bring.three.echoes.from.the.",
+      "values": [
+        "The stones remember a crossing we can no longer see. Bring three echoes from the terrace. We’ll ask them to return.",
+        "Камни помнят переправу, которую мы больше не видим. Принесите с террасы три эха. Попросим их вернуться.",
+        "Las piedras recuerdan un paso que ya no podemos ver. Trae tres ecos de la terraza. Les pediremos que regresen.",
+        "As pedras se lembram de uma travessia que não podemos mais ver. Traga três ecos do terraço. Vamos pedir que elas voltem.",
+        "Les pierres se souviennent d’un passage que nous ne voyons plus. Rapporte trois échos de la terrasse. Nous leur demanderons de revenir.",
+        "Die Steine erinnern sich an einen Übergang, den wir nicht mehr sehen können. Bring drei Echos von der Terrasse. Wir werden sie bitten, zurückzukehren."
+      ]
+    },
+    {
+      "key": "expedition.copy.equip.the.relic.to.gather.echoes.bring.three.to.the.crossing.the.gate.key.wakes.",
+      "values": [
+        "Equip the relic to gather echoes. Bring three to the crossing; the gate key wakes the stone beneath it.",
+        "Возьмите реликвию для сбора эха. Три эха нужны у переправы; ключ врат пробудит её камень.",
+        "Equipa la reliquia para recoger ecos. Lleva tres al paso; la llave del portal despertará la piedra que hay debajo.",
+        "Equipe a relíquia para coletar ecos. Leve três à travessia; a chave do portão desperta a pedra sob ela.",
+        "Équipe la relique pour récolter des échos. Apportes-en trois au passage ; la clé du portail réveille la pierre qui se trouve dessous.",
+        "Rüste das Relikt aus, um Echos zu sammeln. Bring drei zum Übergang; der Torschlüssel weckt den Stein darunter."
+      ]
+    },
+    {
+      "key": "expedition.copy.a.path.where.there.was.only.mist.take.this.seal.and.travel.gently",
+      "values": [
+        "A path where there was only mist. Take this seal, and travel gently.",
+        "Путь там, где был только туман. Возьмите печать и ступайте с миром.",
+        "Un camino donde solo había niebla. Toma este sello y que tu viaje sea sereno.",
+        "Um caminho onde só havia névoa. Leve este selo e siga em paz.",
+        "Un chemin là où il n’y avait que de la brume. Prends ce sceau et chemine en paix.",
+        "Ein Weg, wo zuvor nur Nebel war. Nimm dieses Siegel und zieh in Frieden weiter."
+      ]
+    },
+    {
+      "key": "expedition.copy.violet.relic",
+      "values": [
+        "Violet relic",
+        "Аметистовая реликвия",
+        "Reliquia violeta",
+        "Relíquia violeta",
+        "Relique violette",
+        "Violettes Relikt"
+      ]
+    },
+    {
+      "key": "expedition.copy.gate.key",
+      "values": [
+        "Gate key",
+        "Ключ врат",
+        "Llave del portal",
+        "Chave do portão",
+        "Clé du portail",
+        "Torschlüssel"
+      ]
+    },
+    {
+      "key": "expedition.copy.echo.shards",
+      "values": [
+        "Echo shards",
+        "Осколки эха",
+        "Fragmentos de eco",
+        "Fragmentos de eco",
+        "Fragments d’écho",
+        "Echosplitter"
+      ]
+    },
+    {
+      "key": "expedition.copy.focus.tonic",
+      "values": [
+        "Focus tonic",
+        "Тоник сосредоточения",
+        "Tónico de concentración",
+        "Tônico de concentração",
+        "Tonique de concentration",
+        "Fokustonikum"
+      ]
+    },
+    {
+      "key": "expedition.copy.wayfarer.s.seal",
+      "values": [
+        "Wayfarer’s seal",
+        "Печать путника",
+        "Sello del caminante",
+        "Selo do viajante",
+        "Sceau du voyageur",
+        "Wanderersiegel"
+      ]
+    },
+    {
+      "key": "expedition.copy.an.old.light.that.remembers.the.path.equip.it.to.gather.echoes",
+      "values": [
+        "An old light that remembers the path. Equip it to gather echoes.",
+        "Древний свет помнит путь. Возьмите реликвию, чтобы собирать эхо.",
+        "Una luz antigua que recuerda el camino. Equípala para recoger ecos.",
+        "Uma luz antiga que lembra o caminho. Equipe a relíquia para coletar ecos.",
+        "Une lumière ancienne qui se souvient du chemin. Équipe-la pour récolter des échos.",
+        "Ein altes Licht, das sich an den Weg erinnert. Rüste es aus, um Echos zu sammeln."
+      ]
+    },
+    {
+      "key": "expedition.copy.turns.the.lock.beneath.the.crossing.stone.the.key.stays.with.you",
+      "values": [
+        "Turns the lock beneath the crossing stone. The key stays with you.",
+        "Открывает замок под камнем переправы. Ключ останется у вас.",
+        "Abre la cerradura bajo la piedra del paso. Conservarás la llave.",
+        "Abre a fechadura sob a pedra da travessia. Você fica com a chave.",
+        "Ouvre la serrure sous la pierre du passage. Tu conserves la clé.",
+        "Öffnet das Schloss unter dem Stein des Übergangs. Du behältst den Schlüssel."
+      ]
+    },
+    {
+      "key": "expedition.copy.three.echoes.can.make.the.lost.stones.answer.again",
+      "values": [
+        "Three echoes can make the lost stones answer again.",
+        "Три отголоска вновь пробудят исчезнувшие камни.",
+        "Tres ecos pueden hacer que las piedras perdidas respondan de nuevo.",
+        "Três ecos podem fazer as pedras perdidas responderem de novo.",
+        "Trois échos peuvent faire répondre à nouveau les pierres perdues.",
+        "Drei Echos können die verlorenen Steine wieder zum Antworten bringen."
+      ]
+    },
+    {
+      "key": "expedition.copy.a.warming.violet.draught.restores.40.focus.up.to.100",
+      "values": [
+        "A warming violet draught. Restores 40 focus, up to 100.",
+        "Согревающий напиток. Восстанавливает 40 силы, максимум 100.",
+        "Un brebaje violeta que da calor. Restaura 40 de concentración, hasta un máximo de 100.",
+        "Uma poção violeta que aquece. Recupera 40 de concentração, até o máximo de 100.",
+        "Une potion violette réchauffante. Restaure 40 points de concentration, jusqu’à un maximum de 100.",
+        "Ein wärmender violetter Trunk. Stellt 40 Fokus wieder her, bis maximal 100."
+      ]
+    },
+    {
+      "key": "expedition.copy.a.mark.of.safe.passage.earn.it.by.returning.after.the.crossing.is.revealed",
+      "values": [
+        "A mark of safe passage. Earn it by returning after the crossing is revealed.",
+        "Знак безопасного пути. Вернитесь к стражу, открыв переправу.",
+        "Un símbolo de paso seguro. Vuelve tras revelar el paso para conseguirlo.",
+        "Um símbolo de passagem segura. Volte após revelar a travessia para recebê-lo.",
+        "Une marque de passage sûr. Reviens une fois le passage révélé pour l’obtenir.",
+        "Ein Zeichen sicheren Geleits. Kehre zurück, nachdem du den Übergang enthüllt hast, um es zu erhalten."
+      ]
+    },
+    {
+      "key": "expedition.copy.watcher.s.rest",
+      "values": [
+        "Watcher’s rest",
+        "Приют стража",
+        "Refugio del vigía",
+        "Refúgio do vigia",
+        "Refuge du veilleur",
+        "Wächtersruh"
+      ]
+    },
+    {
+      "key": "expedition.copy.echo.terrace",
+      "values": [
+        "Echo terrace",
+        "Терраса эха",
+        "Terraza del eco",
+        "Terraço do eco",
+        "Terrasse de l’écho",
+        "Echoterrasse"
+      ]
+    },
+    {
+      "key": "expedition.copy.hidden.crossing",
+      "values": [
+        "Hidden crossing",
+        "Скрытая переправа",
+        "Paso oculto",
+        "Travessia oculta",
+        "Passage caché",
+        "Verborgener Übergang"
+      ]
+    },
+    {
+      "key": "expedition.action.talk",
+      "values": [
+        "Talk",
+        "Поговорить",
+        "Hablar",
+        "Conversar",
+        "Parler",
+        "Sprechen"
+      ]
+    }
+  ]
+}

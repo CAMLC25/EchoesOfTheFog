@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "asset": "Resources/OddfolkUI/Painted/ApprovedMoth.png",
+  "sha256": "de566133e763ae77f99f0ceac8e93a6e51b92b6e959f40f0ff50d23de0e529d2",
+  "generation_date": "2026-10-14",
+  "timezone": "Asia/Tbilisi",
+  "creator_context": "Generated for the pav interaction Oddfolk UI project",
+  "tool": "OpenAI built-in image generation",
+  "exact_model_version": "Not recorded",
+  "origin": "Recovered project generation record and original generated output",
+  "preparation": "Runtime PNG matches the archived review PNG and the original generated PNG byte-for-byte.",
+  "generation_record_sha256": "6b9b4068df8046d450142457159ba73418a4b059aa652b2ab0b38cadf75567f2",
+  "reference_context": "The original project record describes generation or style adaptation for the approved Oddfolk UI direction.",
+  "recovered_on": "2026-10-20",
+  "identity_verified": true,
+  "rights_scope": "Origin/byte-identity evidence, not an independent legal rights or exclusivity certification."
+}

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 132ec03bae0e41f485194000744c577b
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423478
+  packageName: "Oddfolk UI \u2014 Illustrated Menus for Unity UI Toolkit"
+  packageVersion: 1.1.0
+  assetPath: Assets/OddfolkUI/Documentation/ArtSources/ApprovedLanternBackground.provenance.json
+  uploadId: 1092022

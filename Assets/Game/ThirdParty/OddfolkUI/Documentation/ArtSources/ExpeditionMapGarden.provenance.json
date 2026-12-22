@@ -1,0 +1,69 @@
+{
+  "asset": "ExpeditionMapGarden",
+  "date": "2026-10-14",
+  "generator": "built-in ImageGen",
+  "status": "production illustration; native overlay integration not verified",
+  "contentSource": "[original local path omitted]/OddfolkExpeditionContent.cs, Garden pack",
+  "lore": {
+    "world": "The glass garden",
+    "locations": [
+      "Caretaker’s dome",
+      "Spore nursery",
+      "Garden relay"
+    ],
+    "rules": "Quiet science-fiction botanic station; living beds grow conductive spores; silent relay has service hatch. No new actions or labeled places."
+  },
+  "referencePaths": [
+    "[original local path omitted]/ExpeditionMapWoods.preview.jpg",
+    "[original local path omitted]/ExpeditionGarden-2de966945f4dfa8e.jpg"
+  ],
+  "backdropSource": "[original local path omitted]/ExpeditionGarden.png",
+  "prompt": "Use case: style-transfer. Asset type: one production opaque illustrated TERRAIN MAP PLATE for the existing world 'The glass garden'. Input1 is the completed Woods terrain map: keep that same hand-painted gouache quality, high oblique bird's-eye atlas viewpoint, 3:2 landscape composition and THREE landmark-anchor layout. Input2 is the real Garden world backdrop: use its quiet science-fiction botanic-station lore, pale stone/metal greenhouse ribs and glass domes, overgrown vines and flowers, restrained cyan equipment glow, dusky lavender and warm evening palette. Do NOT copy its foreground astronaut/character, sky or horizon. Create ONLY full-bleed terrain illustration, target1536x1024 opaque RGB, no border or UI. Exactly three meaningful locations already present in the game's content: (1) Caretaker's dome in the lower-left, a modest single weathered glass greenhouse/dome with pale structural ribs, overgrown plants and a cyan service door; (2) Spore nursery near middle, living cultivated beds of subtly luminous cyan/blue conductive spore plants, healthy regrowth and quiet gardening infrastructure; (3) Garden relay on a small upper-right terrace, compact currently inactive pale service structure with an accessible shut hatch, faint worn cyan fittings, no activated energy beam. Anchor positions are measured from TOP-LEFT: leave an open pale-stone courtyard at (18%width,62%height), with caretaker dome directly behind/above that point; spore nursery's central open path at (55%,37%); relay FOOT/service-hatch approach at (83%,22%). These exact points must remain readable uncluttered ground for later real native UI nodes, not hidden under foliage or architecture. Deliberately make the dome courtyard extend down to y=66% so the18%,62%point is open. The relay structure rises above its83%,22%foot. Connect those three places using ONE subtle natural sequence of worn garden paving paths, no graphical route dots. Broad readable silhouettes at roughly650x400px, quiet detail at the anchors, richly painted overgrown gardens between them. Existing lore only: a station botanist's dome, living spore beds and a silent relay. No extra named locations, new objectives, shops, spaceship launches, city, skyline, characters, vehicles, world text, signage, labels, letters, numbers, node circles, markers, selection halos, locks, buttons, legend or compass. No website layout, photorealism or 3D-rendered mobile-game look. Painterly top-down-oblique garden terrain map only.",
+  "attempts": [
+    {
+      "number": 1,
+      "result": "network error: error sending request; no output created",
+      "references": "Woods production PNG and Garden JPEG"
+    },
+    {
+      "number": 2,
+      "result": "selected",
+      "references": "Woods JPEG and Garden JPEG",
+      "generatedOriginal": "[original local path omitted]/exec-435883ac-f6b5-4574-bbad-36044413fc32.png"
+    }
+  ],
+  "outputs": {
+    "path": "[original local path omitted]/ExpeditionMapGarden.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGB",
+    "sha256": "9cdd6270aa3eae92a83a381a0357e69e565088c34a9b967826f0109a7748d970",
+    "bytes": 3724982,
+    "preview": "ExpeditionMapGarden.preview.jpg",
+    "previewSettings": "prepare-context-image.py quality90, 4:4:4, no upscaling"
+  },
+  "inspection": {
+    "sourceAndResult": "JPEG sources/results inspected separately, one per tool",
+    "opaque": true,
+    "textOrUI": false,
+    "anchorsTopLeft": {
+      "Home": [
+        0.18,
+        0.62
+      ],
+      "Resource": [
+        0.55,
+        0.37
+      ],
+      "Goal": [
+        0.83,
+        0.22
+      ]
+    },
+    "anchorNotes": "Home anchor in open dome courtyard. Resource anchor in central nursery path among luminous beds. Goal anchor at relay service-door approach. Background partial greenhouse ribs belong to garden environment rather than additional labeled locations.",
+    "scope": "Selected PNG copied byte-for-byte; no Unity/source/gallery/scenes edits."
+  },
+  "deliveryPrivacyNote": "Absolute workstation paths are shortened to their original filenames. Original records are retained in the full delivery Review/Baseline/ArtSources. This does not verify rights or reconstruct missing provenance."
+}

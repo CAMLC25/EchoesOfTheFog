@@ -49,7 +49,7 @@ namespace EchoesOfTheFog.Editor
 
         private static void ConfigureInput()
         {
-            const string path = "Assets/InputSystem_Actions.inputactions";
+            const string path = "Assets/Game/Data/InputSystem_Actions.inputactions";
             var actions = InputActionAsset.FromJson(File.ReadAllText(path));
             try
             {
@@ -189,7 +189,7 @@ namespace EchoesOfTheFog.Editor
                     UnityEngine.Object.DestroyImmediate(old.gameObject);
                 var oldVisual = root.transform.Find("M4_Visual");
                 if (oldVisual != null) UnityEngine.Object.DestroyImmediate(oldVisual.gameObject);
-                var visual = (GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Free Low Poly Weapons/Prefabs/Gun_31.prefab"), root.transform);
+                var visual = (GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Game/ThirdParty/Free Low Poly Weapons/Prefabs/Gun_31.prefab"), root.transform);
                 visual.name = "Gun31_Visual"; visual.transform.localPosition = Vector3.zero; visual.transform.localRotation = Quaternion.identity; visual.transform.localScale = Vector3.one;
                 var renderers = visual.GetComponentsInChildren<Renderer>(); var bounds = renderers[0].bounds;
                 foreach (var renderer in renderers) bounds.Encapsulate(renderer.bounds);
@@ -334,7 +334,7 @@ namespace EchoesOfTheFog.Editor
             camera.clearFlags = CameraClearFlags.SolidColor; camera.backgroundColor = new Color(0.23f, 0.25f, 0.27f);
             foreach (string name in new[] { "Gun_1", "Gun_10", "Gun_31" })
             {
-                string path = "Assets/Free Low Poly Weapons/Prefabs/" + name + ".prefab";
+                string path = "Assets/Game/ThirdParty/Free Low Poly Weapons/Prefabs/" + name + ".prefab";
                 var item = (GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>(path));
                 item.transform.SetPositionAndRotation(Vector3.zero, Quaternion.identity); item.transform.localScale = Vector3.one;
                 var renderers = item.GetComponentsInChildren<Renderer>();

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 557a0f4aa61d35a489bbc97081cdd417
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423478
+  packageName: "Oddfolk UI \u2014 Illustrated Menus for Unity UI Toolkit"
+  packageVersion: 1.1.0
+  assetPath: Assets/OddfolkUI/Samples/FrameExamples/Resources/FrameExamples/OriginalDividers.asset
+  uploadId: 1092022

@@ -6,27 +6,27 @@ Game hành động sinh tồn góc nhìn thứ ba, lấy bối cảnh ngôi làn
 
 ![Hình nền menu Echoes of the Fog](Assets/Game/UI/Backgrounds/Background.png)
 
-> **Trạng thái:** prototype đang phát triển. Hiện có hai màn chơi thử nối tiếp nhau; chuỗi giải cứu và màn Extraction cuối game chưa hoàn thiện. Ảnh trên là hình nền menu, không phải ảnh gameplay.
+> **Trạng thái:** chiến dịch hai màn chơi được từ menu chính đến kết thúc. Cuộc hộ tống và lái xe thoát hiểm diễn ra cuối màn Làng Blackwood.
 
 ## Tính năng hiện có
 
-- Elena với animation di chuyển, chạy, nhảy, ngắm, bắn, nạp đạn và phản ứng trúng đòn; camera third-person có xử lý vật cản.
-- Súng **Gun_31**, bắn hitscan, băng đạn giới hạn, đạn dự trữ và nạp đạn. Có thể bắn khi ngắm hoặc bắn thường.
-- Máu, thể lực, nhặt súng/đạn/cứu thương và dùng cứu thương.
-- **Runner AI bằng C# FSM + NavMeshAgent**: tuần tra, phát hiện bằng tầm nhìn/âm thanh, truy đuổi, tấn công, tìm kiếm khi mất dấu và chết. Không dùng ML-Agents.
-- Main Menu, hướng dẫn, giới thiệu cốt truyện, HUD mục tiêu, Pause, Game Over, chơi lại và trở về menu.
+- Elena có camera third-person xử lý vật cản, chiến đấu tay không, rút/cất súng, sửa máy phát điện và băng bó.
+- Súng **Gun_31** dùng hitscan và hỗ trợ bắn thường, ngắm bắn, nạp đạn và quản lý đạn dự trữ.
+- **Runner và Tanker** dùng C# FSM và NavMeshAgent. Quái tuần tra, phát hiện người chơi, truy đuổi và tấn công.
+- Menu chính, hướng dẫn, giới thiệu cốt truyện, HUD, màn tải, tạm dừng, Game Over và màn kết thúc.
+- Nhạc nền theo màn, hiệu ứng âm thanh và năm thanh âm lượng có thể chỉnh riêng.
 - Môi trường Flooded Grounds, ánh sáng/fog, collider và NavMesh riêng cho từng màn.
 
-## Hai màn chơi thử
+## Hai màn chơi
 
 | Màn | Nội dung hiện tại | Cách đi tiếp |
 |---|---|---|
-| **Level01_Forest** — Bìa rừng | Bắt đầu tay không, tìm súng, vượt tuyến rừng với 5 Runner và hai bàn tiếp tế. | Tới cổng làng khi đã có súng, chọn **Vào làng**. |
-| **Level02_Village** — Làng bỏ hoang | 4 Runner, ba bàn tiếp tế; tìm nguồn điện, hạ cầu qua kênh rồi tới trạm y tế. | Hiện dừng ở bước tiếp cận trạm y tế; chưa có NPC giải cứu hay chuyển sang màn 3. |
+| **Level01_Forest** — Bìa rừng | Tìm súng dọc đường, hạ 10 Runner xuất hiện theo tuyến từ rừng đến cổng và nhặt mẫu bào tử rơi từ một Runner được chọn ngẫu nhiên. Bàn ở cổng có một hộp đạn và một hộp cứu thương. | Sau khi hạ đủ 10 Runner và thu mẫu, đến cổng rồi chọn **Vào làng**. |
+| **Level02_Village** — Làng Blackwood | Sửa máy phát điện để mở cổng cách ly, qua cầu và giải cứu ba người tại trạm y tế. Hộ tống họ đến Scout Car trong khi đối phó Runner và Tanker. | Đưa đủ ba người đến xe, nhấn **F** để lên xe rồi lái qua cổng Blackwood ban đầu. |
 
-Ở màn 2, rẽ trái tại phố chính để tìm sân máy phát có đèn vàng. Nhấn **F** tại công tắc để hạ cầu, sau đó quay lại đường chính và đi tới nhà có dấu thập đỏ. Rơi xuống kênh sâu sẽ gây Game Over.
+Ở màn Làng, đến gần máy phát điện và **nhấn F một lần**. Động tác sửa chạy đến hết, sau đó đèn và cổng cách ly được cấp điện. Qua cầu tới nhà có dấu thập đỏ và nhấn **F** với từng người để họ đi theo. Giải cứu cả nhóm cũng giúp Elena lấy chìa khóa xe. Trong trạm có hai hộp đạn và hai hộp cứu thương. Khi lái xe, dùng **chuột** để quan sát, **W/S** để tiến hoặc lùi và **A/D** để đánh lái. Rơi xuống kênh hoặc để một người đang được hộ tống tử vong sẽ dẫn tới Game Over.
 
-Mỗi lần vào/chơi lại màn 2, Player bắt đầu với **100 máu, súng, băng 30 viên, 90 đạn dự trữ và 0 cứu thương**. Máu và vật phẩm từ màn 1 hiện chưa được chuyển sang màn 2.
+Khi hoàn thành màn Rừng, game lưu máu, đạn, hộp cứu thương, trạng thái súng và mẫu bào tử vào `campaign.json` trong `Application.persistentDataPath`. **Tiếp tục** và **Chơi lại màn Làng** khôi phục mốc đầu màn Làng. Khi thoát khỏi Blackwood, game cập nhật trạng thái hoàn thành trong cùng tệp. **ĐẶT LẠI GAME** trong Hướng dẫn xóa mốc chiến dịch. Các mức âm lượng được lưu riêng bằng `PlayerPrefs`.
 
 ## Công nghệ
 
@@ -58,7 +58,7 @@ git lfs pull
 1. Trong Unity Hub, chọn **Add project from disk** và trỏ tới thư mục `EchoesOfTheFog` chứa `Assets`, `Packages`, `ProjectSettings`.
 2. Mở bằng Editor **6000.3.26f1**, chờ import asset và khôi phục package hoàn tất.
 3. Mở `Assets/Game/Scenes/Main/MainMenu.unity`, nhấn **Play**.
-4. Chọn **Bắt đầu chơi**, xem giới thiệu rồi chọn **Vào Blackwood** hoặc **Bỏ qua**.
+4. Chọn **Bắt đầu chơi**, xem giới thiệu rồi chọn **Vào Blackwood** để vào màn Rừng hoặc **Trở về** để quay lại menu.
 
 Có thể mở trực tiếp `Level01_Forest.unity` hoặc `Level02_Village.unity` để kiểm tra từng màn. Nếu model/texture không tải đủ sau khi clone, kiểm tra `git lfs pull` trước khi chỉnh lại asset trong Unity.
 
@@ -71,10 +71,11 @@ Có thể mở trực tiếp `Level01_Forest.unity` hoặc `Level02_Village.unit
 | **Giữ Shift** | Chạy, tiêu hao thể lực |
 | **Space** | Nhảy |
 | **Giữ chuột phải** | Ngắm khi đã có súng |
-| **Chuột trái** | Bắn khi đã có súng |
+| **Chuột trái** | Bắn khi đang cầm súng hoặc đấm tay không |
 | **R** | Nạp đạn từ kho dự trữ |
-| **F** | Nhặt súng/vật phẩm hoặc tương tác công tắc gần nhất |
-| **E** | Dùng một cứu thương |
+| **1** | Cất hoặc rút súng đã nhặt |
+| **F** | Nhặt vật phẩm, sửa máy phát điện, giải cứu NPC hoặc lên xe theo gợi ý |
+| **E** | Dùng một hộp cứu thương và băng bó trong 3 giây |
 | **Esc** | Tạm dừng / tiếp tục trong hai màn chính |
 | **Phím mũi tên + Enter** | Chọn và kích hoạt nút trong menu |
 
@@ -82,19 +83,19 @@ Khi chuột chưa được khóa, click vào Game View để điều khiển. �
 
 - Mỗi hộp đạn cung cấp **30 viên**; kho dự trữ tối đa **180 viên**. Cần nhặt súng trước khi nhận đạn; đạn nhặt được không tự điền vào băng.
 - Nếu kho chỉ còn chỗ cho một phần đạn, hộp giữ lại phần còn dư để nhặt sau.
-- Mang tối đa **3 cứu thương**, mỗi túi hồi tối đa **40 máu**. Không tiêu hao khi máu đầy và không hồi sinh khi đã chết.
-- Pause có **Tiếp tục / Chơi lại / Về menu**; Game Over có **Chơi lại / Về menu**. Chơi lại khôi phục màn hiện tại từ đầu, chưa có checkpoint giữa màn.
+- Mang tối đa **3 hộp cứu thương**. Elena tạm cất súng và dừng di chuyển khi băng bó. Sau 3 giây, một hộp hồi tối đa **40 máu** nếu Elena còn sống.
+- Pause có **Tiếp tục / Chơi lại / Âm thanh / Về menu**. Game Over có **Chơi lại / Về menu**. Mốc lưu nằm ở đầu màn Làng.
 
 ## Cấu trúc repository
 
 ```text
 Assets/
-  Flooded_Grounds/        # Thư viện môi trường gốc
   Game/
     Animations/          # Animation và Animator Controller
     Art/                 # Vật phẩm, mesh/material môi trường của game
+    Audio/               # Nhạc, âm thanh môi trường, hiệu ứng và giao diện
     Characters/          # Model nhân vật
-    Data/                # Cấu hình vũ khí, enemy và dữ liệu liên quan
+    Data/                # Input Actions, cấu hình vũ khí và enemy
     Editor/              # Công cụ dựng, kiểm tra và chụp scene
     Prefabs/             # Player, enemy, vũ khí, vật phẩm
     Scenes/
@@ -102,9 +103,11 @@ Assets/
       Tests/             # AssetValidation, PlayerTest, CombatTest, RunnerTest
     Scripts/             # Gameplay, AI, tương tác, nhiệm vụ và UI
     Tests/               # EditMode và PlayMode tests
+    ThirdParty/          # Flooded Grounds, Oddfolk UI, súng, mẫu bào tử và tủ điện
     UI/                  # Hình nền, font và tài nguyên UI
   StreamingAssets/
     GameConfig.csv       # Thông số enemy
+  TextMesh Pro/          # Tài nguyên mặc định của TextMesh Pro
 Packages/                # Dependencies Unity
 ProjectSettings/         # Cấu hình project và danh sách scene build
 Docs/                    # Ghi chú kỹ thuật và hướng dẫn từng hệ thống
@@ -114,28 +117,21 @@ Giữ các file `.meta` khi làm việc với asset để bảo toàn GUID và t
 
 ## Kiểm thử và build
 
-Trong Unity, mở **Window → General → Test Runner** để chạy **EditMode** hoặc **PlayMode**. Lượt PlayMode gần nhất trước khi viết README đạt **51/51 bài kiểm thử**, bao gồm di chuyển/nhảy, combat, Runner, vật phẩm, menu, Pause/Game Over, nhiệm vụ mở đầu và chuyển sang màn làng.
+Trong Unity, mở **Window → General → Test Runner** để chạy **EditMode** hoặc **PlayMode**. Lượt chạy đầy đủ sau đợt tổ chức asset đạt **23/23 EditMode** và **66/66 PlayMode**. Các lượt kiểm thử sau đó đạt **3/3** cho nhóm test menu và **7/7** cho nhóm test hồi máu, vật phẩm và sửa điện.
 
-Các bài kiểm thử màn làng kiểm tra F bật nguồn, cầu đóng/mở và NavMesh, Player đi qua collider cầu thật, rơi xuống kênh và chơi lại đúng màn. Kiểm thử tự động chưa thay thế một lượt chơi thủ công để đánh giá camera, nhịp giao tranh và chất lượng hình ảnh.
+Các test màn Làng kiểm tra sửa điện, mở cổng, qua cầu, hộ tống và chơi lại đúng màn. Khi kiểm tra bản chạy độc lập, chơi từ menu đến khi lái xe thoát, rồi kiểm tra **Tiếp tục** sau khi hoàn thành màn Rừng và **Chơi lại** sau khi NPC tử vong.
 
-Để build Windows, mở **Build Profiles**, chọn nền tảng Windows và giữ ba scene được bật theo thứ tự:
+Để build bản demo, mở **File → Build Profiles**, chọn **Windows**, đặt **Intel 64-bit** và tắt **Development Build**. Giữ ba scene được bật theo thứ tự dưới đây.
 
 1. `Assets/Game/Scenes/Main/MainMenu.unity`
 2. `Assets/Game/Scenes/Main/Level01_Forest.unity`
 3. `Assets/Game/Scenes/Main/Level02_Village.unity`
 
-Xuất vào thư mục `Builds/` rồi kiểm tra từ menu tới hai màn trên bản chạy độc lập. Các scene trong `Scenes/Tests` không thuộc luồng build chính. Kết quả PlayMode ở trên không phải xác nhận rằng bản build Windows đã được smoke test trên máy khác.
-
-## Phần đang phát triển
-
-- Tanker: đã có model trong project, chưa tích hợp animation và AI vào màn làng.
-- NPC sống sót, hội thoại, giải cứu, nhận chìa khóa và cơ chế đi theo.
-- Mẫu dịch chiết bào tử và chuỗi nhiệm vụ cốt truyện đầy đủ.
-- **Level03_Extraction**: xe tải, bảo vệ quá trình khởi động khoảng 45 giây và Victory.
-- Chuyển trạng thái Player giữa các màn, lưu tiến trình/cài đặt, âm thanh và cân bằng gameplay.
-- Thay model máy phát tạm; hoàn thiện nội thất trạm y tế, trang trí, ánh sáng và hiệu năng.
+Bấm **Build And Run**, xuất `EchoesOfTheFog.exe` vào `Builds/Windows/Demo/`. Khi chia sẻ, nén cả thư mục đầu ra. Người dùng Windows 64-bit giải nén rồi chạy `EchoesOfTheFog.exe`, giữ thư mục `_Data` và các DLL đi cùng. Các scene trong `Scenes/Tests` dùng để phát triển và đứng ngoài danh sách build.
 
 ## Tài liệu chi tiết
+
+- [Báo cáo hiện trạng và bàn giao](Docs/Project-Status-Report.md)
 
 - [Scene, Main Menu và giao diện](Docs/Scenes-and-MainMenu.md)
 - [Giới thiệu cốt truyện, nhặt súng và nhiệm vụ mở đầu](Docs/Forest-Opening.md)
@@ -150,6 +146,7 @@ Xuất vào thư mục `Builds/` rồi kiểm tra từ menu tới hai màn trên
 - **Flooded Grounds**: môi trường, công trình, cây cối và đạo cụ.
 - **Adobe Mixamo**: nhân vật và animation theo tài nguyên đã import vào project.
 - **Free Low Poly Weapons**: model súng Gun_31.
+- **Universal Animation Library 2 của Quaternius (CC0)**: clip băng bó, chuyển sang Humanoid bằng KinemIQ.
 - **TextMeshPro / Liberation Sans**: hiển thị chữ tiếng Việt; giấy phép font tại [LiberationSans - OFL.txt](Assets/TextMesh%20Pro/Fonts/LiberationSans%20-%20OFL.txt).
 
 Các asset bên thứ ba giữ giấy phép riêng theo gói tài nguyên đi kèm. Repository hiện chưa khai báo giấy phép riêng cho mã nguồn.

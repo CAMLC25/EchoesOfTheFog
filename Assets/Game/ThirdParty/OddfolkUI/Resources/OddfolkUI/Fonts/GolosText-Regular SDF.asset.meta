@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ca9d50ee357656dca7da150277f59fa0
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423478
+  packageName: "Oddfolk UI \u2014 Illustrated Menus for Unity UI Toolkit"
+  packageVersion: 1.1.0
+  assetPath: Assets/OddfolkUI/Resources/OddfolkUI/Fonts/GolosText-Regular SDF.asset
+  uploadId: 1092022

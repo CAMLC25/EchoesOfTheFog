@@ -1,0 +1,11 @@
+/* All control visuals are authored in Oddfolk.uss. No dependency on Unity's default theme. */
+@import url("Oddfolk.uss");
+
+/* Unity marks only top-level screen-space documents with this class. */
+.unity-ui-document__root {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+}
