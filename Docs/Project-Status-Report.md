@@ -12,7 +12,7 @@ Echoes of the Fog: The Extraction là game hành động sinh tồn 3D góc nhì
 | Làng Blackwood | Elena nhấn F để sửa máy phát điện. Sau khi động tác sửa hoàn tất, điện và cổng cách ly được khôi phục. Elena qua cầu, cứu ba người trong trạm y tế rồi bảo vệ họ trên đường tới Scout Car. |
 | Kết thúc | Khi cả nhóm lên xe, người chơi lái qua cổng Blackwood ban đầu. Game cập nhật mốc hoàn thành và hiển thị màn kết thúc. Elena chết hoặc NPC đang được hộ tống tử vong sẽ dẫn tới Game Over. |
 
-So với bản mô tả ban đầu, cảnh hộ tống và thoát hiểm được đưa vào cuối màn Làng. Việc sửa điện điều khiển cổng cách ly. Điều kiện thắng là đưa đủ ba người lên xe và lái qua cổng, thay cho cơ chế phòng thủ xe theo bộ đếm 45 giây. Trạm y tế là nơi tìm và giải cứu ba NPC.
+Ở cuối màn Làng, người chơi giải cứu ba NPC tại trạm y tế, hộ tống họ lên Scout Car và lái qua cổng Blackwood để hoàn thành chiến dịch. Việc sửa điện điều khiển cổng cách ly trên đường đến trạm.
 
 ## Triển khai kỹ thuật
 

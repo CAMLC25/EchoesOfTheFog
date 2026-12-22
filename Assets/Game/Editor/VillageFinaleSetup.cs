@@ -104,7 +104,6 @@ namespace EchoesOfTheFog.Editor
             {
                 UpdateDriveRoute();
                 EditorSceneManager.SaveScene(scene);
-                RemoveMapThree();
                 return;
             }
             var world = GameObject.Find("Blackwood Village Environment").transform;
@@ -318,13 +317,6 @@ namespace EchoesOfTheFog.Editor
             var result = PrefabUtility.SaveAsPrefabAsset(root, prefabPath).GetComponent<RunnerBrain>();
             UnityEngine.Object.DestroyImmediate(root);
             return result;
-        }
-
-        private static void RemoveMapThree()
-        {
-            ProjectBackups.PreserveAsset(GameScenes.Extraction, "BeforeRemovingMapThree");
-            if (AssetDatabase.LoadAssetAtPath<SceneAsset>(GameScenes.Extraction) != null)
-                AssetDatabase.DeleteAsset(GameScenes.Extraction);
         }
 
         private static void EnsureFolder(string folder)

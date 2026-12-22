@@ -182,7 +182,6 @@ namespace EchoesOfTheFog.Editor
             var target = new GameObject("Clinic arrival and future survivor marker").transform; target.SetParent(environment); target.position = new Vector3(0, 0, 90); route.clinicTarget = target;
             route.restoredLights = new[] { Lamp(new Vector3(0, 2.2f, 92), new Color(.7f, 1, .7f), false), Lamp(new Vector3(-3, 2.4f, 47), new Color(1, .8f, .4f), false) };
             Station(new Vector3(5, 0, 88)); Station(new Vector3(-7, 0, 8)); Station(new Vector3(8, 0, 52));
-            var future = new GameObject("Future extraction route - Level03 not built"); future.transform.SetParent(environment); future.transform.position = new Vector3(24, 0, 104);
         }
         private static void Station(Vector3 position)
         {
